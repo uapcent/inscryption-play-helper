@@ -23,7 +23,7 @@ for (const { kaycee, pelts } of GAMES) {
           assert.ok(cards.length > 0, `${pile.id} takes nothing from ${part.group}`);
           if (part.cards) assert.equal(cards.length, part.cards.length, `${pile.id} names a card ${part.group} doesn't have`);
           assert.ok(partCopies(part, groups) <= cards.reduce((n, c) => n + c.qty, 0), pile.id);
-          assert.equal(inPlay(part.group, kaycee, pelts), s.id !== 'box', `${part.group} in ${s.id}`);
+          if (pile.id !== 'box:death') assert.equal(inPlay(part.group, kaycee, pelts), s.id !== 'box', `${part.group} in ${s.id}`);
           placed.set(part.group, (placed.get(part.group) ?? 0) + partCopies(part, groups));
         }
       }
@@ -39,7 +39,7 @@ test('for play, the ids are unique and the expansions not played leave their pil
   }
   const base = playSections(false, false).flatMap((s) => s.id === 'box' ? [] : s.piles.map((p) => p.id));
   assert.ok(!base.includes('totems') && !base.includes('pelts') && base.includes('draw'));
-  assert.equal(playSections(true, true).find((s) => s.id === 'box')!.piles.length, 0);
+  assert.deepEqual(playSections(true, true).find((s) => s.id === 'box')!.piles.map((p) => p.id), ['box:death']);
 });
 
 test('for storage, every group is in its own expansion once', () => {

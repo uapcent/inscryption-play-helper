@@ -70,13 +70,15 @@ const NEAR: Pile[] = [
   { id: 'limoncello', title: ['The Limoncello', 'El Limoncello'], note: ['For the third break.', 'Para el tercer descanso.'], parts: [{ group: 'kaycee:boss' }] },
   {
     id: 'death',
-    title: ['Death cards', 'Cartas de muerte'],
-    note: ['The blank ones apart: one is filled in at the end of the game.', 'Las que están en blanco, aparte: una se rellena al final de la partida.'],
-    parts: [
-      { group: 'base:death', cards: PRINTED_DEATH, copies: 4, label: ['The other printed ones', 'El resto de las impresas'] },
-      { group: 'base:death', cards: ['blank_death_cards'], label: ['Blank', 'En blanco'] },
-    ],
+    title: ['Blank death cards', 'Cartas de muerte en blanco'],
+    note: ['Apart: one is filled in at the end of the game.', 'Aparte: una se rellena al final de la partida.'],
+    parts: [{ group: 'base:death', cards: ['blank_death_cards'] }],
   },
+];
+
+/** Back in the box whatever you play with. */
+const LEFT_OVER: Pile[] = [
+  { id: 'box:death', title: ['The other printed death cards', 'El resto de las cartas de muerte impresas'], parts: [{ group: 'base:death', cards: PRINTED_DEATH, copies: 4 }] },
 ];
 
 const meta = (group: string) => CARD_GROUPS.find((m) => m.id === group)!;
@@ -90,7 +92,7 @@ export function playSections(kaycee: boolean, pelts: boolean): Section[] {
   return [
     { id: 'table', title: ['On the table', 'En la mesa'], piles: keep(TABLE) },
     { id: 'near', title: ['Near the board', 'Cerca del tablero'], piles: keep(NEAR) },
-    { id: 'box', title: ['Leave in the box', 'Dejad en la caja'], piles: CARD_GROUPS.filter((m) => !inPlay(m.id, kaycee, pelts)).map((m) => whole('box', m.id)) },
+    { id: 'box', title: ['Leave in the box', 'Dejad en la caja'], piles: [...LEFT_OVER, ...CARD_GROUPS.filter((m) => !inPlay(m.id, kaycee, pelts)).map((m) => whole('box', m.id))] },
   ];
 }
 
