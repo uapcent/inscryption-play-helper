@@ -198,7 +198,7 @@ export function App() {
         <div className="screen" key={tab === 'game' ? stepKey : tab}>
           {tab === 'game' && <GameView game={game} move={move} onNew={reset} />}
           {tab === 'sigils' && <SigilsView kaycee={game.kaycee} pelts={game.pelts} />}
-          {tab === 'cards' && <CardsView kaycee={game.kaycee} pelts={game.pelts} />}
+          {tab === 'cards' && <CardsView kaycee={game.kaycee} pelts={game.pelts} names={game.names} />}
         </div>
       </main>
       {sideSigils && <aside className="side-sigils" aria-label={t('Sigils', 'Sellos')}><SigilsView kaycee={game.kaycee} pelts={game.pelts} /></aside>}

@@ -37,7 +37,8 @@ npm test
 | `src/content.ts` | The rules' text, each as `[English, Spanish]`; `RULES_DATE` is shown on the page |
 | `src/Screens.tsx` | One component per step |
 | `src/Board.tsx` | The table in pseudo-3D (CSS transforms only) |
-| `src/CardsView.tsx`, `src/data/cards.json` | Which cards to use, by back (names and copies only) |
+| `src/CardsView.tsx`, `src/data/cards.json` | Sorting the cards: into the piles of a game (for play) or by expansion (for the box); names and copies only |
+| `src/piles.ts` | Which pile each set of cards goes into, for play and for storage (`tests/piles.test.ts`) |
 | `tools/make-textures.mjs` | Generates the wood and paper textures |
 | `src/data/sigils.json` | The sigil list |
 | `src/TableTracker.tsx` | The bones and the damage on each space during a round |

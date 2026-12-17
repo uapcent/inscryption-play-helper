@@ -378,7 +378,13 @@ footer .install-hint { margin: 0 0 8px; padding: 8px 12px; color: var(--text); f
 .group-count { flex: none; min-width: 34px; text-align: center; font-family: var(--heading); font-size: 1.15rem; color: var(--blood); }
 .card-names { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 3px 12px; margin: 0; padding: 4px 14px 12px; list-style: none; font-size: 0.95rem; line-height: 1.3; border-top: 1px dashed rgb(60 35 15 / 0.4); padding-top: 8px; }
 .card-names i { color: var(--ink-muted); font-style: normal; font-size: 0.86rem; }
-.card-groups.out .card-group { filter: saturate(0.55) brightness(0.8); }
+.card-group.out { filter: saturate(0.55) brightness(0.8); }
+.sort-mode { display: flex; gap: 4px; margin: 4px 0 10px; }
+.sort-mode button { flex: 1; min-height: 44px; }
+.sort-mode button.on { color: var(--ink); background: var(--paper) url('/textures/paper.webp'); border-color: #000; font-weight: 700; }
+.pile-part h4 { margin: 0; padding: 8px 14px 0; font-family: var(--heading); font-weight: 400; font-size: 0.92rem; color: var(--ink-muted); border-top: 1px dashed rgb(60 35 15 / 0.4); }
+.pile-part h4 i { font-style: normal; color: var(--blood); }
+.pile-part h4 + .card-names { border-top: 0; padding-top: 2px; }
 .warning { padding: 8px 12px; color: #ffd9a6; font-size: 0.94rem; border-left: 3px solid var(--accent); background: rgb(8 4 2 / 0.72); }
 
 .pick-list .choice.selected:disabled { opacity: 1; }

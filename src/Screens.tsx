@@ -76,7 +76,7 @@ export function CardsScreen({ g, move }: ScreenProps) {
   const t = useT();
   return (
     <>
-      <CardsView kaycee={g.kaycee} pelts={g.pelts} />
+      <CardsView kaycee={g.kaycee} pelts={g.pelts} names={g.names} />
       <Next label={t(['To the table', 'A la mesa'])} onClick={() => move(G.toPrepare)} />
     </>
   );
