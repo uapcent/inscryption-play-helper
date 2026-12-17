@@ -23,11 +23,21 @@ jobs:
         with:
           node-version: 24
           cache: npm
+          cache-dependency-path: |
+            package-lock.json
+            planner/package-lock.json
       - run: npm ci
       - run: npm test
       - run: npm run build
         env:
           BASE_PATH: /${{ github.event.repository.name }}/
+      # The print planner, at /planner/: a desktop tool, left out of the helper's offline cache.
+      - run: npm ci
+        working-directory: planner
+      - run: npm run build -- --outDir ../dist/planner --emptyOutDir
+        working-directory: planner
+        env:
+          BASE_PATH: /${{ github.event.repository.name }}/planner/
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

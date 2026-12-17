@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import { test } from 'node:test';
 import { CARD_GROUPS } from '../src/content.ts';
-import { type GroupData, inPlay, partCards, partCopies, pileCopies, playSections, storageSections } from '../src/piles.ts';
+import { type GroupData, inPlay, partCards, partCopies, pickByName, pileCopies, playSections, storageSections } from '../src/piles.ts';
 
 const groups = JSON.parse(fs.readFileSync(new URL('../src/data/cards.json', import.meta.url), 'utf8')) as GroupData[];
 const total = (id: string) => groups.find((g) => g.id === id)!.cards.reduce((n, c) => n + c.qty, 0);
@@ -51,4 +51,15 @@ test('for storage, every group is in its own expansion once', () => {
   assert.deepEqual([...seen].sort(), groups.map((g) => g.id).sort());
   const all = sections.flatMap((s) => s.piles).reduce((n, p) => n + pileCopies(p, groups), 0);
   assert.equal(all, 369);
+});
+
+test('cards that share a back with a bigger pile are picked out by name', () => {
+  // Kaycee's creatures share the base creatures' back: stored by expansion, they're picked out by name.
+  const backOf = (card: string, group: string) => (group.endsWith(':creatures') ? 'common' : `back-of-${group}`);
+  const marked = pickByName(storageSections(), groups, backOf);
+  assert.deepEqual(marked.get('store:kaycee:creatures'), [{ back: 'common', copies: 46 }]);
+  assert.equal(marked.get('store:base:creatures'), undefined);
+  assert.equal(marked.get('store:base:items'), undefined);
+  // In play they all go to the draw pile, so none of the creatures is picked out.
+  assert.ok(!pickByName(playSections(true, true), groups, backOf).get('draw')?.some((x) => x.back === 'common'));
 });

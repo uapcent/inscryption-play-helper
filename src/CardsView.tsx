@@ -2,25 +2,26 @@ import { useContext, useState } from 'react';
 import { CARD_GROUPS } from './content';
 import { GROUPS } from './CardSheet';
 import { CARD_NOTES } from './notes';
-import { inPlay, partCards, partCopies, pileBacks, pileCopies, playSections, sectionCopies, storageSections, type Pile } from './piles';
+import { inPlay, partCards, partCopies, pickByName, pileBackCounts, pileCopies, playSections, sectionCopies, storageSections, type Pile } from './piles';
+import { backName, backOf, backUrl } from './printed';
 import { CardSheetContext, iconUrl, useT } from './ui';
 
 /** Lower case without accents, so "vibora" finds "Víbora". */
 const plain = (s: string) => s.normalize('NFD').replace(/\p{Diacritic}/gu, '').toLowerCase();
 
-/** A small fan of the pile's backs: one of each back it mixes, or more of the one back for a bigger pile. */
+/** A small fan of the pile's printed backs: one of each back it mixes, or more of the one back for a bigger pile. */
 function Backs({ backs, count }: { backs: string[]; count: number }) {
   const shown = backs.length > 1 ? backs.slice(0, 3) : Array.from({ length: Math.min(3, Math.ceil(count / 4)) }, () => backs[0]);
   return (
     <span className="back-fan" aria-hidden="true">
       {shown.map((back, i) => (
-        <img key={i} src={iconUrl(`backs/${back}`)} alt="" style={{ transform: `translateX(${(i - (shown.length - 1)) * 5}px) rotate(${(i - (shown.length - 1)) * 5}deg)` }} />
+        <img key={i} src={backUrl(back)} alt="" style={{ transform: `translateX(${(i - (shown.length - 1)) * 5}px) rotate(${(i - (shown.length - 1)) * 5}deg)` }} />
       ))}
     </span>
   );
 }
 
-function PileRow({ pile, i, names, out }: { pile: Pile; i: number; names: [string, string]; out?: boolean }) {
+function PileRow({ pile, i, names, out, byName }: { pile: Pile; i: number; names: [string, string]; out?: boolean; byName?: { back: string; copies: number }[] }) {
   const t = useT();
   const open = useContext(CardSheetContext);
   const n = pileCopies(pile, GROUPS);
@@ -30,11 +31,15 @@ function PileRow({ pile, i, names, out }: { pile: Pile; i: number; names: [strin
   return (
     <details className={`card-group${out ? ' out' : ''}`} style={{ animationDelay: `${Math.min(i, 10) * 45}ms` }}>
       <summary>
-        <Backs backs={pileBacks(pile, GROUPS)} count={n} />
+        <Backs backs={[...pileBackCounts(pile, GROUPS, backOf)].sort((a, b) => b[1] - a[1]).map(([b]) => b)} count={n} />
         <span className="group-text">
           <b>{title}</b>
           {pile.note && <small>{t(pile.note)}</small>}
-          {pile.byName && <em>{t(['Pick out by name: it shares its back', 'Sácalas por su nombre: comparten dorso'])}</em>}
+          {byName?.map((s) => (
+            <em key={s.back}>{s.copies === n
+              ? t([`Pick out by name: ${t(backName(s.back)).toLowerCase()}`, `Sácalas por su nombre: ${t(backName(s.back)).toLowerCase()}`])
+              : t([`Pick ${s.copies} out by name: ${t(backName(s.back)).toLowerCase()}`, `Saca ${s.copies} por su nombre: ${t(backName(s.back)).toLowerCase()}`])}</em>
+          ))}
         </span>
         <span className="group-count">{n}</span>
       </summary>
@@ -73,6 +78,7 @@ export function CardsView({ kaycee, pelts, names = ['', ''] }: { kaycee: boolean
     : [];
   const sections = mode === 'play' ? playSections(kaycee, pelts) : storageSections();
   const box = sections.find((s) => s.id === 'box');
+  const byName = pickByName(sections, GROUPS, backOf);
   let i = 0;
   // The search box stays at the same place in the page whatever is typed: if React rebuilt it, it
   // would lose the focus and a phone would hide its keyboard after the first letter.
@@ -93,7 +99,7 @@ export function CardsView({ kaycee, pelts, names = ['', ''] }: { kaycee: boolean
             {found.map(({ c, g, left }) => (
               <li key={c.id}>
                 <button type="button" className="found-card" onClick={() => open(c.id)}>
-                  <img src={iconUrl(`backs/${g.back}`)} alt="" />
+                  <img src={backUrl(backOf(c.id, g.id))} alt="" />
                   <span><b>{t(c.name)}</b>{left && <em>{t(['In the box this game', 'En la caja en esta partida'])}</em>}</span>
                   {CARD_NOTES[c.id]?.tutorial && <small>{t(['Tutorial', 'Tutorial'])}</small>}
                 </button>
@@ -110,10 +116,10 @@ export function CardsView({ kaycee, pelts, names = ['', ''] }: { kaycee: boolean
               ? <p className="muted">{t(['Nothing: you’re playing with everything.', 'Nada: jugáis con todo.'])}</p>
               : (
                 <>
-                  {s === box && s.piles.some((p) => p.byName) && (
+                  {s === box && s.piles.some((p) => byName.has(p.id)) && (
                     <p className="warning">{t(['Careful: some of these share a back with cards you’re using, so pull them out by name. They’re marked below.', 'Ojo: algunas comparten dorso con cartas que sí usáis, así que sacadlas por su nombre. Están marcadas abajo.'])}</p>
                   )}
-                  <div className="card-groups">{s.piles.map((p) => <PileRow key={p.id} pile={p} i={i++} names={names} out={s === box} />)}</div>
+                  <div className="card-groups">{s.piles.map((p) => <PileRow key={p.id} pile={p} i={i++} names={names} out={s === box} byName={byName.get(p.id)} />)}</div>
                 </>
               )}
           </section>

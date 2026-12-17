@@ -24,8 +24,9 @@ function serviceWorker(): Plugin {
         }
       };
       walk(outDir);
-      // Every browser with a service worker reads woff2: the older .woff copies stay online only.
-      const offline = files.filter((f) => f !== 'sw.js' && !f.endsWith('.woff') && !f.endsWith('.map')).sort();
+      // The planner (built into dist/planner by the workflow) stays online only, and so do the older .woff fonts:
+      // every browser with a service worker reads woff2.
+      const offline = files.filter((f) => f !== 'sw.js' && !f.startsWith('planner/') && !f.endsWith('.woff') && !f.endsWith('.map')).sort();
       const template = fs.readFileSync('tools/service-worker.js', 'utf8');
       const hash = createHash('sha256').update(template);
       for (const f of offline) hash.update(f).update(fs.readFileSync(path.join(outDir, f)));

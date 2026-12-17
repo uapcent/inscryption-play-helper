@@ -219,7 +219,7 @@ export function App() {
         </p>
       </footer>
       {musicSheet && <MusicSheet on={musicOn} setOn={setMusicOn} volume={volume} setVolume={setVolume} tracks={tracks} setSlot={setSlot} onClose={() => setMusicSheet(false)} />}
-      {sheet && <CardSheet key={sheet} id={sheet} kaycee={game.kaycee} onClose={() => setSheet(null)} />}
+      {sheet && <CardSheet key={sheet} id={sheet} kaycee={game.kaycee} pelts={game.pelts} onClose={() => setSheet(null)} />}
     </CardSheetContext.Provider>
     </LiteContext.Provider>
     </LangContext.Provider>

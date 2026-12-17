@@ -21,6 +21,19 @@ every file of the site. During a game the screen stays on.
 Unofficial and fan-made. The rules are a modified version of [CrypticCrafter's](https://www.crypticcrafter.com), with
 house rules for Kaycee's Mod. Inscryption and its art belong to Daniel Mullins Games.
 
+## The print planner
+
+`planner/` is the print planner (it was the InscryptionCards repo): it decides which cards to print, in which art,
+with which back. It is its own app (`cd planner && npm install && npm run dev`, see `planner/README.md`) and is
+published at `/planner/` next to the helper. It stays out of the helper's offline cache.
+
+The helper shows the cards as the planner would print them today: `tools/printed-cards.mjs` (`npm run cards`, run by
+itself before `dev`, `build` and `test`) reads the planner's card list and saved state (`planner/data/memory/state.json`:
+the art style, edges and your own art) and writes small copies of each front and back to `public/printed/` and the list
+to `src/data/printed.json` (both generated, not committed). So a change saved in the planner shows in the helper at the
+next build. The backs drive the sorting: when two piles share a printed back, the bigger one is sorted by its back and
+the other one's cards are picked out by name.
+
 ## Run
 
 ```bash
@@ -38,7 +51,9 @@ npm test
 | `src/Screens.tsx` | One component per step |
 | `src/Board.tsx` | The table in pseudo-3D (CSS transforms only) |
 | `src/CardsView.tsx`, `src/data/cards.json` | Sorting the cards: into the piles of a game (for play) or by expansion (for the box); names and copies only |
-| `src/piles.ts` | Which pile each set of cards goes into, for play and for storage (`tests/piles.test.ts`) |
+| `src/piles.ts` | Which pile each set of cards goes into, for play and for storage, and which to pick out by name (`tests/piles.test.ts`) |
+| `src/printed.ts`, `tools/printed-cards.mjs` | The printed cards, from the planner: each card's front and back |
+| `planner/` | The print planner, its art and saved state |
 | `tools/make-textures.mjs` | Generates the wood and paper textures |
 | `src/data/sigils.json` | The sigil list |
 | `src/TableTracker.tsx` | The bones and the damage on each space during a round |

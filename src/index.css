@@ -429,6 +429,29 @@ footer .install-hint { margin: 0 0 8px; padding: 8px 12px; color: var(--text); f
 .piece-badge { position: absolute; left: 50%; bottom: calc(var(--u) * 54); padding: calc(var(--u) * 2) calc(var(--u) * 6); transform: translateX(-50%) translateZ(calc(var(--u) * 18)); white-space: nowrap; overflow-wrap: normal; font: 400 calc(var(--u) * 13) / 1.15 var(--heading); color: var(--ink); background: var(--accent); border-radius: calc(var(--u) * 4); box-shadow: 0 0 0 calc(var(--u) * 1) #000; }
 .side-name { display: flex; align-items: center; justify-content: center; font-size: calc(var(--u) * 12); line-height: 1; writing-mode: vertical-rl; rotate: 180deg; color: rgb(240 160 95 / 0.9); }
 .sheet-head.small img { width: 32px; height: 49px; }
+.sheet-head:not(.small) { flex-wrap: wrap; align-items: flex-start; }
+.sheet-head:not(.small) > div { flex: 1 1 200px; }
+/* the printed card: front large, its back peeking out from behind; tap to turn it over */
+.printed { flex: none; margin: 0 auto; display: flex; flex-direction: column; align-items: center; gap: 6px; }
+.printed figcaption { color: var(--muted); font-size: 0.88rem; }
+.printed-turn { position: relative; width: 158px; height: 240px; padding: 0; background: none; border: 0; box-shadow: none; perspective: 900px; cursor: pointer; }
+.printed-turn:active:not(:disabled) { transform: none; }
+.printed-turn img, .plain-front { display: block; width: 150px; height: 228px; border-radius: 6px; box-shadow: 0 4px 10px rgb(0 0 0 / 0.7); }
+.printed-turn img { object-fit: cover; }
+.printed-peek { position: absolute; left: 8px; top: 2px; transform: rotate(7deg); transform-origin: 50% 100%; filter: brightness(0.8); }
+.printed-flip { position: absolute; left: 0; top: 10px; transform-style: preserve-3d; transition: transform 0.45s ease; }
+.printed-turn.turned .printed-flip { transform: rotateY(180deg); }
+.printed-side { display: block; backface-visibility: hidden; }
+.printed-back { position: absolute; inset: 0; transform: rotateY(180deg); }
+.lite .printed-flip { transition: none; }
+.plain-front { box-sizing: border-box; display: flex; flex-direction: column; align-items: center; justify-content: space-between; padding: 14px 10px; color: var(--ink); text-align: center; background: var(--paper) url('/textures/paper.webp'); border: 2px solid #2a1a0e; }
+.plain-front b { font-family: var(--heading); font-weight: 400; font-size: 1.05rem; line-height: 1.15; }
+.plain-sigils { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; }
+.plain-front .plain-sigils img { width: 44px; height: 44px; border-radius: 0; box-shadow: none; image-rendering: pixelated; }
+.plain-front small { color: var(--ink-muted); font-size: 0.8rem; }
+.card-where { display: grid; grid-template-columns: auto 1fr; gap: 2px 10px; margin: 8px 0 0; font-size: 0.94rem; }
+.card-where dt { color: var(--muted); }
+.card-where dd { margin: 0; color: var(--text); }
 .sheet-head.small h2 { font-size: 1.15rem; }
 .sheet-head.small .note { display: none; }
 .cf-sigil.two-0 { left: 18%; top: 72%; width: 28%; }
