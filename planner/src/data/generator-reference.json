@@ -1,0 +1,957 @@
+{
+ "adder": {
+  "frame": "card_empty",
+  "portrait": "portrait_adder",
+  "tribe": "tribeicon_reptile",
+  "cost": "cost_2blood",
+  "sigils": [
+   "ability_deathtouch"
+  ],
+  "attack": "1",
+  "health": "1"
+ },
+ "alpha": {
+  "frame": "card_empty",
+  "portrait": "portrait_alpha",
+  "tribe": "tribeicon_canine",
+  "cost": "cost_5bone",
+  "sigils": [
+   "ability_buffneighbours"
+  ],
+  "attack": "1",
+  "health": "2"
+ },
+ "amalgam": {
+  "frame": "card_empty_rare",
+  "portrait": "portrait_amalgam",
+  "tribe": [
+   "tribeicon_bird",
+   "tribeicon_canine",
+   "tribeicon_hooved",
+   "tribeicon_reptile",
+   "tribeicon_insect"
+  ],
+  "cost": "cost_2blood",
+  "sigils": [],
+  "attack": "3",
+  "health": "3"
+ },
+ "amoeba": {
+  "frame": "card_empty_rare",
+  "portrait": "portrait_amoeba",
+  "tribe": null,
+  "cost": "cost_1bone",
+  "sigils": [
+   "ability_randomability"
+  ],
+  "attack": "1",
+  "health": "2"
+ },
+ "ant_queen": {
+  "frame": "card_empty",
+  "portrait": "portrait_antqueen",
+  "tribe": "tribeicon_insect",
+  "cost": "cost_2blood",
+  "sigils": [
+   "ability_drawant"
+  ],
+  "attack": "icon:ants",
+  "health": "3"
+ },
+ "bait_bucket": {
+  "frame": "card_terrain_empty",
+  "portrait": null,
+  "tribe": null,
+  "cost": null,
+  "sigils": [],
+  "attack": null,
+  "health": null
+ },
+ "bat": {
+  "frame": "card_empty",
+  "portrait": "portrait_bat",
+  "tribe": null,
+  "cost": "cost_4bone",
+  "sigils": [
+   "ability_flying"
+  ],
+  "attack": "2",
+  "health": "1"
+ },
+ "beaver": {
+  "frame": "card_empty",
+  "portrait": "portrait_beaver",
+  "tribe": null,
+  "cost": "cost_2blood",
+  "sigils": [
+   "ability_createdams"
+  ],
+  "attack": "1",
+  "health": "3"
+ },
+ "bee": {
+  "frame": "card_empty",
+  "portrait": "portrait_bee",
+  "tribe": "tribeicon_insect",
+  "cost": null,
+  "sigils": [
+   "ability_flying"
+  ],
+  "attack": "1",
+  "health": "1"
+ },
+ "beehive": {
+  "frame": "card_empty",
+  "portrait": "portrait_beehive",
+  "tribe": "tribeicon_insect",
+  "cost": "cost_1blood",
+  "sigils": [
+   "ability_beesonhit"
+  ],
+  "attack": "0",
+  "health": "2"
+ },
+ "black_goat": {
+  "frame": "card_empty",
+  "portrait": "portrait_goat",
+  "tribe": "tribeicon_hooved",
+  "cost": "cost_1blood",
+  "sigils": [
+   "ability_tripleblood"
+  ],
+  "attack": "0",
+  "health": "1"
+ },
+ "black_goat_sexy": {
+  "frame": "card_empty",
+  "portrait": "portrait_goat_sexy",
+  "tribe": "tribeicon_hooved",
+  "cost": "cost_1blood",
+  "sigils": [
+   "ability_tripleblood"
+  ],
+  "attack": "0",
+  "health": "1"
+ },
+ "bloodhound": {
+  "frame": "card_empty",
+  "portrait": "portrait_bloodhound",
+  "tribe": "tribeicon_canine",
+  "cost": "cost_2blood",
+  "sigils": [
+   "ability_guarddog"
+  ],
+  "attack": "2",
+  "health": "3"
+ },
+ "boulder": {
+  "frame": "card_terrain_empty",
+  "portrait": "portrait_boulder",
+  "tribe": null,
+  "cost": null,
+  "sigils": [],
+  "attack": null,
+  "health": null
+ },
+ "bullfrog": {
+  "frame": "card_empty",
+  "portrait": "portrait_bullfrog",
+  "tribe": "tribeicon_reptile",
+  "cost": "cost_1blood",
+  "sigils": [
+   "ability_reach"
+  ],
+  "attack": "1",
+  "health": "2"
+ },
+ "caged_wolf": {
+  "frame": "card_terrain_empty",
+  "portrait": "portrait_cagedwolf",
+  "tribe": "tribeicon_canine",
+  "cost": "cost_2blood",
+  "sigils": [],
+  "attack": null,
+  "health": null
+ },
+ "cat": {
+  "frame": "card_empty",
+  "portrait": "portrait_cat",
+  "tribe": null,
+  "cost": "cost_1blood",
+  "sigils": [
+   "ability_sacrificial"
+  ],
+  "attack": "0",
+  "health": "1"
+ },
+ "child_13": {
+  "frame": "card_empty_rare",
+  "portrait": "portrait_jerseydevil_sleeping",
+  "tribe": "tribeicon_hooved",
+  "cost": "cost_1blood",
+  "sigils": [
+   "ability_sacrificial"
+  ],
+  "attack": "0",
+  "health": "1"
+ },
+ "child_13_awake": {
+  "frame": "card_empty_rare",
+  "portrait": "portrait_jerseydevil",
+  "tribe": "tribeicon_hooved",
+  "cost": "cost_1blood",
+  "sigils": [
+   "ability_sacrificial",
+   "ability_flying"
+  ],
+  "attack": "2",
+  "health": "1"
+ },
+ "chime": {
+  "frame": "card_terrain_empty",
+  "portrait": "portrait_dausbell",
+  "tribe": null,
+  "cost": null,
+  "sigils": [],
+  "attack": null,
+  "health": null
+ },
+ "cockroach": {
+  "frame": "card_empty",
+  "portrait": "portrait_cockroach",
+  "tribe": "tribeicon_insect",
+  "cost": "cost_4bone",
+  "sigils": [
+   "ability_drawcopyondeath"
+  ],
+  "attack": "1",
+  "health": "1"
+ },
+ "corpse_maggots": {
+  "frame": "card_empty",
+  "portrait": "portrait_maggots",
+  "tribe": "tribeicon_insect",
+  "cost": "cost_5bone",
+  "sigils": [
+   "ability_corpseeater"
+  ],
+  "attack": "1",
+  "health": "2"
+ },
+ "coyote": {
+  "frame": "card_empty",
+  "portrait": "portrait_coyote",
+  "tribe": "tribeicon_canine",
+  "cost": "cost_4bone",
+  "sigils": [],
+  "attack": "2",
+  "health": "1"
+ },
+ "dam": {
+  "frame": "card_terrain_empty",
+  "portrait": "portrait_dam",
+  "tribe": null,
+  "cost": null,
+  "sigils": [],
+  "attack": null,
+  "health": null
+ },
+ "elk": {
+  "frame": "card_empty",
+  "portrait": "portrait_deer",
+  "tribe": "tribeicon_hooved",
+  "cost": "cost_2blood",
+  "sigils": [
+   "ability_strafe"
+  ],
+  "attack": "2",
+  "health": "4"
+ },
+ "elk_fawn": {
+  "frame": "card_empty",
+  "portrait": "portrait_deercub",
+  "tribe": "tribeicon_hooved",
+  "cost": "cost_1blood",
+  "sigils": [
+   "ability_strafe",
+   "ability_evolve_1"
+  ],
+  "attack": "1",
+  "health": "1"
+ },
+ "field_mice": {
+  "frame": "card_empty",
+  "portrait": "portrait_fieldmice",
+  "tribe": null,
+  "cost": "cost_2blood",
+  "sigils": [
+   "ability_drawcopy"
+  ],
+  "attack": "2",
+  "health": "2"
+ },
+ "frozen_opossum": {
+  "frame": "card_terrain_empty",
+  "portrait": "portrait_frozen_opossum",
+  "tribe": null,
+  "cost": null,
+  "sigils": [
+   "ability_icecube"
+  ],
+  "attack": "0",
+  "health": "5"
+ },
+ "furry_tail": {
+  "frame": "card_empty",
+  "portrait": "portrait_canine_tail",
+  "tribe": null,
+  "cost": null,
+  "sigils": [],
+  "attack": "0",
+  "health": "2"
+ },
+ "geck": {
+  "frame": "card_empty_rare",
+  "portrait": "portrait_geck",
+  "tribe": "tribeicon_reptile",
+  "cost": null,
+  "sigils": [],
+  "attack": "1",
+  "health": "1"
+ },
+ "gold_nugget": {
+  "frame": "card_terrain_empty",
+  "portrait": null,
+  "tribe": null,
+  "cost": null,
+  "sigils": [],
+  "attack": null,
+  "health": null
+ },
+ "golden_pelt": {
+  "frame": "card_terrain_empty",
+  "portrait": null,
+  "tribe": null,
+  "cost": null,
+  "sigils": [],
+  "attack": null,
+  "health": null
+ },
+ "grand_fir": {
+  "frame": "card_terrain_empty",
+  "portrait": "portrait_tree",
+  "tribe": null,
+  "cost": null,
+  "sigils": [],
+  "attack": null,
+  "health": null
+ },
+ "great_white": {
+  "frame": "card_empty",
+  "portrait": null,
+  "tribe": null,
+  "cost": "cost_3blood",
+  "sigils": [],
+  "attack": "4",
+  "health": "2"
+ },
+ "greater_smoke": {
+  "frame": "card_empty",
+  "portrait": null,
+  "tribe": null,
+  "cost": null,
+  "sigils": [],
+  "attack": "1",
+  "health": "3"
+ },
+ "grizzly": {
+  "frame": "card_empty",
+  "portrait": "portrait_grizzly",
+  "tribe": null,
+  "cost": "cost_3blood",
+  "sigils": [],
+  "attack": "4",
+  "health": "6"
+ },
+ "hungry_child": {
+  "frame": "card_empty_nostats",
+  "portrait": null,
+  "tribe": null,
+  "cost": null,
+  "sigils": [],
+  "attack": null,
+  "health": null
+ },
+ "kingfisher": {
+  "frame": "card_empty",
+  "portrait": "portrait_kingfisher",
+  "tribe": "tribeicon_bird",
+  "cost": "cost_1blood",
+  "sigils": [
+   "ability_flying",
+   "ability_submerge"
+  ],
+  "attack": "1",
+  "health": "1"
+ },
+ "leaping_trap": {
+  "frame": "card_terrain_empty",
+  "portrait": "portrait_trap",
+  "tribe": null,
+  "cost": null,
+  "sigils": [],
+  "attack": null,
+  "health": null
+ },
+ "leshy": {
+  "frame": "card_empty_rare",
+  "portrait": null,
+  "tribe": null,
+  "cost": null,
+  "sigils": [],
+  "attack": null,
+  "health": null
+ },
+ "long_elk": {
+  "frame": "card_empty_rare",
+  "portrait": null,
+  "tribe": "tribeicon_hooved",
+  "cost": "cost_4bone",
+  "sigils": [
+   "ability_strafe",
+   "ability_deathtouch"
+  ],
+  "attack": "1",
+  "health": "2"
+ },
+ "magpie": {
+  "frame": "card_empty",
+  "portrait": "portrait_magpie",
+  "tribe": "tribeicon_bird",
+  "cost": "cost_2blood",
+  "sigils": [
+   "ability_flying",
+   "ability_tutor"
+  ],
+  "attack": "1",
+  "health": "1"
+ },
+ "mantis": {
+  "frame": "card_empty",
+  "portrait": "portrait_mantis",
+  "tribe": "tribeicon_insect",
+  "cost": "cost_1blood",
+  "sigils": [
+   "ability_splitstrike"
+  ],
+  "attack": "1",
+  "health": "1"
+ },
+ "mantis_god": {
+  "frame": "card_empty_rare",
+  "portrait": "portrait_mantisgod",
+  "tribe": "tribeicon_insect",
+  "cost": "cost_1blood",
+  "sigils": [
+   "ability_tristrike"
+  ],
+  "attack": "1",
+  "health": "1"
+ },
+ "mole": {
+  "frame": "card_empty",
+  "portrait": "portrait_mole",
+  "tribe": null,
+  "cost": "cost_1blood",
+  "sigils": [
+   "ability_whackamole"
+  ],
+  "attack": "0",
+  "health": "4"
+ },
+ "mole_man": {
+  "frame": "card_empty_rare",
+  "portrait": "portrait_moleman",
+  "tribe": null,
+  "cost": "cost_1blood",
+  "sigils": [
+   "ability_whackamole",
+   "ability_reach"
+  ],
+  "attack": "0",
+  "health": "6"
+ },
+ "moose_buck": {
+  "frame": "card_empty",
+  "portrait": null,
+  "tribe": "tribeicon_hooved",
+  "cost": "cost_3blood",
+  "sigils": [
+   "ability_strafepush"
+  ],
+  "attack": "3",
+  "health": "7"
+ },
+ "mothman": {
+  "frame": "card_empty_rare",
+  "portrait": "portrait_mothman_3",
+  "tribe": "tribeicon_insect",
+  "cost": "cost_1blood",
+  "sigils": [
+   "ability_flying"
+  ],
+  "attack": "7",
+  "health": "3"
+ },
+ "opossum": {
+  "frame": "card_empty",
+  "portrait": "portrait_opossum",
+  "tribe": null,
+  "cost": "cost_1bone",
+  "sigils": [],
+  "attack": "1",
+  "health": "1"
+ },
+ "ouroboros": {
+  "frame": "card_empty_rare",
+  "portrait": "portrait_ouroboros",
+  "tribe": "tribeicon_reptile",
+  "cost": "cost_2blood",
+  "sigils": [
+   "ability_drawcopyondeath"
+  ],
+  "attack": null,
+  "health": null
+ },
+ "pack_mule": {
+  "frame": "card_empty",
+  "portrait": "portrait_mule",
+  "tribe": "tribeicon_hooved",
+  "cost": null,
+  "sigils": [
+   "ability_strafe"
+  ],
+  "attack": "0",
+  "health": "5"
+ },
+ "pack_rat": {
+  "frame": "card_empty_rare",
+  "portrait": "portrait_packrat",
+  "tribe": null,
+  "cost": "cost_2blood",
+  "sigils": [
+   "ability_randomconsumable"
+  ],
+  "attack": "2",
+  "health": "2"
+ },
+ "porcupine": {
+  "frame": "card_empty",
+  "portrait": "portrait_porcupine",
+  "tribe": null,
+  "cost": "cost_1blood",
+  "sigils": [
+   "ability_sharp"
+  ],
+  "attack": "1",
+  "health": "2"
+ },
+ "pronghorn": {
+  "frame": "card_empty",
+  "portrait": null,
+  "tribe": "tribeicon_hooved",
+  "cost": "cost_2blood",
+  "sigils": [
+   "ability_strafe",
+   "ability_splitstrike"
+  ],
+  "attack": "1",
+  "health": "3"
+ },
+ "rabbit": {
+  "frame": "card_empty",
+  "portrait": "portrait_rabbit",
+  "tribe": null,
+  "cost": null,
+  "sigils": [],
+  "attack": "0",
+  "health": "1"
+ },
+ "rabbit_pelt": {
+  "frame": "card_terrain_empty",
+  "portrait": "portrait_pelt_hare",
+  "tribe": null,
+  "cost": null,
+  "sigils": [],
+  "attack": null,
+  "health": null
+ },
+ "rat_king": {
+  "frame": "card_empty",
+  "portrait": "portrait_ratking",
+  "tribe": null,
+  "cost": "cost_2blood",
+  "sigils": [
+   "ability_quadruplebones"
+  ],
+  "attack": "2",
+  "health": "1"
+ },
+ "rattler": {
+  "frame": "card_empty",
+  "portrait": "portrait_rattler",
+  "tribe": "tribeicon_reptile",
+  "cost": "cost_6bone",
+  "sigils": [],
+  "attack": "3",
+  "health": "1"
+ },
+ "raven": {
+  "frame": "card_empty",
+  "portrait": "portrait_raven",
+  "tribe": "tribeicon_bird",
+  "cost": "cost_2blood",
+  "sigils": [
+   "ability_flying"
+  ],
+  "attack": "2",
+  "health": "3"
+ },
+ "raven_egg": {
+  "frame": "card_empty",
+  "portrait": "portrait_ravenegg",
+  "tribe": "tribeicon_bird",
+  "cost": "cost_1blood",
+  "sigils": [
+   "ability_evolve_1"
+  ],
+  "attack": "0",
+  "health": "2"
+ },
+ "ring_worm": {
+  "frame": "card_empty",
+  "portrait": "portrait_ringworm",
+  "tribe": "tribeicon_insect",
+  "cost": "cost_1blood",
+  "sigils": [],
+  "attack": "0",
+  "health": "1"
+ },
+ "river_otter": {
+  "frame": "card_empty",
+  "portrait": "portrait_otter",
+  "tribe": null,
+  "cost": "cost_1blood",
+  "sigils": [
+   "ability_submerge"
+  ],
+  "attack": "1",
+  "health": "1"
+ },
+ "river_snapper": {
+  "frame": "card_empty",
+  "portrait": "portrait_turtle",
+  "tribe": "tribeicon_reptile",
+  "cost": "cost_2blood",
+  "sigils": [],
+  "attack": "1",
+  "health": "6"
+ },
+ "skink": {
+  "frame": "card_empty",
+  "portrait": "portrait_skink",
+  "tribe": "tribeicon_reptile",
+  "cost": "cost_1blood",
+  "sigils": [
+   "ability_tailonhit"
+  ],
+  "attack": "1",
+  "health": "2"
+ },
+ "skunk": {
+  "frame": "card_empty",
+  "portrait": "portrait_skunk",
+  "tribe": null,
+  "cost": "cost_1blood",
+  "sigils": [
+   "ability_debuffenemy"
+  ],
+  "attack": "0",
+  "health": "3"
+ },
+ "snowy_fir": {
+  "frame": "card_terrain_empty",
+  "portrait": "portrait_tree_snowcovered",
+  "tribe": null,
+  "cost": null,
+  "sigils": [],
+  "attack": null,
+  "health": null
+ },
+ "sparrow": {
+  "frame": "card_empty",
+  "portrait": null,
+  "tribe": "tribeicon_bird",
+  "cost": "cost_1blood",
+  "sigils": [
+   "ability_flying"
+  ],
+  "attack": "1",
+  "health": "2"
+ },
+ "squid_bell": {
+  "frame": "card_empty",
+  "portrait": "portrait_squidbell",
+  "tribe": null,
+  "cost": "cost_2blood",
+  "sigils": [],
+  "attack": "icon:bell",
+  "health": "3"
+ },
+ "squid_cards": {
+  "frame": "card_empty",
+  "portrait": "portrait_squidcards",
+  "tribe": null,
+  "cost": "cost_1blood",
+  "sigils": [],
+  "attack": "icon:cardsinhand",
+  "health": "1"
+ },
+ "squid_mirror": {
+  "frame": "card_empty",
+  "portrait": "portrait_squidmirror",
+  "tribe": null,
+  "cost": "cost_1blood",
+  "sigils": [],
+  "attack": null,
+  "health": "3"
+ },
+ "squirrel": {
+  "frame": "card_empty",
+  "portrait": "portrait_squirrel",
+  "tribe": null,
+  "cost": null,
+  "sigils": [],
+  "attack": "0",
+  "health": "1"
+ },
+ "starvation": {
+  "frame": "card_empty",
+  "portrait": "portrait_starvingman",
+  "tribe": null,
+  "cost": null,
+  "sigils": [
+   "ability_preventattack"
+  ],
+  "attack": null,
+  "health": null
+ },
+ "starvation_flying": {
+  "frame": "card_empty",
+  "portrait": "portrait_starvingman",
+  "tribe": null,
+  "cost": null,
+  "sigils": [
+   "ability_preventattack",
+   "ability_flying"
+  ],
+  "attack": null,
+  "health": null
+ },
+ "stinkbug_talking": {
+  "frame": "card_empty",
+  "portrait": null,
+  "tribe": "tribeicon_insect",
+  "cost": "cost_1bone",
+  "sigils": [
+   "ability_debuffenemy"
+  ],
+  "attack": "1",
+  "health": "2"
+ },
+ "stoat_talking": {
+  "frame": "card_empty",
+  "portrait": null,
+  "tribe": null,
+  "cost": "cost_1blood",
+  "sigils": [],
+  "attack": "1",
+  "health": "3"
+ },
+ "strange_frog": {
+  "frame": "card_terrain_empty",
+  "portrait": "portrait_trapfrog",
+  "tribe": null,
+  "cost": "cost_1blood",
+  "sigils": [
+   "ability_reach"
+  ],
+  "attack": "1",
+  "health": "2"
+ },
+ "strange_larva": {
+  "frame": "card_empty_rare",
+  "portrait": "portrait_mothman_1",
+  "tribe": "tribeicon_insect",
+  "cost": "cost_1blood",
+  "sigils": [
+   "ability_evolve_1"
+  ],
+  "attack": "0",
+  "health": "3"
+ },
+ "strange_pupa": {
+  "frame": "card_empty_rare",
+  "portrait": "portrait_mothman_2",
+  "tribe": "tribeicon_insect",
+  "cost": "cost_1blood",
+  "sigils": [
+   "ability_evolve_1"
+  ],
+  "attack": "0",
+  "health": "3"
+ },
+ "stump": {
+  "frame": "card_terrain_empty",
+  "portrait": "portrait_stump",
+  "tribe": null,
+  "cost": null,
+  "sigils": [],
+  "attack": null,
+  "health": null
+ },
+ "tail_feathers": {
+  "frame": "card_empty",
+  "portrait": "portrait_bird_tail",
+  "tribe": null,
+  "cost": null,
+  "sigils": [],
+  "attack": "0",
+  "health": "2"
+ },
+ "the_daus": {
+  "frame": "card_empty_rare",
+  "portrait": "portrait_daus",
+  "tribe": null,
+  "cost": "cost_2blood",
+  "sigils": [
+   "ability_createbells"
+  ],
+  "attack": "2",
+  "health": "2"
+ },
+ "the_smoke": {
+  "frame": "card_empty",
+  "portrait": null,
+  "tribe": null,
+  "cost": null,
+  "sigils": [],
+  "attack": "0",
+  "health": "1"
+ },
+ "turkey_vulture": {
+  "frame": "card_empty",
+  "portrait": "portrait_vulture",
+  "tribe": "tribeicon_bird",
+  "cost": "cost_8bone",
+  "sigils": [
+   "ability_flying"
+  ],
+  "attack": "3",
+  "health": "3"
+ },
+ "undead_cat": {
+  "frame": "card_empty",
+  "portrait": "portrait_cat_undead",
+  "tribe": null,
+  "cost": "cost_1blood",
+  "sigils": [],
+  "attack": "3",
+  "health": "6"
+ },
+ "urayuli": {
+  "frame": "card_empty_rare",
+  "portrait": "portrait_urayuli",
+  "tribe": null,
+  "cost": "cost_4blood",
+  "sigils": [],
+  "attack": "7",
+  "health": "7"
+ },
+ "warren": {
+  "frame": "card_terrain_empty",
+  "portrait": "portrait_warren",
+  "tribe": null,
+  "cost": "cost_1blood",
+  "sigils": [
+   "ability_drawrabbits"
+  ],
+  "attack": "0",
+  "health": "2"
+ },
+ "wolf": {
+  "frame": "card_empty",
+  "portrait": "portrait_wolf",
+  "tribe": "tribeicon_canine",
+  "cost": "cost_2blood",
+  "sigils": [],
+  "attack": "3",
+  "health": "2"
+ },
+ "wolf_cub": {
+  "frame": "card_empty",
+  "portrait": "portrait_wolfcub",
+  "tribe": "tribeicon_canine",
+  "cost": "cost_1blood",
+  "sigils": [
+   "ability_evolve_1"
+  ],
+  "attack": "1",
+  "health": "1"
+ },
+ "wolf_pelt": {
+  "frame": "card_terrain_empty",
+  "portrait": "portrait_pelt_wolf",
+  "tribe": null,
+  "cost": null,
+  "sigils": [],
+  "attack": null,
+  "health": null
+ },
+ "wolf_talking": {
+  "frame": "card_empty",
+  "portrait": null,
+  "tribe": "tribeicon_canine",
+  "cost": "cost_1blood",
+  "sigils": [],
+  "attack": "2",
+  "health": "2"
+ },
+ "worker_ant": {
+  "frame": "card_empty",
+  "portrait": "portrait_ant",
+  "tribe": "tribeicon_insect",
+  "cost": "cost_1blood",
+  "sigils": [],
+  "attack": "icon:ants",
+  "health": "2"
+ },
+ "wriggling_leg": {
+  "frame": "card_empty",
+  "portrait": "portrait_insect_tail",
+  "tribe": null,
+  "cost": null,
+  "sigils": [],
+  "attack": "0",
+  "health": "2"
+ },
+ "wriggling_tail": {
+  "frame": "card_empty",
+  "portrait": "portrait_skink_tail",
+  "tribe": null,
+  "cost": null,
+  "sigils": [],
+  "attack": "0",
+  "health": "2"
+ }
+}

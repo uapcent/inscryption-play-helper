@@ -1,0 +1,2092 @@
+{
+  "adder": {
+    "frame": "card_empty",
+    "frameScore": 0.8066,
+    "portrait": "portrait_adder",
+    "portraitScore": 0.9848,
+    "tribe": "tribeicon_reptile",
+    "tribeScore": 0.9412,
+    "cost": "cost_2blood",
+    "costScore": 0.9899,
+    "sigils": [
+      {
+        "name": "ability_deathtouch",
+        "score": 1.0,
+        "rect": [
+          221,
+          733,
+          253,
+          253
+        ]
+      }
+    ],
+    "attack": "1",
+    "attackError": 0.093,
+    "health": "1",
+    "healthError": 0.043
+  },
+  "alpha": {
+    "frame": "card_empty",
+    "frameScore": 0.5628,
+    "portrait": "portrait_alpha",
+    "portraitScore": 0.9504,
+    "tribe": "tribeicon_canine",
+    "tribeScore": 0.8506,
+    "cost": "cost_5bone",
+    "costScore": 0.9766,
+    "sigils": [
+      {
+        "name": "ability_buffneighbours",
+        "score": 1.0,
+        "rect": [
+          221,
+          733,
+          253,
+          253
+        ]
+      }
+    ],
+    "attack": "1",
+    "attackError": 0.099,
+    "health": "2",
+    "healthError": 0.069
+  },
+  "amalgam": {
+    "frame": "card_empty_rare",
+    "frameScore": 0.5781,
+    "portrait": "portrait_amalgam",
+    "portraitScore": 0.9971,
+    "tribe": "tribeicon_bird",
+    "tribeScore": 0.8492,
+    "cost": "cost_2blood",
+    "costScore": 0.9899,
+    "sigils": [],
+    "sigilScore": 0.0,
+    "attack": "3",
+    "attackError": 0.335,
+    "health": "3",
+    "healthError": 0.051
+  },
+  "amoeba": {
+    "frame": "card_empty_rare",
+    "frameScore": 0.5976,
+    "portrait": "portrait_amoeba",
+    "portraitScore": 0.9768,
+    "tribe": null,
+    "tribeScore": 0.7226,
+    "cost": "cost_1bone",
+    "costScore": 0.989,
+    "sigils": [
+      {
+        "name": "ability_randomability",
+        "score": 1.0,
+        "rect": [
+          221,
+          733,
+          253,
+          253
+        ]
+      }
+    ],
+    "attack": "1",
+    "attackError": 0.331,
+    "health": "2",
+    "healthError": 0.069
+  },
+  "ant_queen": {
+    "frame": "card_empty",
+    "frameScore": 0.6303,
+    "portrait": "portrait_antqueen",
+    "portraitScore": 0.9921,
+    "tribe": "tribeicon_insect",
+    "tribeScore": 0.9304,
+    "cost": "cost_2blood",
+    "costScore": 0.9904,
+    "sigils": [
+      {
+        "name": "ability_drawant",
+        "score": 1.0,
+        "rect": [
+          221,
+          733,
+          253,
+          253
+        ]
+      }
+    ],
+    "attack": "icon:ants",
+    "attackError": 0.672,
+    "health": "3",
+    "healthError": 0.046
+  },
+  "bait_bucket": {
+    "frame": "card_terrain_empty",
+    "frameScore": 0.7043,
+    "portrait": null,
+    "portraitScore": 0.735,
+    "tribe": null,
+    "tribeScore": 0.9235,
+    "cost": null,
+    "costScore": 0.0447,
+    "sigils": [],
+    "sigilScore": 0.0,
+    "attack": null,
+    "attackError": 4.05,
+    "health": null,
+    "healthError": 1.64
+  },
+  "bat": {
+    "frame": "card_empty",
+    "frameScore": 0.8305,
+    "portrait": "portrait_bat",
+    "portraitScore": 1.0,
+    "tribe": null,
+    "tribeScore": 0.925,
+    "cost": "cost_4bone",
+    "costScore": 0.9795,
+    "sigils": [
+      {
+        "name": "ability_flying",
+        "score": 1.0,
+        "rect": [
+          221,
+          733,
+          253,
+          253
+        ]
+      }
+    ],
+    "attack": "2",
+    "attackError": 0.203,
+    "health": "1",
+    "healthError": 0.043
+  },
+  "beaver": {
+    "frame": "card_empty",
+    "frameScore": 0.8054,
+    "portrait": "portrait_beaver",
+    "portraitScore": 1.0,
+    "tribe": null,
+    "tribeScore": 0.8662,
+    "cost": "cost_2blood",
+    "costScore": 0.9899,
+    "sigils": [
+      {
+        "name": "ability_createdams",
+        "score": 1.0,
+        "rect": [
+          221,
+          733,
+          253,
+          253
+        ]
+      }
+    ],
+    "attack": "1",
+    "attackError": 0.226,
+    "health": "3",
+    "healthError": 0.046
+  },
+  "bee": {
+    "frame": "card_empty",
+    "frameScore": 0.7905,
+    "portrait": "portrait_bee",
+    "portraitScore": 1.0,
+    "tribe": "tribeicon_insect",
+    "tribeScore": 0.9488,
+    "cost": null,
+    "costScore": 0.0048,
+    "sigils": [
+      {
+        "name": "ability_flying",
+        "score": 1.0,
+        "rect": [
+          221,
+          733,
+          253,
+          253
+        ]
+      }
+    ],
+    "attack": "1",
+    "attackError": 0.254,
+    "health": "1",
+    "healthError": 0.043
+  },
+  "beehive": {
+    "frame": "card_empty",
+    "frameScore": 0.7742,
+    "portrait": "portrait_beehive",
+    "portraitScore": 0.961,
+    "tribe": "tribeicon_insect",
+    "tribeScore": 0.8889,
+    "cost": "cost_1blood",
+    "costScore": 0.9897,
+    "sigils": [
+      {
+        "name": "ability_beesonhit",
+        "score": 1.0,
+        "rect": [
+          221,
+          733,
+          253,
+          253
+        ]
+      }
+    ],
+    "attack": "0",
+    "attackError": 0.128,
+    "health": "2",
+    "healthError": 0.069
+  },
+  "black_goat": {
+    "frame": "card_empty",
+    "frameScore": 0.6787,
+    "portrait": "portrait_goat",
+    "portraitScore": 0.995,
+    "tribe": "tribeicon_hooved",
+    "tribeScore": 0.9289,
+    "cost": "cost_1blood",
+    "costScore": 0.9897,
+    "sigils": [
+      {
+        "name": "ability_tripleblood",
+        "score": 1.0,
+        "rect": [
+          221,
+          733,
+          253,
+          253
+        ]
+      }
+    ],
+    "attack": "0",
+    "attackError": 0.229,
+    "health": "1",
+    "healthError": 0.043
+  },
+  "black_goat_sexy": {
+    "frame": "card_empty",
+    "frameScore": 0.6821,
+    "portrait": "portrait_goat_sexy",
+    "portraitScore": 0.9842,
+    "tribe": "tribeicon_hooved",
+    "tribeScore": 0.8687,
+    "cost": "cost_1blood",
+    "costScore": 0.9905,
+    "sigils": [
+      {
+        "name": "ability_tripleblood",
+        "score": 1.0,
+        "rect": [
+          221,
+          733,
+          253,
+          253
+        ]
+      }
+    ],
+    "attack": "0",
+    "attackError": 0.361,
+    "health": "1",
+    "healthError": 0.043
+  },
+  "blank": {
+    "frame": "card_empty",
+    "frameScore": 0.9893,
+    "portrait": null,
+    "portraitScore": 0.0129,
+    "tribe": null,
+    "tribeScore": 0.9935,
+    "cost": null,
+    "costScore": 0.0,
+    "sigils": [],
+    "sigilScore": 0.0
+  },
+  "bloodhound": {
+    "frame": "card_empty",
+    "frameScore": 0.6016,
+    "portrait": "portrait_bloodhound",
+    "portraitScore": 0.9805,
+    "tribe": "tribeicon_canine",
+    "tribeScore": 0.9499,
+    "cost": "cost_2blood",
+    "costScore": 0.9899,
+    "sigils": [
+      {
+        "name": "ability_guarddog",
+        "score": 1.0,
+        "rect": [
+          221,
+          733,
+          253,
+          253
+        ]
+      }
+    ],
+    "attack": "2",
+    "attackError": 0.2,
+    "health": "3",
+    "healthError": 0.046
+  },
+  "boulder": {
+    "frame": "card_terrain_empty",
+    "frameScore": 0.8418,
+    "portrait": "portrait_boulder",
+    "portraitScore": 1.0,
+    "tribe": null,
+    "tribeScore": 0.8831,
+    "cost": null,
+    "costScore": 0.0235,
+    "sigils": [],
+    "sigilScore": 0.0,
+    "attack": null,
+    "attackError": 12.217,
+    "health": null,
+    "healthError": 1.97
+  },
+  "bullfrog": {
+    "frame": "card_empty",
+    "frameScore": 0.761,
+    "portrait": "portrait_bullfrog",
+    "portraitScore": 0.9919,
+    "tribe": "tribeicon_reptile",
+    "tribeScore": 0.912,
+    "cost": "cost_1blood",
+    "costScore": 0.9897,
+    "sigils": [
+      {
+        "name": "ability_reach",
+        "score": 1.0,
+        "rect": [
+          221,
+          733,
+          253,
+          253
+        ]
+      }
+    ],
+    "attack": "1",
+    "attackError": 0.344,
+    "health": "2",
+    "healthError": 0.069
+  },
+  "caged_wolf": {
+    "frame": "card_terrain_empty",
+    "frameScore": 0.6965,
+    "portrait": "portrait_cagedwolf",
+    "portraitScore": 0.9653,
+    "tribe": "tribeicon_canine",
+    "tribeScore": 0.8135,
+    "cost": "cost_2blood",
+    "costScore": 0.9899,
+    "sigils": [],
+    "sigilScore": 0.0,
+    "attack": null,
+    "health": null,
+    "healthError": 1.827
+  },
+  "cat": {
+    "frame": "card_empty",
+    "frameScore": 0.8609,
+    "portrait": "portrait_cat",
+    "portraitScore": 1.0,
+    "tribe": null,
+    "tribeScore": 0.9776,
+    "cost": "cost_1blood",
+    "costScore": 0.9897,
+    "sigils": [
+      {
+        "name": "ability_sacrificial",
+        "score": 1.0,
+        "rect": [
+          221,
+          733,
+          253,
+          253
+        ]
+      }
+    ],
+    "attack": "0",
+    "attackError": 0.221,
+    "health": "1",
+    "healthError": 0.043
+  },
+  "child_13": {
+    "frame": "card_empty_rare",
+    "frameScore": 0.7371,
+    "portrait": "portrait_jerseydevil_sleeping",
+    "portraitScore": 1.0,
+    "tribe": "tribeicon_hooved",
+    "tribeScore": 0.9369,
+    "cost": "cost_1blood",
+    "costScore": 0.9897,
+    "sigils": [
+      {
+        "name": "ability_sacrificial",
+        "score": 1.0,
+        "rect": [
+          221,
+          733,
+          253,
+          253
+        ]
+      }
+    ],
+    "attack": "0",
+    "attackError": 0.252,
+    "health": "1",
+    "healthError": 0.043
+  },
+  "child_13_awake": {
+    "frame": "card_empty_rare",
+    "frameScore": 0.741,
+    "portrait": "portrait_jerseydevil",
+    "portraitScore": 0.9116,
+    "tribe": "tribeicon_hooved",
+    "tribeScore": 0.7753,
+    "cost": "cost_1blood",
+    "costScore": 0.9905,
+    "sigils": [
+      {
+        "name": "ability_sacrificial_scratched",
+        "score": 0.9595,
+        "rect": [
+          180,
+          834,
+          179,
+          179
+        ]
+      },
+      {
+        "name": "ability_flying_scratched",
+        "score": 0.9933,
+        "rect": [
+          331,
+          721,
+          179,
+          179
+        ]
+      }
+    ],
+    "attack": "2",
+    "attackError": 0.223,
+    "health": "1",
+    "healthError": 0.085
+  },
+  "chime": {
+    "frame": "card_terrain_empty",
+    "frameScore": 0.9002,
+    "portrait": "portrait_dausbell",
+    "portraitScore": 1.0,
+    "tribe": null,
+    "tribeScore": 0.9942,
+    "cost": null,
+    "costScore": 0.0,
+    "sigils": [],
+    "sigilScore": 0.0,
+    "attack": null,
+    "health": null,
+    "healthError": 2.056
+  },
+  "cockroach": {
+    "frame": "card_empty",
+    "frameScore": 0.7027,
+    "portrait": "portrait_cockroach",
+    "portraitScore": 0.9204,
+    "tribe": "tribeicon_insect",
+    "tribeScore": 0.8532,
+    "cost": "cost_4bone",
+    "costScore": 0.9795,
+    "sigils": [
+      {
+        "name": "ability_drawcopyondeath",
+        "score": 1.0,
+        "rect": [
+          221,
+          733,
+          253,
+          253
+        ]
+      }
+    ],
+    "attack": "1",
+    "attackError": 0.313,
+    "health": "1",
+    "healthError": 0.043
+  },
+  "corpse_maggots": {
+    "frame": "card_empty",
+    "frameScore": 0.6106,
+    "portrait": "portrait_maggots",
+    "portraitScore": 0.9828,
+    "tribe": "tribeicon_insect",
+    "tribeScore": 0.8056,
+    "cost": "cost_5bone",
+    "costScore": 0.9766,
+    "sigils": [
+      {
+        "name": "ability_corpseeater",
+        "score": 1.0,
+        "rect": [
+          221,
+          733,
+          253,
+          253
+        ]
+      }
+    ],
+    "attack": "1",
+    "attackError": 0.076,
+    "health": "2",
+    "healthError": 0.069
+  },
+  "coyote": {
+    "frame": "card_empty",
+    "frameScore": 0.7801,
+    "portrait": "portrait_coyote",
+    "portraitScore": 0.9546,
+    "tribe": "tribeicon_canine",
+    "tribeScore": 0.8929,
+    "cost": "cost_4bone",
+    "costScore": 0.9795,
+    "sigils": [],
+    "sigilScore": 0.0,
+    "attack": "2",
+    "attackError": 0.063,
+    "health": "1",
+    "healthError": 0.043
+  },
+  "dam": {
+    "frame": "card_terrain_empty",
+    "frameScore": 0.8658,
+    "portrait": "portrait_dam",
+    "portraitScore": 1.0,
+    "tribe": null,
+    "tribeScore": 0.9729,
+    "cost": null,
+    "costScore": 0.0253,
+    "sigils": [],
+    "sigilScore": 0.0,
+    "attack": null,
+    "health": null,
+    "healthError": 1.902
+  },
+  "elk": {
+    "frame": "card_empty",
+    "frameScore": 0.7707,
+    "portrait": "portrait_deer",
+    "portraitScore": 0.9506,
+    "tribe": "tribeicon_hooved",
+    "tribeScore": 0.8052,
+    "cost": "cost_2blood",
+    "costScore": 0.9899,
+    "sigils": [
+      {
+        "name": "ability_strafe",
+        "score": 1.0,
+        "rect": [
+          221,
+          733,
+          253,
+          253
+        ]
+      }
+    ],
+    "attack": "2",
+    "attackError": 0.404,
+    "health": "4",
+    "healthError": 0.069
+  },
+  "elk_fawn": {
+    "frame": "card_empty",
+    "frameScore": 0.8059,
+    "portrait": "portrait_deercub",
+    "portraitScore": 0.9662,
+    "tribe": "tribeicon_hooved",
+    "tribeScore": 0.9152,
+    "cost": "cost_1blood",
+    "costScore": 0.9897,
+    "sigils": [
+      {
+        "name": "ability_strafe",
+        "score": 0.9933,
+        "rect": [
+          181,
+          836,
+          176,
+          176
+        ]
+      },
+      {
+        "name": "ability_evolve_1",
+        "score": 0.9648,
+        "rect": [
+          332,
+          721,
+          179,
+          179
+        ]
+      }
+    ],
+    "attack": "1",
+    "attackError": 0.454,
+    "health": "1",
+    "healthError": 0.081
+  },
+  "field_mice": {
+    "frame": "card_empty",
+    "frameScore": 0.7703,
+    "portrait": "portrait_fieldmice",
+    "portraitScore": 1.0,
+    "tribe": null,
+    "tribeScore": 0.9297,
+    "cost": "cost_2blood",
+    "costScore": 0.9899,
+    "sigils": [
+      {
+        "name": "ability_drawcopy",
+        "score": 1.0,
+        "rect": [
+          221,
+          733,
+          253,
+          253
+        ]
+      }
+    ],
+    "attack": "2",
+    "attackError": 0.058,
+    "health": "2",
+    "healthError": 0.069
+  },
+  "frozen_opossum": {
+    "frame": "card_terrain_empty",
+    "frameScore": 0.7766,
+    "portrait": "portrait_frozen_opossum",
+    "portraitScore": 1.0,
+    "tribe": null,
+    "tribeScore": 0.9506,
+    "cost": null,
+    "costScore": 0.0,
+    "sigils": [
+      {
+        "name": "ability_icecube",
+        "score": 1.0,
+        "rect": [
+          221,
+          733,
+          253,
+          253
+        ]
+      }
+    ],
+    "attack": "0",
+    "attackError": 0.175,
+    "health": "5",
+    "healthError": 0.075
+  },
+  "furry_tail": {
+    "frame": "card_empty",
+    "frameScore": 0.8851,
+    "portrait": "portrait_canine_tail",
+    "portraitScore": 1.0,
+    "tribe": null,
+    "tribeScore": 0.9913,
+    "cost": null,
+    "costScore": 0.0086,
+    "sigils": [],
+    "sigilScore": 0.0,
+    "attack": "0",
+    "attackError": 0.068,
+    "health": "2",
+    "healthError": 0.069
+  },
+  "geck": {
+    "frame": "card_empty_rare",
+    "frameScore": 0.8163,
+    "portrait": "portrait_geck",
+    "portraitScore": 1.0,
+    "tribe": "tribeicon_reptile",
+    "tribeScore": 0.9701,
+    "cost": null,
+    "costScore": 0.0515,
+    "sigils": [],
+    "sigilScore": 0.0,
+    "attack": "1",
+    "attackError": 0.068,
+    "health": "1",
+    "healthError": 0.043
+  },
+  "gold_nugget": {
+    "frame": "card_terrain_empty",
+    "frameScore": 0.0024,
+    "portrait": null,
+    "portraitScore": 0.0042,
+    "tribe": null,
+    "tribeScore": 0.0004,
+    "cost": null,
+    "costScore": 0.0,
+    "sigils": [],
+    "sigilScore": 0.0,
+    "attack": null,
+    "attackError": 2.016,
+    "health": null,
+    "healthError": 1.612
+  },
+  "golden_pelt": {
+    "frame": "card_terrain_empty",
+    "frameScore": 0.0024,
+    "portrait": null,
+    "portraitScore": 0.0014,
+    "tribe": null,
+    "tribeScore": 0.0004,
+    "cost": null,
+    "costScore": 0.0,
+    "sigils": [],
+    "sigilScore": 0.0,
+    "attack": null,
+    "attackError": 2.012,
+    "health": null,
+    "healthError": 1.582
+  },
+  "grand_fir": {
+    "frame": "card_terrain_empty",
+    "frameScore": 0.8024,
+    "portrait": "portrait_tree",
+    "portraitScore": 1.0,
+    "tribe": null,
+    "tribeScore": 0.8387,
+    "cost": null,
+    "costScore": 0.0973,
+    "sigils": [],
+    "sigilScore": 0.4315,
+    "attack": null,
+    "attackError": 1.525,
+    "health": null,
+    "healthError": 1.827
+  },
+  "great_white": {
+    "frame": "card_empty",
+    "frameScore": 0.6149,
+    "portrait": null,
+    "portraitScore": 0.6721,
+    "tribe": null,
+    "tribeScore": 0.838,
+    "cost": "cost_3blood",
+    "costScore": 0.9853,
+    "sigils": [],
+    "sigilScore": 0.8248,
+    "attack": "4",
+    "attackError": 0.27,
+    "health": "2",
+    "healthError": 0.278
+  },
+  "greater_smoke": {
+    "frame": "card_empty",
+    "frameScore": 0.0012,
+    "portrait": null,
+    "portraitScore": 0.0,
+    "tribe": null,
+    "tribeScore": 0.0007,
+    "cost": null,
+    "costScore": 0.0,
+    "sigils": [],
+    "sigilScore": 0.0,
+    "attack": "1",
+    "attackError": 0.891,
+    "health": "3",
+    "healthError": 0.83
+  },
+  "grizzly": {
+    "frame": "card_empty",
+    "frameScore": 0.7917,
+    "portrait": "portrait_grizzly",
+    "portraitScore": 0.9903,
+    "tribe": null,
+    "tribeScore": 0.8449,
+    "cost": "cost_3blood",
+    "costScore": 0.9905,
+    "sigils": [],
+    "sigilScore": 0.0,
+    "attack": "4",
+    "attackError": 0.112,
+    "health": "6",
+    "healthError": 0.054
+  },
+  "hungry_child": {
+    "frame": "card_empty_nostats",
+    "frameScore": 0.9376,
+    "portrait": null,
+    "portraitScore": 0.1951,
+    "tribe": null,
+    "tribeScore": 0.9235,
+    "cost": null,
+    "costScore": 0.0,
+    "sigils": [],
+    "sigilScore": 0.35,
+    "attack": null,
+    "attackError": 12.282,
+    "health": null
+  },
+  "kingfisher": {
+    "frame": "card_empty",
+    "frameScore": 0.7355,
+    "portrait": "portrait_kingfisher",
+    "portraitScore": 0.9841,
+    "tribe": "tribeicon_bird",
+    "tribeScore": 0.8994,
+    "cost": "cost_1blood",
+    "costScore": 0.9897,
+    "sigils": [
+      {
+        "name": "ability_flying_scratched",
+        "score": 0.9933,
+        "rect": [
+          180,
+          834,
+          179,
+          179
+        ]
+      },
+      {
+        "name": "ability_submerge_scratched",
+        "score": 0.9681,
+        "rect": [
+          331,
+          721,
+          179,
+          179
+        ]
+      }
+    ],
+    "attack": "1",
+    "attackError": 0.432,
+    "health": "1",
+    "healthError": 0.064
+  },
+  "leaping_trap": {
+    "frame": "card_terrain_empty",
+    "frameScore": 0.8583,
+    "portrait": "portrait_trap",
+    "portraitScore": 1.0,
+    "tribe": null,
+    "tribeScore": 0.9942,
+    "cost": null,
+    "costScore": 0.0,
+    "sigils": [],
+    "sigilScore": 0.4821,
+    "attack": null,
+    "attackError": 1.999,
+    "health": null,
+    "healthError": 2.056
+  },
+  "leshy": {
+    "frame": "card_empty_rare",
+    "frameScore": 0.3869,
+    "portrait": null,
+    "portraitScore": 0.6572,
+    "tribe": null,
+    "tribeScore": 0.4268,
+    "cost": null,
+    "costScore": 0.5849,
+    "sigils": [],
+    "sigilScore": 0.4016,
+    "attack": null,
+    "attackError": 1.874,
+    "health": null,
+    "healthError": 2.12
+  },
+  "long_elk": {
+    "frame": "card_empty_rare",
+    "frameScore": 0.632,
+    "portrait": null,
+    "portraitScore": 0.6131,
+    "tribe": "tribeicon_hooved",
+    "tribeScore": 0.6916,
+    "cost": "cost_4bone",
+    "costScore": 0.9673,
+    "sigils": [
+      {
+        "name": "ability_strafe",
+        "score": 0.9933,
+        "rect": [
+          181,
+          836,
+          176,
+          176
+        ]
+      },
+      {
+        "name": "ability_deathtouch_scratched",
+        "score": 0.9659,
+        "rect": [
+          332,
+          721,
+          179,
+          179
+        ]
+      }
+    ],
+    "attack": "1",
+    "attackError": 0.453,
+    "health": "2",
+    "healthError": 0.085
+  },
+  "magpie": {
+    "frame": "card_empty",
+    "frameScore": 0.7491,
+    "portrait": "portrait_magpie",
+    "portraitScore": 0.9866,
+    "tribe": "tribeicon_bird",
+    "tribeScore": 0.9275,
+    "cost": "cost_2blood",
+    "costScore": 0.9899,
+    "sigils": [
+      {
+        "name": "ability_flying_scratched",
+        "score": 0.9933,
+        "rect": [
+          180,
+          834,
+          179,
+          179
+        ]
+      },
+      {
+        "name": "ability_tutor_scratched",
+        "score": 0.958,
+        "rect": [
+          331,
+          720,
+          179,
+          179
+        ]
+      }
+    ],
+    "attack": "1",
+    "attackError": 0.432,
+    "health": "1",
+    "healthError": 0.043
+  },
+  "mantis": {
+    "frame": "card_empty",
+    "frameScore": 0.7604,
+    "portrait": "portrait_mantis",
+    "portraitScore": 0.912,
+    "tribe": "tribeicon_insect",
+    "tribeScore": 0.8608,
+    "cost": "cost_1blood",
+    "costScore": 0.9897,
+    "sigils": [
+      {
+        "name": "ability_splitstrike",
+        "score": 1.0,
+        "rect": [
+          221,
+          733,
+          253,
+          253
+        ]
+      }
+    ],
+    "attack": "1",
+    "attackError": 0.283,
+    "health": "1",
+    "healthError": 0.043
+  },
+  "mantis_god": {
+    "frame": "card_empty_rare",
+    "frameScore": 0.7179,
+    "portrait": "portrait_mantisgod",
+    "portraitScore": 0.9451,
+    "tribe": "tribeicon_insect",
+    "tribeScore": 0.9156,
+    "cost": "cost_1blood",
+    "costScore": 0.9897,
+    "sigils": [
+      {
+        "name": "ability_tristrike",
+        "score": 1.0,
+        "rect": [
+          221,
+          733,
+          253,
+          253
+        ]
+      }
+    ],
+    "attack": "1",
+    "attackError": 0.292,
+    "health": "1",
+    "healthError": 0.043
+  },
+  "mole": {
+    "frame": "card_empty",
+    "frameScore": 0.8165,
+    "portrait": "portrait_mole",
+    "portraitScore": 1.0,
+    "tribe": null,
+    "tribeScore": 0.9744,
+    "cost": "cost_1blood",
+    "costScore": 0.9897,
+    "sigils": [
+      {
+        "name": "ability_whackamole",
+        "score": 1.0,
+        "rect": [
+          221,
+          733,
+          253,
+          253
+        ]
+      }
+    ],
+    "attack": "0",
+    "attackError": 0.176,
+    "health": "4",
+    "healthError": 0.069
+  },
+  "mole_man": {
+    "frame": "card_empty_rare",
+    "frameScore": 0.6036,
+    "portrait": "portrait_moleman",
+    "portraitScore": 0.9934,
+    "tribe": null,
+    "tribeScore": 0.8341,
+    "cost": "cost_1blood",
+    "costScore": 0.9897,
+    "sigils": [
+      {
+        "name": "ability_whackamole_scratched",
+        "score": 0.968,
+        "rect": [
+          181,
+          834,
+          179,
+          179
+        ]
+      },
+      {
+        "name": "ability_reach_scratched",
+        "score": 0.9774,
+        "rect": [
+          332,
+          721,
+          179,
+          179
+        ]
+      }
+    ],
+    "attack": "0",
+    "attackError": 0.253,
+    "health": "6",
+    "healthError": 0.111
+  },
+  "moose_buck": {
+    "frame": "card_empty",
+    "frameScore": 0.6485,
+    "portrait": null,
+    "portraitScore": 0.8926,
+    "tribe": "tribeicon_hooved",
+    "tribeScore": 0.785,
+    "cost": "cost_3blood",
+    "costScore": 0.9917,
+    "sigils": [
+      {
+        "name": "ability_strafepush",
+        "score": 1.0,
+        "rect": [
+          221,
+          733,
+          253,
+          253
+        ]
+      }
+    ],
+    "attack": "3",
+    "attackError": 0.134,
+    "health": "7",
+    "healthError": 0.065
+  },
+  "mothman": {
+    "frame": "card_empty_rare",
+    "frameScore": 0.6624,
+    "portrait": "portrait_mothman_3",
+    "portraitScore": 0.983,
+    "tribe": "tribeicon_insect",
+    "tribeScore": 0.8662,
+    "cost": "cost_1blood",
+    "costScore": 0.9897,
+    "sigils": [
+      {
+        "name": "ability_flying",
+        "score": 1.0,
+        "rect": [
+          221,
+          733,
+          253,
+          253
+        ]
+      }
+    ],
+    "attack": "7",
+    "attackError": 0.28,
+    "health": "3",
+    "healthError": 0.046
+  },
+  "opossum": {
+    "frame": "card_empty",
+    "frameScore": 0.8533,
+    "portrait": "portrait_opossum",
+    "portraitScore": 1.0,
+    "tribe": null,
+    "tribeScore": 0.9827,
+    "cost": "cost_1bone",
+    "costScore": 0.989,
+    "sigils": [],
+    "sigilScore": 0.0,
+    "attack": "1",
+    "attackError": 0.068,
+    "health": "1",
+    "healthError": 0.043
+  },
+  "ouroboros": {
+    "frame": "card_empty_rare",
+    "frameScore": 0.7316,
+    "portrait": "portrait_ouroboros",
+    "portraitScore": 0.9841,
+    "tribe": "tribeicon_reptile",
+    "tribeScore": 0.8297,
+    "cost": "cost_2blood",
+    "costScore": 0.9899,
+    "sigils": [
+      {
+        "name": "ability_drawcopyondeath",
+        "score": 1.0,
+        "rect": [
+          221,
+          733,
+          253,
+          253
+        ]
+      }
+    ],
+    "attack": null,
+    "attackError": 3.7,
+    "health": null
+  },
+  "pack_mule": {
+    "frame": "card_empty",
+    "frameScore": 0.6847,
+    "portrait": "portrait_mule",
+    "portraitScore": 0.9545,
+    "tribe": "tribeicon_hooved",
+    "tribeScore": 0.8261,
+    "cost": null,
+    "costScore": 0.0762,
+    "sigils": [
+      {
+        "name": "ability_strafe",
+        "score": 1.0,
+        "rect": [
+          221,
+          733,
+          253,
+          253
+        ]
+      }
+    ],
+    "attack": "0",
+    "attackError": 0.382,
+    "health": "5",
+    "healthError": 0.075
+  },
+  "pack_rat": {
+    "frame": "card_empty_rare",
+    "frameScore": 0.7224,
+    "portrait": "portrait_packrat",
+    "portraitScore": 1.0,
+    "tribe": null,
+    "tribeScore": 0.8936,
+    "cost": "cost_2blood",
+    "costScore": 0.9899,
+    "sigils": [
+      {
+        "name": "ability_randomconsumable",
+        "score": 1.0,
+        "rect": [
+          221,
+          733,
+          253,
+          253
+        ]
+      }
+    ],
+    "attack": "2",
+    "attackError": 0.081,
+    "health": "2",
+    "healthError": 0.069
+  },
+  "porcupine": {
+    "frame": "card_empty",
+    "frameScore": 0.7924,
+    "portrait": "portrait_porcupine",
+    "portraitScore": 1.0,
+    "tribe": null,
+    "tribeScore": 0.8997,
+    "cost": "cost_1blood",
+    "costScore": 0.9897,
+    "sigils": [
+      {
+        "name": "ability_sharp",
+        "score": 1.0,
+        "rect": [
+          221,
+          733,
+          253,
+          253
+        ]
+      }
+    ],
+    "attack": "1",
+    "attackError": 0.136,
+    "health": "2",
+    "healthError": 0.069
+  },
+  "pronghorn": {
+    "frame": "card_empty",
+    "frameScore": 0.6826,
+    "portrait": null,
+    "portraitScore": 0.8831,
+    "tribe": "tribeicon_hooved",
+    "tribeScore": 0.7071,
+    "cost": "cost_2blood",
+    "costScore": 0.9899,
+    "sigils": [
+      {
+        "name": "ability_strafe",
+        "score": 0.9933,
+        "rect": [
+          181,
+          836,
+          176,
+          176
+        ]
+      },
+      {
+        "name": "ability_splitstrike_scratched",
+        "score": 0.9785,
+        "rect": [
+          331,
+          720,
+          179,
+          179
+        ]
+      }
+    ],
+    "attack": "1",
+    "attackError": 0.45,
+    "health": "3",
+    "healthError": 0.046
+  },
+  "rabbit": {
+    "frame": "card_empty",
+    "frameScore": 0.893,
+    "portrait": "portrait_rabbit",
+    "portraitScore": 1.0,
+    "tribe": null,
+    "tribeScore": 0.9935,
+    "cost": null,
+    "costScore": 0.0,
+    "sigils": [],
+    "sigilScore": 0.0,
+    "attack": "0",
+    "attackError": 0.068,
+    "health": "1",
+    "healthError": 0.043
+  },
+  "rabbit_pelt": {
+    "frame": "card_terrain_empty",
+    "frameScore": 0.8672,
+    "portrait": "portrait_pelt_hare",
+    "portraitScore": 1.0,
+    "tribe": null,
+    "tribeScore": 0.9892,
+    "cost": null,
+    "costScore": 0.0,
+    "sigils": [],
+    "sigilScore": 0.0,
+    "attack": null,
+    "health": null,
+    "healthError": 2.056
+  },
+  "rat_king": {
+    "frame": "card_empty",
+    "frameScore": 0.63,
+    "portrait": "portrait_ratking",
+    "portraitScore": 1.0,
+    "tribe": null,
+    "tribeScore": 0.7608,
+    "cost": "cost_2blood",
+    "costScore": 0.9899,
+    "sigils": [
+      {
+        "name": "ability_quadruplebones",
+        "score": 1.0,
+        "rect": [
+          221,
+          733,
+          253,
+          253
+        ]
+      }
+    ],
+    "attack": "2",
+    "attackError": 0.252,
+    "health": "1",
+    "healthError": 0.043
+  },
+  "rattler": {
+    "frame": "card_empty",
+    "frameScore": 0.7884,
+    "portrait": "portrait_rattler",
+    "portraitScore": 0.949,
+    "tribe": "tribeicon_reptile",
+    "tribeScore": 0.8633,
+    "cost": "cost_6bone",
+    "costScore": 0.9775,
+    "sigils": [],
+    "sigilScore": 0.0,
+    "attack": "3",
+    "attackError": 0.122,
+    "health": "1",
+    "healthError": 0.043
+  },
+  "raven": {
+    "frame": "card_empty",
+    "frameScore": 0.653,
+    "portrait": "portrait_raven",
+    "portraitScore": 0.9528,
+    "tribe": "tribeicon_bird",
+    "tribeScore": 0.7716,
+    "cost": "cost_2blood",
+    "costScore": 0.9899,
+    "sigils": [
+      {
+        "name": "ability_flying",
+        "score": 1.0,
+        "rect": [
+          221,
+          733,
+          253,
+          253
+        ]
+      }
+    ],
+    "attack": "2",
+    "attackError": 0.241,
+    "health": "3",
+    "healthError": 0.046
+  },
+  "raven_egg": {
+    "frame": "card_empty",
+    "frameScore": 0.7176,
+    "portrait": "portrait_ravenegg",
+    "portraitScore": 0.9712,
+    "tribe": "tribeicon_bird",
+    "tribeScore": 0.9217,
+    "cost": "cost_1blood",
+    "costScore": 0.9897,
+    "sigils": [
+      {
+        "name": "ability_evolve_1",
+        "score": 1.0,
+        "rect": [
+          221,
+          733,
+          253,
+          253
+        ]
+      }
+    ],
+    "attack": "0",
+    "attackError": 0.124,
+    "health": "2",
+    "healthError": 0.069
+  },
+  "ring_worm": {
+    "frame": "card_empty",
+    "frameScore": 0.8009,
+    "portrait": "portrait_ringworm",
+    "portraitScore": 1.0,
+    "tribe": "tribeicon_insect",
+    "tribeScore": 0.9524,
+    "cost": "cost_1blood",
+    "costScore": 0.9897,
+    "sigils": [],
+    "sigilScore": 0.0,
+    "attack": "0",
+    "attackError": 0.068,
+    "health": "1",
+    "healthError": 0.043
+  },
+  "river_otter": {
+    "frame": "card_empty",
+    "frameScore": 0.8267,
+    "portrait": "portrait_otter",
+    "portraitScore": 1.0,
+    "tribe": null,
+    "tribeScore": 0.9051,
+    "cost": "cost_1blood",
+    "costScore": 0.9897,
+    "sigils": [
+      {
+        "name": "ability_submerge",
+        "score": 1.0,
+        "rect": [
+          221,
+          733,
+          253,
+          253
+        ]
+      }
+    ],
+    "attack": "1",
+    "attackError": 0.069,
+    "health": "1",
+    "healthError": 0.043
+  },
+  "river_snapper": {
+    "frame": "card_empty",
+    "frameScore": 0.7589,
+    "portrait": "portrait_turtle",
+    "portraitScore": 0.9875,
+    "tribe": "tribeicon_reptile",
+    "tribeScore": 0.8983,
+    "cost": "cost_2blood",
+    "costScore": 0.9899,
+    "sigils": [],
+    "sigilScore": 0.0,
+    "attack": "1",
+    "attackError": 0.115,
+    "health": "6",
+    "healthError": 0.054
+  },
+  "skink": {
+    "frame": "card_empty",
+    "frameScore": 0.7915,
+    "portrait": "portrait_skink",
+    "portraitScore": 1.0,
+    "tribe": "tribeicon_reptile",
+    "tribeScore": 0.9751,
+    "cost": "cost_1blood",
+    "costScore": 0.9897,
+    "sigils": [
+      {
+        "name": "ability_tailonhit",
+        "score": 1.0,
+        "rect": [
+          221,
+          733,
+          253,
+          253
+        ]
+      }
+    ],
+    "attack": "1",
+    "attackError": 0.303,
+    "health": "2",
+    "healthError": 0.069
+  },
+  "skunk": {
+    "frame": "card_empty",
+    "frameScore": 0.7192,
+    "portrait": "portrait_skunk",
+    "portraitScore": 1.0,
+    "tribe": null,
+    "tribeScore": 0.7673,
+    "cost": "cost_1blood",
+    "costScore": 0.9897,
+    "sigils": [
+      {
+        "name": "ability_debuffenemy",
+        "score": 1.0,
+        "rect": [
+          221,
+          733,
+          253,
+          253
+        ]
+      }
+    ],
+    "attack": "0",
+    "attackError": 0.109,
+    "health": "3",
+    "healthError": 0.046
+  },
+  "snowy_fir": {
+    "frame": "card_terrain_empty",
+    "frameScore": 0.7718,
+    "portrait": "portrait_tree_snowcovered",
+    "portraitScore": 1.0,
+    "tribe": null,
+    "tribeScore": 0.8413,
+    "cost": null,
+    "costScore": 0.1004,
+    "sigils": [],
+    "sigilScore": 0.4315,
+    "attack": null,
+    "attackError": 1.525,
+    "health": null,
+    "healthError": 1.857
+  },
+  "sparrow": {
+    "frame": "card_empty",
+    "frameScore": 0.7456,
+    "portrait": null,
+    "portraitScore": 0.8995,
+    "tribe": "tribeicon_bird",
+    "tribeScore": 0.8741,
+    "cost": "cost_1blood",
+    "costScore": 0.9897,
+    "sigils": [
+      {
+        "name": "ability_flying",
+        "score": 1.0,
+        "rect": [
+          221,
+          733,
+          253,
+          253
+        ]
+      }
+    ],
+    "attack": "1",
+    "attackError": 0.259,
+    "health": "2",
+    "healthError": 0.069
+  },
+  "squid_bell": {
+    "frame": "card_empty",
+    "frameScore": 0.7812,
+    "portrait": "portrait_squidbell",
+    "portraitScore": 1.0,
+    "tribe": null,
+    "tribeScore": 0.8272,
+    "cost": "cost_2blood",
+    "costScore": 0.9899,
+    "sigils": [],
+    "sigilScore": 0.0,
+    "attack": "icon:bell",
+    "attackError": 0.721,
+    "health": "3",
+    "healthError": 0.046
+  },
+  "squid_cards": {
+    "frame": "card_empty",
+    "frameScore": 0.7811,
+    "portrait": "portrait_squidcards",
+    "portraitScore": 1.0,
+    "tribe": null,
+    "tribeScore": 0.8943,
+    "cost": "cost_1blood",
+    "costScore": 0.9897,
+    "sigils": [],
+    "sigilScore": 0.0027,
+    "attack": "icon:cardsinhand",
+    "attackError": 0.764,
+    "health": "1",
+    "healthError": 0.043
+  },
+  "squid_mirror": {
+    "frame": "card_empty",
+    "frameScore": 0.7755,
+    "portrait": "portrait_squidmirror",
+    "portraitScore": 1.0,
+    "tribe": null,
+    "tribeScore": 0.8802,
+    "cost": "cost_1blood",
+    "costScore": 0.9897,
+    "sigils": [],
+    "sigilScore": 0.0,
+    "attack": null,
+    "attackError": 0.71,
+    "health": "3",
+    "healthError": 0.046
+  },
+  "squirrel": {
+    "frame": "card_empty",
+    "frameScore": 0.8546,
+    "portrait": "portrait_squirrel",
+    "portraitScore": 1.0,
+    "tribe": null,
+    "tribeScore": 0.9935,
+    "cost": null,
+    "costScore": 0.2343,
+    "sigils": [],
+    "sigilScore": 0.0,
+    "attack": "0",
+    "attackError": 0.068,
+    "health": "1",
+    "healthError": 0.043
+  },
+  "starvation": {
+    "frame": "card_empty",
+    "frameScore": 0.8588,
+    "portrait": "portrait_starvingman",
+    "portraitScore": 1.0,
+    "tribe": null,
+    "tribeScore": 0.9852,
+    "cost": null,
+    "costScore": 0.1146,
+    "sigils": [
+      {
+        "name": "ability_preventattack",
+        "score": 1.0,
+        "rect": [
+          221,
+          733,
+          253,
+          253
+        ]
+      }
+    ],
+    "attack": null,
+    "health": null
+  },
+  "starvation_flying": {
+    "frame": "card_empty",
+    "frameScore": 0.8517,
+    "portrait": "portrait_starvingman",
+    "portraitScore": 1.0,
+    "tribe": null,
+    "tribeScore": 0.9852,
+    "cost": null,
+    "costScore": 0.1146,
+    "sigils": [
+      {
+        "name": "ability_preventattack_scratched",
+        "score": 0.9772,
+        "rect": [
+          181,
+          834,
+          179,
+          179
+        ]
+      },
+      {
+        "name": "ability_flying_scratched",
+        "score": 0.9933,
+        "rect": [
+          331,
+          721,
+          179,
+          179
+        ]
+      }
+    ],
+    "attack": null,
+    "attackError": 2.964,
+    "health": null
+  },
+  "stinkbug_talking": {
+    "frame": "card_empty",
+    "frameScore": 0.7516,
+    "portrait": null,
+    "portraitScore": 0.3975,
+    "tribe": "tribeicon_insect",
+    "tribeScore": 0.8016,
+    "cost": "cost_1bone",
+    "costScore": 0.989,
+    "sigils": [
+      {
+        "name": "ability_debuffenemy",
+        "score": 1.0,
+        "rect": [
+          221,
+          733,
+          253,
+          253
+        ]
+      }
+    ],
+    "attack": "1",
+    "attackError": 0.102,
+    "health": "2",
+    "healthError": 0.069
+  },
+  "stoat_talking": {
+    "frame": "card_empty",
+    "frameScore": 0.8436,
+    "portrait": null,
+    "portraitScore": 0.3819,
+    "tribe": null,
+    "tribeScore": 0.9004,
+    "cost": "cost_1blood",
+    "costScore": 0.9897,
+    "sigils": [],
+    "sigilScore": 0.0,
+    "attack": "1",
+    "attackError": 0.068,
+    "health": "3",
+    "healthError": 0.046
+  },
+  "strange_frog": {
+    "frame": "card_terrain_empty",
+    "frameScore": 0.7712,
+    "portrait": "portrait_trapfrog",
+    "portraitScore": 1.0,
+    "tribe": null,
+    "tribeScore": 0.9715,
+    "cost": "cost_1blood",
+    "costScore": 0.9897,
+    "sigils": [
+      {
+        "name": "ability_reach",
+        "score": 1.0,
+        "rect": [
+          221,
+          733,
+          253,
+          253
+        ]
+      }
+    ],
+    "attack": "1",
+    "attackError": 0.4,
+    "health": "2",
+    "healthError": 0.069
+  },
+  "strange_larva": {
+    "frame": "card_empty_rare",
+    "frameScore": 0.8349,
+    "portrait": "portrait_mothman_1",
+    "portraitScore": 1.0,
+    "tribe": "tribeicon_insect",
+    "tribeScore": 0.9639,
+    "cost": "cost_1blood",
+    "costScore": 0.9897,
+    "sigils": [
+      {
+        "name": "ability_evolve_1",
+        "score": 1.0,
+        "rect": [
+          221,
+          733,
+          253,
+          253
+        ]
+      }
+    ],
+    "attack": "0",
+    "attackError": 0.12,
+    "health": "3",
+    "healthError": 0.046
+  },
+  "strange_pupa": {
+    "frame": "card_empty_rare",
+    "frameScore": 0.781,
+    "portrait": "portrait_mothman_2",
+    "portraitScore": 0.9643,
+    "tribe": "tribeicon_insect",
+    "tribeScore": 0.9408,
+    "cost": "cost_1blood",
+    "costScore": 0.9897,
+    "sigils": [
+      {
+        "name": "ability_evolve_1",
+        "score": 1.0,
+        "rect": [
+          221,
+          733,
+          253,
+          253
+        ]
+      }
+    ],
+    "attack": "0",
+    "attackError": 0.12,
+    "health": "3",
+    "healthError": 0.046
+  },
+  "stump": {
+    "frame": "card_terrain_empty",
+    "frameScore": 0.8183,
+    "portrait": "portrait_stump",
+    "portraitScore": 1.0,
+    "tribe": null,
+    "tribeScore": 0.8658,
+    "cost": null,
+    "costScore": 0.1506,
+    "sigils": [],
+    "sigilScore": 0.0,
+    "attack": null,
+    "attackError": 9.368,
+    "health": null,
+    "healthError": 1.827
+  },
+  "tail_feathers": {
+    "frame": "card_empty",
+    "frameScore": 0.8883,
+    "portrait": "portrait_bird_tail",
+    "portraitScore": 1.0,
+    "tribe": null,
+    "tribeScore": 0.9794,
+    "cost": null,
+    "costScore": 0.0425,
+    "sigils": [],
+    "sigilScore": 0.0,
+    "attack": "0",
+    "attackError": 0.068,
+    "health": "2",
+    "healthError": 0.069
+  },
+  "the_daus": {
+    "frame": "card_empty_rare",
+    "frameScore": 0.7701,
+    "portrait": "portrait_daus",
+    "portraitScore": 1.0,
+    "tribe": null,
+    "tribeScore": 0.9628,
+    "cost": "cost_2blood",
+    "costScore": 0.9899,
+    "sigils": [
+      {
+        "name": "ability_createbells",
+        "score": 1.0,
+        "rect": [
+          221,
+          733,
+          253,
+          253
+        ]
+      }
+    ],
+    "attack": "2",
+    "attackError": 0.292,
+    "health": "2",
+    "healthError": 0.069
+  },
+  "the_smoke": {
+    "frame": "card_empty",
+    "frameScore": 0.0012,
+    "portrait": null,
+    "portraitScore": 0.0,
+    "tribe": null,
+    "tribeScore": 0.0007,
+    "cost": null,
+    "costScore": 0.0,
+    "sigils": [],
+    "sigilScore": 0.0,
+    "attack": "0",
+    "attackError": 0.84,
+    "health": "1",
+    "healthError": 0.869
+  },
+  "turkey_vulture": {
+    "frame": "card_empty",
+    "frameScore": 0.7548,
+    "portrait": "portrait_vulture",
+    "portraitScore": 0.9976,
+    "tribe": "tribeicon_bird",
+    "tribeScore": 0.9336,
+    "cost": "cost_8bone",
+    "costScore": 0.9772,
+    "sigils": [
+      {
+        "name": "ability_flying",
+        "score": 1.0,
+        "rect": [
+          221,
+          733,
+          253,
+          253
+        ]
+      }
+    ],
+    "attack": "3",
+    "attackError": 0.259,
+    "health": "3",
+    "healthError": 0.046
+  },
+  "undead_cat": {
+    "frame": "card_empty",
+    "frameScore": 0.8894,
+    "portrait": "portrait_cat_undead",
+    "portraitScore": 1.0,
+    "tribe": null,
+    "tribeScore": 0.9935,
+    "cost": "cost_1blood",
+    "costScore": 0.9897,
+    "sigils": [],
+    "sigilScore": 0.0,
+    "attack": "3",
+    "attackError": 0.089,
+    "health": "6",
+    "healthError": 0.054
+  },
+  "urayuli": {
+    "frame": "card_empty_rare",
+    "frameScore": 0.6244,
+    "portrait": "portrait_urayuli",
+    "portraitScore": 0.9646,
+    "tribe": null,
+    "tribeScore": 0.7114,
+    "cost": "cost_4blood",
+    "costScore": 0.9878,
+    "sigils": [],
+    "sigilScore": 0.0,
+    "attack": "7",
+    "attackError": 0.072,
+    "health": "7",
+    "healthError": 0.065
+  },
+  "warren": {
+    "frame": "card_terrain_empty",
+    "frameScore": 0.8773,
+    "portrait": "portrait_warren",
+    "portraitScore": 1.0,
+    "tribe": null,
+    "tribeScore": 0.9942,
+    "cost": "cost_1blood",
+    "costScore": 0.9897,
+    "sigils": [
+      {
+        "name": "ability_drawrabbits",
+        "score": 1.0,
+        "rect": [
+          221,
+          733,
+          253,
+          253
+        ]
+      }
+    ],
+    "attack": "0",
+    "attackError": 0.109,
+    "health": "2",
+    "healthError": 0.069
+  },
+  "wolf": {
+    "frame": "card_empty",
+    "frameScore": 0.7659,
+    "portrait": "portrait_wolf",
+    "portraitScore": 0.9213,
+    "tribe": "tribeicon_canine",
+    "tribeScore": 0.89,
+    "cost": "cost_2blood",
+    "costScore": 0.9899,
+    "sigils": [],
+    "sigilScore": 0.0,
+    "attack": "3",
+    "attackError": 0.153,
+    "health": "2",
+    "healthError": 0.069
+  },
+  "wolf_cub": {
+    "frame": "card_empty",
+    "frameScore": 0.7464,
+    "portrait": "portrait_wolfcub",
+    "portraitScore": 0.952,
+    "tribe": "tribeicon_canine",
+    "tribeScore": 0.8272,
+    "cost": "cost_1blood",
+    "costScore": 0.9897,
+    "sigils": [
+      {
+        "name": "ability_evolve_1",
+        "score": 1.0,
+        "rect": [
+          221,
+          733,
+          253,
+          253
+        ]
+      }
+    ],
+    "attack": "1",
+    "attackError": 0.164,
+    "health": "1",
+    "healthError": 0.043
+  },
+  "wolf_pelt": {
+    "frame": "card_terrain_empty",
+    "frameScore": 0.8273,
+    "portrait": "portrait_pelt_wolf",
+    "portraitScore": 1.0,
+    "tribe": null,
+    "tribeScore": 0.9906,
+    "cost": null,
+    "costScore": 0.0471,
+    "sigils": [],
+    "sigilScore": 0.0,
+    "attack": null,
+    "health": null,
+    "healthError": 1.902
+  },
+  "wolf_talking": {
+    "frame": "card_empty",
+    "frameScore": 0.5459,
+    "portrait": null,
+    "portraitScore": 0.8457,
+    "tribe": "tribeicon_canine",
+    "tribeScore": 0.5758,
+    "cost": "cost_1blood",
+    "costScore": 0.9897,
+    "sigils": [],
+    "sigilScore": 0.0,
+    "attack": "2",
+    "attackError": 0.173,
+    "health": "2",
+    "healthError": 0.069
+  },
+  "worker_ant": {
+    "frame": "card_empty",
+    "frameScore": 0.757,
+    "portrait": "portrait_ant",
+    "portraitScore": 0.9921,
+    "tribe": "tribeicon_insect",
+    "tribeScore": 0.969,
+    "cost": "cost_1blood",
+    "costScore": 0.9897,
+    "sigils": [],
+    "sigilScore": 0.0,
+    "attack": "icon:ants",
+    "attackError": 0.676,
+    "health": "2",
+    "healthError": 0.069
+  },
+  "wriggling_leg": {
+    "frame": "card_empty",
+    "frameScore": 0.9381,
+    "portrait": "portrait_insect_tail",
+    "portraitScore": 1.0,
+    "tribe": null,
+    "tribeScore": 0.9935,
+    "cost": null,
+    "costScore": 0.0219,
+    "sigils": [],
+    "sigilScore": 0.0,
+    "attack": "0",
+    "attackError": 0.068,
+    "health": "2",
+    "healthError": 0.069
+  },
+  "wriggling_tail": {
+    "frame": "card_empty",
+    "frameScore": 0.898,
+    "portrait": "portrait_skink_tail",
+    "portraitScore": 1.0,
+    "tribe": null,
+    "tribeScore": 0.9722,
+    "cost": null,
+    "costScore": 0.0214,
+    "sigils": [],
+    "sigilScore": 0.0,
+    "attack": "0",
+    "attackError": 0.068,
+    "health": "2",
+    "healthError": 0.069
+  }
+}

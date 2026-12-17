@@ -1,0 +1,5235 @@
+{
+  "cards": [
+    {
+      "id": "aquasquirrels",
+      "order": 0,
+      "name": "Aquasquirrels",
+      "nameEs": "",
+      "type": "Squirrel",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 0,
+        "ccMod": 20,
+        "reddit": 0
+      },
+      "foundIn": "Kaycee's Mod only",
+      "special": "",
+      "verified": false,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": null,
+          "back": "pixel:squirrel"
+        },
+        "hand": {
+          "front": "hand:animales/acuardilla",
+          "back": "hand:ardillas"
+        }
+      }
+    },
+    {
+      "id": "squirrels",
+      "order": 1,
+      "name": "Squirrels",
+      "nameEs": "ARDILLAS",
+      "type": "Squirrel",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 20,
+        "ccMod": 0,
+        "reddit": 25
+      },
+      "foundIn": "Both",
+      "special": "",
+      "verified": true,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": "pixel:squirrel",
+          "back": "pixel:squirrel"
+        },
+        "hand": {
+          "front": "hand:animales/ardilla",
+          "back": "hand:ardillas"
+        }
+      }
+    },
+    {
+      "id": "adder",
+      "order": 2,
+      "name": "Adder",
+      "nameEs": "VIBORA",
+      "type": "Creature",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 2,
+        "ccMod": 0,
+        "reddit": 4
+      },
+      "foundIn": "Both",
+      "special": "",
+      "verified": true,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": "pixel:adder",
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": "hand:animales/vibora",
+          "back": "hand:cartas"
+        }
+      }
+    },
+    {
+      "id": "alpha",
+      "order": 3,
+      "name": "Alpha",
+      "nameEs": "ALFA",
+      "type": "Creature",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 2,
+        "ccMod": 0,
+        "reddit": 2
+      },
+      "foundIn": "Both",
+      "special": "",
+      "verified": true,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": "pixel:alpha",
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": "hand:animales/alfa",
+          "back": "hand:cartas"
+        }
+      }
+    },
+    {
+      "id": "ant_queen",
+      "order": 4,
+      "name": "Ant Queen",
+      "nameEs": "HORMIGA REINA",
+      "type": "Creature",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 2,
+        "ccMod": 0,
+        "reddit": 2
+      },
+      "foundIn": "Both",
+      "special": "",
+      "verified": true,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": "pixel:ant_queen",
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": "hand:animales/hormiga_reina",
+          "back": "hand:cartas"
+        }
+      }
+    },
+    {
+      "id": "bat",
+      "order": 5,
+      "name": "Bat",
+      "nameEs": "MURCIELAGO",
+      "type": "Creature",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 2,
+        "ccMod": 0,
+        "reddit": 4
+      },
+      "foundIn": "Both",
+      "special": "",
+      "verified": true,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": "pixel:bat",
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": "hand:animales/murcielago",
+          "back": "hand:cartas"
+        }
+      }
+    },
+    {
+      "id": "beaver",
+      "order": 6,
+      "name": "Beaver",
+      "nameEs": "",
+      "type": "Creature",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 2,
+        "ccMod": 0,
+        "reddit": 0
+      },
+      "foundIn": "CrypticCrafter only",
+      "special": "",
+      "verified": false,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": "pixel:beaver",
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": null,
+          "back": "hand:cartas"
+        }
+      }
+    },
+    {
+      "id": "bee",
+      "order": 7,
+      "name": "Bee",
+      "nameEs": "ABEJA",
+      "type": "Creature",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 2,
+        "ccMod": 0,
+        "reddit": 4
+      },
+      "foundIn": "Both",
+      "special": "",
+      "verified": false,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": "pixel:bee",
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": "hand:animales/abeja",
+          "back": "hand:cartas"
+        }
+      }
+    },
+    {
+      "id": "beehive",
+      "order": 8,
+      "name": "Beehive",
+      "nameEs": "",
+      "type": "Creature",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 2,
+        "ccMod": 0,
+        "reddit": 0
+      },
+      "foundIn": "CrypticCrafter only",
+      "special": "",
+      "verified": false,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": "pixel:beehive",
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": null,
+          "back": "hand:cartas"
+        }
+      }
+    },
+    {
+      "id": "bell_tentacle",
+      "order": 9,
+      "name": "Bell Tentacle",
+      "nameEs": "",
+      "type": "Creature",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 2,
+        "ccMod": 0,
+        "reddit": 0
+      },
+      "foundIn": "CrypticCrafter only",
+      "special": "",
+      "verified": false,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": "pixel:squid_bell",
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": null,
+          "back": "hand:cartas"
+        }
+      }
+    },
+    {
+      "id": "black_goat",
+      "order": 10,
+      "name": "Black Goat",
+      "nameEs": "CABRA NEGRA",
+      "type": "Creature",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 2,
+        "ccMod": 0,
+        "reddit": 2
+      },
+      "foundIn": "Both",
+      "special": "",
+      "verified": true,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": "pixel:black_goat",
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": "hand:animales/cabra_negra",
+          "back": "hand:cartas"
+        }
+      }
+    },
+    {
+      "id": "bloodhound",
+      "order": 11,
+      "name": "Bloodhound",
+      "nameEs": "SABUESO",
+      "type": "Creature",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 2,
+        "ccMod": 0,
+        "reddit": 2
+      },
+      "foundIn": "Both",
+      "special": "",
+      "verified": true,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": "pixel:bloodhound",
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": "hand:animales/sabueso",
+          "back": "hand:cartas"
+        }
+      }
+    },
+    {
+      "id": "bullfrog",
+      "order": 12,
+      "name": "Bullfrog",
+      "nameEs": "RANA TORO",
+      "type": "Creature",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 2,
+        "ccMod": 0,
+        "reddit": 4
+      },
+      "foundIn": "Both",
+      "special": "",
+      "verified": false,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": "pixel:bullfrog",
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": "hand:animales/rana_toro",
+          "back": "hand:cartas"
+        }
+      }
+    },
+    {
+      "id": "hand_tentacle",
+      "order": 13,
+      "name": "Hand Tentacle",
+      "nameEs": "PULPO MANO (?)",
+      "type": "Creature",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 2,
+        "ccMod": 0,
+        "reddit": 1
+      },
+      "foundIn": "Both",
+      "special": "",
+      "verified": false,
+      "notes": "Same card as Card Tentacle (merged on import). ES: Original name has '(?)' - matched to Hand Tentacle (Kaycee's Mod). Verify against the card art.",
+      "art": {
+        "pixel": {
+          "front": "pixel:squid_cards",
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": "hand:animales/tentaculo_mano",
+          "back": "hand:cartas"
+        }
+      }
+    },
+    {
+      "id": "cat",
+      "order": 14,
+      "name": "Cat",
+      "nameEs": "GATO",
+      "type": "Creature",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 2,
+        "ccMod": 0,
+        "reddit": 2
+      },
+      "foundIn": "Both",
+      "special": "",
+      "verified": false,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": "pixel:cat",
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": "hand:animales/gato",
+          "back": "hand:cartas"
+        }
+      }
+    },
+    {
+      "id": "cockroach",
+      "order": 15,
+      "name": "Cockroach",
+      "nameEs": "CUCARACHA",
+      "type": "Creature",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 2,
+        "ccMod": 0,
+        "reddit": 2
+      },
+      "foundIn": "Both",
+      "special": "",
+      "verified": false,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": "pixel:cockroach",
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": "hand:animales/cucaracha",
+          "back": "hand:cartas"
+        }
+      }
+    },
+    {
+      "id": "corpse_maggots",
+      "order": 16,
+      "name": "Corpse Maggots",
+      "nameEs": "CRESAS DE CADAVER",
+      "type": "Creature",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 2,
+        "ccMod": 0,
+        "reddit": 2
+      },
+      "foundIn": "Both",
+      "special": "",
+      "verified": false,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": "pixel:corpse_maggots",
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": "hand:animales/cresas_de_cadaver",
+          "back": "hand:cartas"
+        }
+      }
+    },
+    {
+      "id": "coyote",
+      "order": 17,
+      "name": "Coyote",
+      "nameEs": "COYOTE",
+      "type": "Creature",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 2,
+        "ccMod": 0,
+        "reddit": 4
+      },
+      "foundIn": "Both",
+      "special": "",
+      "verified": false,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": "pixel:coyote",
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": "hand:animales/coyote",
+          "back": "hand:cartas"
+        }
+      }
+    },
+    {
+      "id": "cuckoo",
+      "order": 18,
+      "name": "Cuckoo",
+      "nameEs": "",
+      "type": "Creature",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 0,
+        "ccMod": 2,
+        "reddit": 0
+      },
+      "foundIn": "Kaycee's Mod only",
+      "special": "",
+      "verified": false,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": null,
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": null,
+          "back": "hand:cartas"
+        }
+      }
+    },
+    {
+      "id": "dire_wolf_pup",
+      "order": 19,
+      "name": "Dire Wolf Pup",
+      "nameEs": "",
+      "type": "Creature",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 0,
+        "ccMod": 2,
+        "reddit": 0
+      },
+      "foundIn": "Kaycee's Mod only",
+      "special": "",
+      "verified": false,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": null,
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": null,
+          "back": "hand:cartas"
+        }
+      }
+    },
+    {
+      "id": "elk",
+      "order": 20,
+      "name": "Elk",
+      "nameEs": "ALCE",
+      "type": "Creature",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 2,
+        "ccMod": 0,
+        "reddit": 4
+      },
+      "foundIn": "Both",
+      "special": "",
+      "verified": true,
+      "notes": "ES: 'Alce macho' was matched to Moose Buck, so 'Alce' = Elk.",
+      "art": {
+        "pixel": {
+          "front": "pixel:elk",
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": "hand:animales/alce",
+          "back": "hand:cartas"
+        }
+      }
+    },
+    {
+      "id": "elk_fawn",
+      "order": 21,
+      "name": "Elk Fawn",
+      "nameEs": "UAPITI CERVATILLO",
+      "type": "Creature",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 2,
+        "ccMod": 0,
+        "reddit": 4
+      },
+      "foundIn": "Both",
+      "special": "",
+      "verified": false,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": "pixel:elk_fawn",
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": "hand:animales/uapiti_cervatillo",
+          "back": "hand:cartas"
+        }
+      }
+    },
+    {
+      "id": "field_mice",
+      "order": 22,
+      "name": "Field Mice",
+      "nameEs": "",
+      "type": "Creature",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 2,
+        "ccMod": 0,
+        "reddit": 0
+      },
+      "foundIn": "CrypticCrafter only",
+      "special": "",
+      "verified": false,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": "pixel:field_mice",
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": null,
+          "back": "hand:cartas"
+        }
+      }
+    },
+    {
+      "id": "flying_ant",
+      "order": 23,
+      "name": "Flying Ant",
+      "nameEs": "",
+      "type": "Creature",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 0,
+        "ccMod": 2,
+        "reddit": 0
+      },
+      "foundIn": "Kaycee's Mod only",
+      "special": "",
+      "verified": false,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": null,
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": null,
+          "back": "hand:cartas"
+        }
+      }
+    },
+    {
+      "id": "kingfisher",
+      "order": 24,
+      "name": "Kingfisher",
+      "nameEs": "MARTIN PESCADOR",
+      "type": "Creature",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 2,
+        "ccMod": 0,
+        "reddit": 4
+      },
+      "foundIn": "Both",
+      "special": "",
+      "verified": false,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": "pixel:kingfisher",
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": "hand:animales/martin_pescador",
+          "back": "hand:cartas"
+        }
+      }
+    },
+    {
+      "id": "lammergeier",
+      "order": 25,
+      "name": "Lammergeier",
+      "nameEs": "",
+      "type": "Creature",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 0,
+        "ccMod": 2,
+        "reddit": 0
+      },
+      "foundIn": "Kaycee's Mod only",
+      "special": "",
+      "verified": false,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": null,
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": null,
+          "back": "hand:cartas"
+        }
+      }
+    },
+    {
+      "id": "magpie",
+      "order": 26,
+      "name": "Magpie",
+      "nameEs": "URRACA",
+      "type": "Creature",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 2,
+        "ccMod": 0,
+        "reddit": 2
+      },
+      "foundIn": "Both",
+      "special": "",
+      "verified": false,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": "pixel:magpie",
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": "hand:animales/hurraca",
+          "back": "hand:cartas"
+        }
+      }
+    },
+    {
+      "id": "mantis",
+      "order": 27,
+      "name": "Mantis",
+      "nameEs": "MANTIS",
+      "type": "Creature",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 2,
+        "ccMod": 0,
+        "reddit": 4
+      },
+      "foundIn": "Both",
+      "special": "",
+      "verified": false,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": "pixel:mantis",
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": "hand:animales/mantis",
+          "back": "hand:cartas"
+        }
+      }
+    },
+    {
+      "id": "mealworm",
+      "order": 28,
+      "name": "Mealworm",
+      "nameEs": "",
+      "type": "Creature",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 0,
+        "ccMod": 2,
+        "reddit": 0
+      },
+      "foundIn": "Kaycee's Mod only",
+      "special": "",
+      "verified": false,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": null,
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": null,
+          "back": "hand:cartas"
+        }
+      }
+    },
+    {
+      "id": "mirror_tentacle",
+      "order": 29,
+      "name": "Mirror Tentacle",
+      "nameEs": "PULPO ESPEJO (?)",
+      "type": "Creature",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 2,
+        "ccMod": 0,
+        "reddit": 1
+      },
+      "foundIn": "Both",
+      "special": "",
+      "verified": false,
+      "notes": "ES: Original name has '(?)' - matched to Mirror Tentacle. Verify against the card art.",
+      "art": {
+        "pixel": {
+          "front": "pixel:squid_mirror",
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": "hand:animales/tentaculo_espejo",
+          "back": "hand:cartas"
+        }
+      }
+    },
+    {
+      "id": "mole",
+      "order": 30,
+      "name": "Mole",
+      "nameEs": "TOPO",
+      "type": "Creature",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 2,
+        "ccMod": 0,
+        "reddit": 2
+      },
+      "foundIn": "Both",
+      "special": "",
+      "verified": false,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": "pixel:mole",
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": "hand:animales/topo",
+          "back": "hand:cartas"
+        }
+      }
+    },
+    {
+      "id": "moose_buck",
+      "order": 31,
+      "name": "Moose Buck",
+      "nameEs": "ALCE MACHO",
+      "type": "Creature",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 2,
+        "ccMod": 0,
+        "reddit": 2
+      },
+      "foundIn": "Both",
+      "special": "",
+      "verified": false,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": "pixel:moose_buck",
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": "hand:animales/alce_macho",
+          "back": "hand:cartas"
+        }
+      }
+    },
+    {
+      "id": "mud_turtle",
+      "order": 32,
+      "name": "Mud Turtle",
+      "nameEs": "",
+      "type": "Creature",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 0,
+        "ccMod": 2,
+        "reddit": 0
+      },
+      "foundIn": "Kaycee's Mod only",
+      "special": "",
+      "verified": false,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": null,
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": null,
+          "back": "hand:cartas"
+        }
+      }
+    },
+    {
+      "id": "opossum",
+      "order": 33,
+      "name": "Opossum",
+      "nameEs": "ZARIGUEYA",
+      "type": "Creature",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 2,
+        "ccMod": 0,
+        "reddit": 4
+      },
+      "foundIn": "Both",
+      "special": "",
+      "verified": false,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": "pixel:opossum",
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": "hand:animales/zarigueya",
+          "back": "hand:cartas"
+        }
+      }
+    },
+    {
+      "id": "porcupine",
+      "order": 34,
+      "name": "Porcupine",
+      "nameEs": "PUERCOESPIN",
+      "type": "Creature",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 2,
+        "ccMod": 0,
+        "reddit": 4
+      },
+      "foundIn": "Both",
+      "special": "",
+      "verified": false,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": "pixel:porcupine",
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": "hand:animales/puercoespin",
+          "back": "hand:cartas"
+        }
+      }
+    },
+    {
+      "id": "pronghorn",
+      "order": 35,
+      "name": "Pronghorn",
+      "nameEs": "BERRENDO",
+      "type": "Creature",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 2,
+        "ccMod": 0,
+        "reddit": 4
+      },
+      "foundIn": "Both",
+      "special": "",
+      "verified": false,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": "pixel:pronghorn",
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": "hand:animales/berrendo",
+          "back": "hand:cartas"
+        }
+      }
+    },
+    {
+      "id": "rabbit",
+      "order": 36,
+      "name": "Rabbit",
+      "nameEs": "CONEJO",
+      "type": "Creature",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 0,
+        "ccMod": 0,
+        "reddit": 2
+      },
+      "foundIn": "Reddit only",
+      "special": "",
+      "verified": false,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": "pixel:rabbit",
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": "hand:animales/conejo",
+          "back": "hand:cartas"
+        }
+      }
+    },
+    {
+      "id": "raccoon",
+      "order": 37,
+      "name": "Raccoon",
+      "nameEs": "",
+      "type": "Creature",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 0,
+        "ccMod": 2,
+        "reddit": 0
+      },
+      "foundIn": "Kaycee's Mod only",
+      "special": "",
+      "verified": false,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": null,
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": null,
+          "back": "hand:cartas"
+        }
+      }
+    },
+    {
+      "id": "rat_king",
+      "order": 38,
+      "name": "Rat King",
+      "nameEs": "REY RATA",
+      "type": "Creature",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 2,
+        "ccMod": 0,
+        "reddit": 2
+      },
+      "foundIn": "Both",
+      "special": "",
+      "verified": false,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": "pixel:rat_king",
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": "hand:animales/rey_rata",
+          "back": "hand:cartas"
+        }
+      }
+    },
+    {
+      "id": "rattler",
+      "order": 39,
+      "name": "Rattler",
+      "nameEs": "CROTALO",
+      "type": "Creature",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 2,
+        "ccMod": 0,
+        "reddit": 2
+      },
+      "foundIn": "Both",
+      "special": "",
+      "verified": false,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": "pixel:rattler",
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": "hand:animales/crotalo",
+          "back": "hand:cartas"
+        }
+      }
+    },
+    {
+      "id": "raven",
+      "order": 40,
+      "name": "Raven",
+      "nameEs": "CUERVO",
+      "type": "Creature",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 2,
+        "ccMod": 0,
+        "reddit": 4
+      },
+      "foundIn": "Both",
+      "special": "",
+      "verified": false,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": "pixel:raven",
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": "hand:animales/cuervo",
+          "back": "hand:cartas"
+        }
+      }
+    },
+    {
+      "id": "raven_egg",
+      "order": 41,
+      "name": "Raven Egg",
+      "nameEs": "HUEVO DE CUERVO",
+      "type": "Creature",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 2,
+        "ccMod": 0,
+        "reddit": 4
+      },
+      "foundIn": "Both",
+      "special": "",
+      "verified": false,
+      "notes": "USER NOTE: Different sigils. One contains 3(wing)2. Second contains 1clock",
+      "art": {
+        "pixel": {
+          "front": "pixel:raven_egg",
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": "hand:animales/huevo_de_cuervo",
+          "back": "hand:cartas"
+        }
+      }
+    },
+    {
+      "id": "red_hart",
+      "order": 42,
+      "name": "Red Hart",
+      "nameEs": "",
+      "type": "Creature",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 0,
+        "ccMod": 2,
+        "reddit": 0
+      },
+      "foundIn": "Kaycee's Mod only",
+      "special": "",
+      "verified": false,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": null,
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": null,
+          "back": "hand:cartas"
+        }
+      }
+    },
+    {
+      "id": "ringworm",
+      "order": 43,
+      "name": "Ringworm",
+      "nameEs": "GUSANILLO",
+      "type": "Creature",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 0,
+        "ccMod": 0,
+        "reddit": 2
+      },
+      "foundIn": "Reddit only",
+      "special": "",
+      "verified": false,
+      "notes": "ES: Confirmed by user: Gusanillo = Ringworm. Not in CrypticCrafter.",
+      "art": {
+        "pixel": {
+          "front": "pixel:ring_worm",
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": "hand:animales/gusanillo",
+          "back": "hand:cartas"
+        }
+      }
+    },
+    {
+      "id": "river_otter",
+      "order": 44,
+      "name": "River Otter",
+      "nameEs": "NUTRIA DE RIO",
+      "type": "Creature",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 2,
+        "ccMod": 0,
+        "reddit": 4
+      },
+      "foundIn": "Both",
+      "special": "",
+      "verified": false,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": "pixel:river_otter",
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": "hand:animales/nutria_de_rio",
+          "back": "hand:cartas"
+        }
+      }
+    },
+    {
+      "id": "river_snapper",
+      "order": 45,
+      "name": "River Snapper",
+      "nameEs": "TORTUGA DE RIO",
+      "type": "Creature",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 2,
+        "ccMod": 0,
+        "reddit": 4
+      },
+      "foundIn": "Both",
+      "special": "",
+      "verified": false,
+      "notes": "ES: 'Tortuga de rio' matched to River Snapper (Kaycee's Mud Turtle is a different card).",
+      "art": {
+        "pixel": {
+          "front": "pixel:river_snapper",
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": "hand:animales/tortuga_de_rio",
+          "back": "hand:cartas"
+        }
+      }
+    },
+    {
+      "id": "skink",
+      "order": 46,
+      "name": "Skink",
+      "nameEs": "",
+      "type": "Creature",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 2,
+        "ccMod": 0,
+        "reddit": 0
+      },
+      "foundIn": "CrypticCrafter only",
+      "special": "",
+      "verified": false,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": "pixel:skink",
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": null,
+          "back": "hand:cartas"
+        }
+      }
+    },
+    {
+      "id": "skunk",
+      "order": 47,
+      "name": "Skunk",
+      "nameEs": "MOFETA",
+      "type": "Creature",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 2,
+        "ccMod": 0,
+        "reddit": 4
+      },
+      "foundIn": "Both",
+      "special": "",
+      "verified": false,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": "pixel:skunk",
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": "hand:animales/mofeta",
+          "back": "hand:cartas"
+        }
+      }
+    },
+    {
+      "id": "sparrow",
+      "order": 48,
+      "name": "Sparrow",
+      "nameEs": "GORRION",
+      "type": "Creature",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 2,
+        "ccMod": 0,
+        "reddit": 4
+      },
+      "foundIn": "Both",
+      "special": "",
+      "verified": false,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": "pixel:sparrow",
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": "hand:animales/gorrion",
+          "back": "hand:cartas"
+        }
+      }
+    },
+    {
+      "id": "stinkbug",
+      "order": 49,
+      "name": "Stinkbug",
+      "nameEs": "CHINCHE APESTOSA",
+      "type": "Creature",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 2,
+        "ccMod": 0,
+        "reddit": 2
+      },
+      "foundIn": "Both",
+      "special": "",
+      "verified": false,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": "pixel:stinkbug_talking",
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": "hand:animales/chinche_apestosa",
+          "back": "hand:cartas"
+        }
+      }
+    },
+    {
+      "id": "stoat",
+      "order": 50,
+      "name": "Stoat",
+      "nameEs": "ARMIÑO",
+      "type": "Creature",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 2,
+        "ccMod": 0,
+        "reddit": 2
+      },
+      "foundIn": "Both",
+      "special": "",
+      "verified": false,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": "pixel:stoat_talking",
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": "hand:animales/armino",
+          "back": "hand:cartas"
+        }
+      }
+    },
+    {
+      "id": "stoat_natural",
+      "order": 51,
+      "name": "Stoat (Natural)",
+      "nameEs": "",
+      "type": "Creature",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 0,
+        "ccMod": 2,
+        "reddit": 0
+      },
+      "foundIn": "Kaycee's Mod only",
+      "special": "",
+      "verified": false,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": null,
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": null,
+          "back": "hand:cartas"
+        }
+      }
+    },
+    {
+      "id": "stunted_wolf",
+      "order": 52,
+      "name": "Stunted Wolf",
+      "nameEs": "LOBO ATROFIADO",
+      "type": "Creature",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 2,
+        "ccMod": 0,
+        "reddit": 2
+      },
+      "foundIn": "Both",
+      "special": "",
+      "verified": false,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": "pixel:wolf_talking",
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": "hand:animales/lobo_atrofiado",
+          "back": "hand:cartas"
+        }
+      }
+    },
+    {
+      "id": "tadpole",
+      "order": 53,
+      "name": "Tadpole",
+      "nameEs": "",
+      "type": "Creature",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 0,
+        "ccMod": 2,
+        "reddit": 0
+      },
+      "foundIn": "Kaycee's Mod only",
+      "special": "",
+      "verified": false,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": null,
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": null,
+          "back": "hand:cartas"
+        }
+      }
+    },
+    {
+      "id": "turkey_vulture",
+      "order": 54,
+      "name": "Turkey Vulture",
+      "nameEs": "BUITRE PAVO",
+      "type": "Creature",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 2,
+        "ccMod": 0,
+        "reddit": 2
+      },
+      "foundIn": "Both",
+      "special": "",
+      "verified": false,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": "pixel:turkey_vulture",
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": "hand:animales/buitre_pavo",
+          "back": "hand:cartas"
+        }
+      }
+    },
+    {
+      "id": "warren",
+      "order": 55,
+      "name": "Warren",
+      "nameEs": "",
+      "type": "Creature",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 2,
+        "ccMod": 0,
+        "reddit": 0
+      },
+      "foundIn": "CrypticCrafter only",
+      "special": "",
+      "verified": false,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": "pixel:warren",
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": null,
+          "back": "hand:cartas"
+        }
+      }
+    },
+    {
+      "id": "wild_bull",
+      "order": 56,
+      "name": "Wild Bull",
+      "nameEs": "",
+      "type": "Creature",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 0,
+        "ccMod": 2,
+        "reddit": 0
+      },
+      "foundIn": "Kaycee's Mod only",
+      "special": "",
+      "verified": false,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": null,
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": null,
+          "back": "hand:cartas"
+        }
+      }
+    },
+    {
+      "id": "wolf",
+      "order": 57,
+      "name": "Wolf",
+      "nameEs": "LOBO",
+      "type": "Creature",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 2,
+        "ccMod": 0,
+        "reddit": 4
+      },
+      "foundIn": "Both",
+      "special": "",
+      "verified": false,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": "pixel:wolf",
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": "hand:animales/lobo",
+          "back": "hand:cartas"
+        }
+      }
+    },
+    {
+      "id": "wolf_cub",
+      "order": 58,
+      "name": "Wolf Cub",
+      "nameEs": "LOBATO",
+      "type": "Creature",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 2,
+        "ccMod": 0,
+        "reddit": 4
+      },
+      "foundIn": "Both",
+      "special": "",
+      "verified": false,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": "pixel:wolf_cub",
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": "hand:animales/lobato",
+          "back": "hand:cartas"
+        }
+      }
+    },
+    {
+      "id": "wolverine",
+      "order": 59,
+      "name": "Wolverine",
+      "nameEs": "",
+      "type": "Creature",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 0,
+        "ccMod": 2,
+        "reddit": 0
+      },
+      "foundIn": "Kaycee's Mod only",
+      "special": "",
+      "verified": false,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": null,
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": null,
+          "back": "hand:cartas"
+        }
+      }
+    },
+    {
+      "id": "worker_ant",
+      "order": 60,
+      "name": "Worker Ant",
+      "nameEs": "HORMIGA OBRERA",
+      "type": "Creature",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 2,
+        "ccMod": 0,
+        "reddit": 4
+      },
+      "foundIn": "Both",
+      "special": "",
+      "verified": true,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": "pixel:worker_ant",
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": "hand:animales/hormiga_obrera",
+          "back": "hand:cartas"
+        }
+      }
+    },
+    {
+      "id": "amalgam",
+      "order": 61,
+      "name": "Amalgam",
+      "nameEs": "AMALGAMA",
+      "type": "Rare creature",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 2,
+        "ccMod": 0,
+        "reddit": 1
+      },
+      "foundIn": "Both",
+      "special": "",
+      "verified": false,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": "pixel:amalgam",
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": "hand:animales/cartas_raras/amalgama",
+          "back": "hand:cartas"
+        }
+      }
+    },
+    {
+      "id": "curious_egg",
+      "order": 62,
+      "name": "Curious Egg",
+      "nameEs": "",
+      "type": "Rare creature",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 0,
+        "ccMod": 2,
+        "reddit": 0
+      },
+      "foundIn": "Kaycee's Mod only",
+      "special": "",
+      "verified": false,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": null,
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": null,
+          "back": "hand:cartas"
+        }
+      }
+    },
+    {
+      "id": "geck",
+      "order": 63,
+      "name": "Geck",
+      "nameEs": "GECO",
+      "type": "Rare creature",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 2,
+        "ccMod": 0,
+        "reddit": 1
+      },
+      "foundIn": "Both",
+      "special": "",
+      "verified": false,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": "pixel:geck",
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": "hand:animales/cartas_raras/geco",
+          "back": "hand:cartas"
+        }
+      }
+    },
+    {
+      "id": "great_kraken",
+      "order": 64,
+      "name": "Great Kraken",
+      "nameEs": "",
+      "type": "Rare creature",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 0,
+        "ccMod": 2,
+        "reddit": 0
+      },
+      "foundIn": "Kaycee's Mod only",
+      "special": "",
+      "verified": false,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": null,
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": null,
+          "back": "hand:cartas"
+        }
+      }
+    },
+    {
+      "id": "hodag",
+      "order": 65,
+      "name": "Hodag",
+      "nameEs": "",
+      "type": "Rare creature",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 0,
+        "ccMod": 2,
+        "reddit": 0
+      },
+      "foundIn": "Kaycee's Mod only",
+      "special": "",
+      "verified": false,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": null,
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": null,
+          "back": "hand:cartas"
+        }
+      }
+    },
+    {
+      "id": "long_elk",
+      "order": 66,
+      "name": "Long Elk",
+      "nameEs": "UAPITI LARGO",
+      "type": "Rare creature",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 2,
+        "ccMod": 0,
+        "reddit": 1
+      },
+      "foundIn": "Both",
+      "special": "",
+      "verified": true,
+      "notes": "CC: Rare x2 + Other x2 | ES: Matched to Long Elk. CrypticCrafter's New-Sigil and original-sigil versions differ only aesthetically (confirmed by user), so they are one card here. | Merged: CC 'New Sigil' (Rare) and 'original sigil' (Other) differ only aesthetically (confirmed by user); both CC versions are counted. | USER NOTE: (New Sigil version) Seems to have a special arrow sigil",
+      "art": {
+        "pixel": {
+          "front": "pixel:long_elk",
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": "hand:animales/cartas_raras/uapiti_largo",
+          "back": "hand:cartas"
+        }
+      }
+    },
+    {
+      "id": "mantis_god",
+      "order": 67,
+      "name": "Mantis God",
+      "nameEs": "DIOS MANTIS",
+      "type": "Rare creature",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 2,
+        "ccMod": 0,
+        "reddit": 1
+      },
+      "foundIn": "Both",
+      "special": "",
+      "verified": true,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": "pixel:mantis_god",
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": "hand:animales/cartas_raras/dios_mantis",
+          "back": "hand:cartas"
+        }
+      }
+    },
+    {
+      "id": "mole_man",
+      "order": 68,
+      "name": "Mole Man",
+      "nameEs": "HOMBRE TOPO",
+      "type": "Rare creature",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 2,
+        "ccMod": 0,
+        "reddit": 1
+      },
+      "foundIn": "Both",
+      "special": "",
+      "verified": true,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": "pixel:mole_man",
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": "hand:animales/cartas_raras/hombre_topo",
+          "back": "hand:cartas"
+        }
+      }
+    },
+    {
+      "id": "mothman",
+      "order": 69,
+      "name": "Mothman",
+      "nameEs": "HOMBRE POLILLA",
+      "type": "Rare creature",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 0,
+        "ccMod": 0,
+        "reddit": 1
+      },
+      "foundIn": "Reddit only",
+      "special": "",
+      "verified": false,
+      "notes": "Reddit uses Mothman as a normal card; CrypticCrafter's Mothman is an upgrade-pile card with a different background.",
+      "art": {
+        "pixel": {
+          "front": "pixel:mothman",
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": "hand:animales/cartas_raras/hombre_polilla",
+          "back": "hand:cartas"
+        }
+      }
+    },
+    {
+      "id": "pack_mule",
+      "order": 70,
+      "name": "Pack Mule",
+      "nameEs": "MULA DE CARGA",
+      "type": "Rare creature",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 0,
+        "ccMod": 0,
+        "reddit": 1
+      },
+      "foundIn": "Reddit only",
+      "special": "",
+      "verified": false,
+      "notes": "ES: Act 1 card, not in the CrypticCrafter list.",
+      "art": {
+        "pixel": {
+          "front": "pixel:pack_mule",
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": "hand:animales/mula_de_carga",
+          "back": "hand:cartas"
+        }
+      }
+    },
+    {
+      "id": "pack_rat",
+      "order": 71,
+      "name": "Pack Rat",
+      "nameEs": "RATA MOCHILERA",
+      "type": "Rare creature",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 2,
+        "ccMod": 0,
+        "reddit": 1
+      },
+      "foundIn": "Both",
+      "special": "",
+      "verified": true,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": "pixel:pack_rat",
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": "hand:animales/cartas_raras/rata_mochilera",
+          "back": "hand:cartas"
+        }
+      }
+    },
+    {
+      "id": "pelt_lice_new_sigil",
+      "order": 72,
+      "name": "Pelt Lice (new sigil)",
+      "nameEs": "",
+      "type": "Rare creature",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 0,
+        "ccMod": 2,
+        "reddit": 0
+      },
+      "foundIn": "Kaycee's Mod only",
+      "special": "SPECIAL: CC adaptation (changed for IRL play). Reddit does not use it.",
+      "verified": false,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": null,
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": null,
+          "back": "hand:cartas"
+        }
+      }
+    },
+    {
+      "id": "the_daus",
+      "order": 73,
+      "name": "The Daus",
+      "nameEs": "",
+      "type": "Rare creature",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 2,
+        "ccMod": 0,
+        "reddit": 0
+      },
+      "foundIn": "CrypticCrafter only",
+      "special": "",
+      "verified": false,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": "pixel:the_daus",
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": null,
+          "back": "hand:cartas"
+        }
+      }
+    },
+    {
+      "id": "urayuli",
+      "order": 74,
+      "name": "Urayuli",
+      "nameEs": "URAYULI",
+      "type": "Rare creature",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 2,
+        "ccMod": 0,
+        "reddit": 1
+      },
+      "foundIn": "Both",
+      "special": "",
+      "verified": true,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": "pixel:urayuli",
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": "hand:animales/cartas_raras/urayuli",
+          "back": "hand:cartas"
+        }
+      }
+    },
+    {
+      "id": "ambidextrous",
+      "order": 75,
+      "name": "Ambidextrous",
+      "nameEs": "AMBIDIESTRO",
+      "type": "Boon",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 0,
+        "ccMod": 0,
+        "reddit": 1
+      },
+      "foundIn": "Reddit only",
+      "special": "",
+      "verified": false,
+      "notes": "ES: My literal translation; no CrypticCrafter equivalent.",
+      "art": {
+        "pixel": {
+          "front": null,
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": "hand:beneficios/beneficio_del_ambidiestro",
+          "back": "hand:pruebas_beneficios"
+        }
+      }
+    },
+    {
+      "id": "amoeba",
+      "order": 76,
+      "name": "Amoeba",
+      "nameEs": "",
+      "type": "Special",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 2,
+        "ccMod": 0,
+        "reddit": 0
+      },
+      "foundIn": "CrypticCrafter only",
+      "special": "",
+      "verified": false,
+      "notes": "CC 'Other' reason: Odd sigil",
+      "art": {
+        "pixel": {
+          "front": "pixel:amoeba",
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": null,
+          "back": "hand:cartas"
+        }
+      }
+    },
+    {
+      "id": "bone_lord",
+      "order": 77,
+      "name": "Bone Lord",
+      "nameEs": "SEÑOR DE LOS HUESOS",
+      "type": "Boon",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 0,
+        "ccMod": 0,
+        "reddit": 1
+      },
+      "foundIn": "Reddit only",
+      "special": "",
+      "verified": false,
+      "notes": "ES: My literal translation; no CrypticCrafter equivalent.",
+      "art": {
+        "pixel": {
+          "front": null,
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": "hand:beneficios/beneficio_del_senor_de_los_huesos",
+          "back": "hand:pruebas_beneficios"
+        }
+      }
+    },
+    {
+      "id": "child_13",
+      "order": 78,
+      "name": "Child 13",
+      "nameEs": "NIÑA 13",
+      "type": "Special",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 2,
+        "ccMod": 0,
+        "reddit": 1
+      },
+      "foundIn": "Both",
+      "special": "",
+      "verified": true,
+      "notes": "CC 'Other' reason: Too Complex, 2 sigil types",
+      "art": {
+        "pixel": {
+          "front": "pixel:child_13",
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": "hand:animales/cartas_raras/nina_13",
+          "back": "hand:cartas"
+        }
+      }
+    },
+    {
+      "id": "child_13_awake",
+      "order": 79,
+      "name": "Child 13 (Awake)",
+      "nameEs": "",
+      "type": "Special",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 2,
+        "ccMod": 0,
+        "reddit": 0
+      },
+      "foundIn": "CrypticCrafter only",
+      "special": "",
+      "verified": false,
+      "notes": "CC 'Other' reason: Too Complex, 2 sigil types",
+      "art": {
+        "pixel": {
+          "front": "pixel:child_13_awake",
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": null,
+          "back": "hand:cartas"
+        }
+      }
+    },
+    {
+      "id": "great_white",
+      "order": 80,
+      "name": "Great White",
+      "nameEs": "GRAN BLANCO",
+      "type": "Special",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 2,
+        "ccMod": 0,
+        "reddit": 2
+      },
+      "foundIn": "Both",
+      "special": "",
+      "verified": false,
+      "notes": "CC 'Other' reason: Too Hard",
+      "art": {
+        "pixel": {
+          "front": "pixel:great_white",
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": "hand:animales/gran_blanco",
+          "back": "hand:cartas"
+        }
+      }
+    },
+    {
+      "id": "greater_smoke",
+      "order": 81,
+      "name": "Greater Smoke",
+      "nameEs": "",
+      "type": "Smoke",
+      "pile": "Smoke pile",
+      "qty": {
+        "ccBase": 2,
+        "ccMod": 0,
+        "reddit": 0
+      },
+      "foundIn": "CrypticCrafter only",
+      "special": "",
+      "verified": false,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": "pixel:greater_smoke",
+          "back": "pixel:smoke"
+        },
+        "hand": {
+          "front": null,
+          "back": "hand:smoke"
+        }
+      }
+    },
+    {
+      "id": "grizzly",
+      "order": 82,
+      "name": "Grizzly",
+      "nameEs": "GRIZZLY",
+      "type": "Special",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 2,
+        "ccMod": 0,
+        "reddit": 2
+      },
+      "foundIn": "Both",
+      "special": "",
+      "verified": false,
+      "notes": "CC 'Other' reason: Too Hard",
+      "art": {
+        "pixel": {
+          "front": "pixel:grizzly",
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": "hand:animales/grizzly",
+          "back": "hand:cartas"
+        }
+      }
+    },
+    {
+      "id": "hungry_child",
+      "order": 83,
+      "name": "Hungry Child",
+      "nameEs": "",
+      "type": "Special",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 1,
+        "ccMod": 0,
+        "reddit": 0
+      },
+      "foundIn": "CrypticCrafter only",
+      "special": "",
+      "verified": false,
+      "notes": "CC 'Other' reason: Just in case",
+      "art": {
+        "pixel": {
+          "front": "pixel:hungry_child",
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": null,
+          "back": "hand:cartas"
+        }
+      }
+    },
+    {
+      "id": "ijiraq",
+      "order": 84,
+      "name": "Ijiraq",
+      "nameEs": "",
+      "type": "Special",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 0,
+        "ccMod": 2,
+        "reddit": 0
+      },
+      "foundIn": "Kaycee's Mod only",
+      "special": "",
+      "verified": false,
+      "notes": "CC 'Other' reason: Too Complex",
+      "art": {
+        "pixel": {
+          "front": null,
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": null,
+          "back": "hand:cartas"
+        }
+      }
+    },
+    {
+      "id": "leshy",
+      "order": 85,
+      "name": "Leshy",
+      "nameEs": "",
+      "type": "Special",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 1,
+        "ccMod": 0,
+        "reddit": 0
+      },
+      "foundIn": "CrypticCrafter only",
+      "special": "",
+      "verified": false,
+      "notes": "CC 'Other' reason: For Fun",
+      "art": {
+        "pixel": {
+          "front": "pixel:leshy",
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": null,
+          "back": "hand:cartas"
+        }
+      }
+    },
+    {
+      "id": "lesser_bone_lord",
+      "order": 86,
+      "name": "Lesser Bone Lord",
+      "nameEs": "SEÑOR DE LOS HUESOS MENOR",
+      "type": "Boon",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 0,
+        "ccMod": 0,
+        "reddit": 1
+      },
+      "foundIn": "Reddit only",
+      "special": "",
+      "verified": false,
+      "notes": "ES: My literal translation; no CrypticCrafter equivalent.",
+      "art": {
+        "pixel": {
+          "front": null,
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": "hand:beneficios/beneficio_del_senor_de_los_huesos_menor",
+          "back": "hand:pruebas_beneficios"
+        }
+      }
+    },
+    {
+      "id": "mole_seaman",
+      "order": 87,
+      "name": "Mole Seaman",
+      "nameEs": "",
+      "type": "Special",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 0,
+        "ccMod": 1,
+        "reddit": 0
+      },
+      "foundIn": "Kaycee's Mod only",
+      "special": "",
+      "verified": false,
+      "notes": "CC 'Other' reason: For Fun",
+      "art": {
+        "pixel": {
+          "front": null,
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": null,
+          "back": "hand:cartas"
+        }
+      }
+    },
+    {
+      "id": "ouroboros",
+      "order": 88,
+      "name": "Ouroboros",
+      "nameEs": "OUROBOROS",
+      "type": "Special",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 2,
+        "ccMod": 0,
+        "reddit": 1
+      },
+      "foundIn": "Both",
+      "special": "",
+      "verified": false,
+      "notes": "CC 'Other' reason: Too Complex, 2 sigil types",
+      "art": {
+        "pixel": {
+          "front": "pixel:ouroboros",
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": "hand:animales/cartas_raras/ouroboros",
+          "back": "hand:cartas"
+        }
+      }
+    },
+    {
+      "id": "sexy_black_goat",
+      "order": 89,
+      "name": "Sexy Black Goat",
+      "nameEs": "",
+      "type": "Special",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 1,
+        "ccMod": 0,
+        "reddit": 0
+      },
+      "foundIn": "CrypticCrafter only",
+      "special": "",
+      "verified": false,
+      "notes": "CC 'Other' reason: For Fun",
+      "art": {
+        "pixel": {
+          "front": "pixel:black_goat_sexy",
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": null,
+          "back": "hand:cartas"
+        }
+      }
+    },
+    {
+      "id": "skeleton_crew",
+      "order": 90,
+      "name": "Skeleton Crew",
+      "nameEs": "",
+      "type": "Special",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 0,
+        "ccMod": 1,
+        "reddit": 0
+      },
+      "foundIn": "Kaycee's Mod only",
+      "special": "",
+      "verified": false,
+      "notes": "CC 'Other' reason: For Fun",
+      "art": {
+        "pixel": {
+          "front": null,
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": null,
+          "back": "hand:cartas"
+        }
+      }
+    },
+    {
+      "id": "smoke",
+      "order": 91,
+      "name": "Smoke",
+      "nameEs": "EL HUMO",
+      "type": "Smoke",
+      "pile": "Smoke pile",
+      "qty": {
+        "ccBase": 2,
+        "ccMod": 0,
+        "reddit": 2
+      },
+      "foundIn": "Both",
+      "special": "",
+      "verified": false,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": "pixel:the_smoke",
+          "back": "pixel:smoke"
+        },
+        "hand": {
+          "front": "hand:animales/el_humo",
+          "back": "hand:smoke"
+        }
+      }
+    },
+    {
+      "id": "strange_larva",
+      "order": 92,
+      "name": "Strange Larva",
+      "nameEs": "",
+      "type": "Special",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 2,
+        "ccMod": 0,
+        "reddit": 0
+      },
+      "foundIn": "CrypticCrafter only",
+      "special": "",
+      "verified": false,
+      "notes": "CC 'Other' reason: Too Hard",
+      "art": {
+        "pixel": {
+          "front": "pixel:strange_larva",
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": null,
+          "back": "hand:cartas"
+        }
+      }
+    },
+    {
+      "id": "undead_cat",
+      "order": 93,
+      "name": "Undead Cat",
+      "nameEs": "",
+      "type": "Special",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 1,
+        "ccMod": 0,
+        "reddit": 0
+      },
+      "foundIn": "CrypticCrafter only",
+      "special": "",
+      "verified": false,
+      "notes": "CC 'Other' reason: Just in case",
+      "art": {
+        "pixel": {
+          "front": "pixel:undead_cat",
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": null,
+          "back": "hand:cartas"
+        }
+      }
+    },
+    {
+      "id": "zombie_parrot",
+      "order": 94,
+      "name": "Zombie Parrot",
+      "nameEs": "",
+      "type": "Special",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 0,
+        "ccMod": 1,
+        "reddit": 0
+      },
+      "foundIn": "Kaycee's Mod only",
+      "special": "",
+      "verified": false,
+      "notes": "CC 'Other' reason: For Fun",
+      "art": {
+        "pixel": {
+          "front": null,
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": null,
+          "back": "hand:cartas"
+        }
+      }
+    },
+    {
+      "id": "black_goat_bottle",
+      "order": 95,
+      "name": "Black Goat Bottle",
+      "nameEs": "SANGRE DE CABRA",
+      "type": "Item",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 1,
+        "ccMod": 0,
+        "reddit": 1
+      },
+      "foundIn": "Both",
+      "special": "",
+      "verified": false,
+      "notes": "ES: Confirmed by user: Sangre de cabra = Black Goat Bottle.",
+      "art": {
+        "pixel": {
+          "front": null,
+          "back": "pixel:item"
+        },
+        "hand": {
+          "front": "hand:beneficios/beneficio_de_la_sangre_de_cabra",
+          "back": "hand:objetos"
+        }
+      }
+    },
+    {
+      "id": "boulder",
+      "order": 96,
+      "name": "Boulder",
+      "nameEs": "",
+      "type": "Item",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 2,
+        "ccMod": 0,
+        "reddit": 0
+      },
+      "foundIn": "CrypticCrafter only",
+      "special": "",
+      "verified": false,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": "pixel:boulder",
+          "back": "pixel:item"
+        },
+        "hand": {
+          "front": null,
+          "back": "hand:objetos"
+        }
+      }
+    },
+    {
+      "id": "caged_wolf",
+      "order": 97,
+      "name": "Caged Wolf",
+      "nameEs": "",
+      "type": "Item",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 1,
+        "ccMod": 0,
+        "reddit": 0
+      },
+      "foundIn": "CrypticCrafter only",
+      "special": "",
+      "verified": false,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": "pixel:caged_wolf",
+          "back": "pixel:item"
+        },
+        "hand": {
+          "front": null,
+          "back": "hand:objetos"
+        }
+      }
+    },
+    {
+      "id": "fish_hook",
+      "order": 98,
+      "name": "Fish Hook",
+      "nameEs": "ANZUELO",
+      "type": "Item",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 1,
+        "ccMod": 0,
+        "reddit": 2
+      },
+      "foundIn": "Both",
+      "special": "",
+      "verified": false,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": null,
+          "back": "pixel:item"
+        },
+        "hand": {
+          "front": "hand:objetos/anzuelo",
+          "back": "hand:objetos"
+        }
+      }
+    },
+    {
+      "id": "fracaso_unidentified",
+      "order": 99,
+      "name": "Fracaso (unidentified)",
+      "nameEs": "FRACASO",
+      "type": "Item",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 0,
+        "ccMod": 0,
+        "reddit": 1
+      },
+      "foundIn": "Reddit only",
+      "special": "",
+      "verified": false,
+      "notes": "ES: Literal 'Failure'. Could not identify it - kept separate.",
+      "art": {
+        "pixel": {
+          "front": null,
+          "back": "pixel:item"
+        },
+        "hand": {
+          "front": "hand:objetos/fracaso",
+          "back": "hand:objetos"
+        }
+      }
+    },
+    {
+      "id": "frozen_opossum",
+      "order": 100,
+      "name": "Frozen Opossum",
+      "nameEs": "",
+      "type": "Item",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 1,
+        "ccMod": 0,
+        "reddit": 0
+      },
+      "foundIn": "CrypticCrafter only",
+      "special": "",
+      "verified": false,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": "pixel:frozen_opossum",
+          "back": "pixel:item"
+        },
+        "hand": {
+          "front": null,
+          "back": "hand:objetos"
+        }
+      }
+    },
+    {
+      "id": "grand_fir",
+      "order": 101,
+      "name": "Grand Fir",
+      "nameEs": "",
+      "type": "Item",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 1,
+        "ccMod": 0,
+        "reddit": 0
+      },
+      "foundIn": "CrypticCrafter only",
+      "special": "",
+      "verified": false,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": "pixel:grand_fir",
+          "back": "pixel:item"
+        },
+        "hand": {
+          "front": null,
+          "back": "hand:objetos"
+        }
+      }
+    },
+    {
+      "id": "harpie_s_fan",
+      "order": 102,
+      "name": "Harpie's Fan",
+      "nameEs": "ABANICO DE PATA DE ARPIA",
+      "type": "Item",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 1,
+        "ccMod": 0,
+        "reddit": 3
+      },
+      "foundIn": "Both",
+      "special": "",
+      "verified": false,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": null,
+          "back": "pixel:item"
+        },
+        "hand": {
+          "front": "hand:objetos/abanico",
+          "back": "hand:objetos"
+        }
+      }
+    },
+    {
+      "id": "hoggy_bank",
+      "order": 103,
+      "name": "Hoggy Bank",
+      "nameEs": "CERDITO HUCHA",
+      "type": "Item",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 1,
+        "ccMod": 0,
+        "reddit": 3
+      },
+      "foundIn": "Both",
+      "special": "",
+      "verified": false,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": null,
+          "back": "pixel:item"
+        },
+        "hand": {
+          "front": "hand:objetos/cerdito_hucha",
+          "back": "hand:objetos"
+        }
+      }
+    },
+    {
+      "id": "hour_glass",
+      "order": 104,
+      "name": "Hour Glass",
+      "nameEs": "RELOJ DE ARENA",
+      "type": "Item",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 1,
+        "ccMod": 0,
+        "reddit": 3
+      },
+      "foundIn": "Both",
+      "special": "",
+      "verified": false,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": null,
+          "back": "pixel:item"
+        },
+        "hand": {
+          "front": "hand:objetos/reloj_de_arena",
+          "back": "hand:objetos"
+        }
+      }
+    },
+    {
+      "id": "magickal_bleach",
+      "order": 105,
+      "name": "Magickal Bleach",
+      "nameEs": "",
+      "type": "Item",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 0,
+        "ccMod": 1,
+        "reddit": 0
+      },
+      "foundIn": "Kaycee's Mod only",
+      "special": "",
+      "verified": false,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": null,
+          "back": "pixel:item"
+        },
+        "hand": {
+          "front": null,
+          "back": "hand:objetos"
+        }
+      }
+    },
+    {
+      "id": "magpie_s_lens",
+      "order": 106,
+      "name": "Magpie's Lens",
+      "nameEs": "HOJO DE HURRACA",
+      "type": "Item",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 1,
+        "ccMod": 0,
+        "reddit": 1
+      },
+      "foundIn": "Both",
+      "special": "",
+      "verified": false,
+      "notes": "ES: Confirmed by user: 'Ojo de urraca' (typed HOJO DE HURRACA) = Magpie's Lens.",
+      "art": {
+        "pixel": {
+          "front": null,
+          "back": "pixel:item"
+        },
+        "hand": {
+          "front": "hand:beneficios/beneficio_del_ojo_de_hurraca",
+          "back": "hand:objetos"
+        }
+      }
+    },
+    {
+      "id": "pliers",
+      "order": 107,
+      "name": "Pliers",
+      "nameEs": "ALICATES",
+      "type": "Item",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 1,
+        "ccMod": 0,
+        "reddit": 3
+      },
+      "foundIn": "Both",
+      "special": "",
+      "verified": false,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": null,
+          "back": "pixel:item"
+        },
+        "hand": {
+          "front": "hand:objetos/alicates",
+          "back": "hand:objetos"
+        }
+      }
+    },
+    {
+      "id": "scissors",
+      "order": 108,
+      "name": "Scissors",
+      "nameEs": "TIJERAS",
+      "type": "Item",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 1,
+        "ccMod": 0,
+        "reddit": 3
+      },
+      "foundIn": "Both",
+      "special": "",
+      "verified": false,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": null,
+          "back": "pixel:item"
+        },
+        "hand": {
+          "front": "hand:objetos/tijeras",
+          "back": "hand:objetos"
+        }
+      }
+    },
+    {
+      "id": "skinning_knife",
+      "order": 109,
+      "name": "Skinning Knife",
+      "nameEs": "",
+      "type": "Item",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 0,
+        "ccMod": 1,
+        "reddit": 0
+      },
+      "foundIn": "Kaycee's Mod only",
+      "special": "",
+      "verified": false,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": null,
+          "back": "pixel:item"
+        },
+        "hand": {
+          "front": null,
+          "back": "hand:objetos"
+        }
+      }
+    },
+    {
+      "id": "snowy_fir",
+      "order": 110,
+      "name": "Snowy Fir",
+      "nameEs": "",
+      "type": "Item",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 1,
+        "ccMod": 0,
+        "reddit": 0
+      },
+      "foundIn": "CrypticCrafter only",
+      "special": "",
+      "verified": false,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": "pixel:snowy_fir",
+          "back": "pixel:item"
+        },
+        "hand": {
+          "front": null,
+          "back": "hand:objetos"
+        }
+      }
+    },
+    {
+      "id": "special_dagger",
+      "order": 111,
+      "name": "Special Dagger",
+      "nameEs": "DAGA ESPECIAL",
+      "type": "Item",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 0,
+        "ccMod": 0,
+        "reddit": 1
+      },
+      "foundIn": "Reddit only",
+      "special": "",
+      "verified": false,
+      "notes": "ES: My literal translation; no CrypticCrafter equivalent.",
+      "art": {
+        "pixel": {
+          "front": null,
+          "back": "pixel:item"
+        },
+        "hand": {
+          "front": "hand:objetos/daga_especial",
+          "back": "hand:objetos"
+        }
+      }
+    },
+    {
+      "id": "squirrel_bottle",
+      "order": 112,
+      "name": "Squirrel Bottle",
+      "nameEs": "ARDILLA EN UNA BOTELLA",
+      "type": "Item",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 1,
+        "ccMod": 0,
+        "reddit": 3
+      },
+      "foundIn": "Both",
+      "special": "",
+      "verified": false,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": null,
+          "back": "pixel:item"
+        },
+        "hand": {
+          "front": "hand:objetos/ardilla_embotellada",
+          "back": "hand:objetos"
+        }
+      }
+    },
+    {
+      "id": "stump",
+      "order": 113,
+      "name": "Stump",
+      "nameEs": "",
+      "type": "Item",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 2,
+        "ccMod": 0,
+        "reddit": 0
+      },
+      "foundIn": "CrypticCrafter only",
+      "special": "",
+      "verified": false,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": "pixel:stump",
+          "back": "pixel:item"
+        },
+        "hand": {
+          "front": null,
+          "back": "hand:objetos"
+        }
+      }
+    },
+    {
+      "id": "wiseclock",
+      "order": 114,
+      "name": "Wiseclock",
+      "nameEs": "",
+      "type": "Item",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 0,
+        "ccMod": 1,
+        "reddit": 0
+      },
+      "foundIn": "Kaycee's Mod only",
+      "special": "",
+      "verified": false,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": null,
+          "back": "pixel:item"
+        },
+        "hand": {
+          "front": null,
+          "back": "hand:objetos"
+        }
+      }
+    },
+    {
+      "id": "bullfrog__upgrade_pile",
+      "order": 115,
+      "name": "Bullfrog",
+      "nameEs": "",
+      "type": "Upgrade",
+      "pile": "Upgrade pile",
+      "qty": {
+        "ccBase": 0,
+        "ccMod": 2,
+        "reddit": 0
+      },
+      "foundIn": "Kaycee's Mod only",
+      "special": "",
+      "verified": false,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": "pixel:bullfrog",
+          "back": "pixel:upgrade"
+        },
+        "hand": {
+          "front": "hand:animales/rana_toro",
+          "back": "hand:upgrade"
+        }
+      }
+    },
+    {
+      "id": "dire_wolf__upgrade_pile",
+      "order": 116,
+      "name": "Dire Wolf",
+      "nameEs": "",
+      "type": "Upgrade",
+      "pile": "Upgrade pile",
+      "qty": {
+        "ccBase": 0,
+        "ccMod": 2,
+        "reddit": 0
+      },
+      "foundIn": "Kaycee's Mod only",
+      "special": "",
+      "verified": false,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": null,
+          "back": "pixel:upgrade"
+        },
+        "hand": {
+          "front": null,
+          "back": "hand:upgrade"
+        }
+      }
+    },
+    {
+      "id": "elk__upgrade_pile",
+      "order": 117,
+      "name": "Elk",
+      "nameEs": "",
+      "type": "Upgrade",
+      "pile": "Upgrade pile",
+      "qty": {
+        "ccBase": 2,
+        "ccMod": 0,
+        "reddit": 0
+      },
+      "foundIn": "CrypticCrafter only",
+      "special": "",
+      "verified": false,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": "pixel:elk",
+          "back": "pixel:upgrade"
+        },
+        "hand": {
+          "front": "hand:animales/alce",
+          "back": "hand:upgrade"
+        }
+      }
+    },
+    {
+      "id": "hydra__upgrade_pile",
+      "order": 118,
+      "name": "Hydra",
+      "nameEs": "",
+      "type": "Upgrade",
+      "pile": "Upgrade pile",
+      "qty": {
+        "ccBase": 0,
+        "ccMod": 2,
+        "reddit": 0
+      },
+      "foundIn": "Kaycee's Mod only",
+      "special": "",
+      "verified": false,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": null,
+          "back": "pixel:upgrade"
+        },
+        "hand": {
+          "front": null,
+          "back": "hand:upgrade"
+        }
+      }
+    },
+    {
+      "id": "mothman__upgrade_pile",
+      "order": 119,
+      "name": "Mothman",
+      "nameEs": "",
+      "type": "Upgrade",
+      "pile": "Upgrade pile",
+      "qty": {
+        "ccBase": 2,
+        "ccMod": 0,
+        "reddit": 0
+      },
+      "foundIn": "CrypticCrafter only",
+      "special": "",
+      "verified": false,
+      "notes": "CC 'Other' reason: Too Hard | Upgrade pile per manual (Strange Larva -> Strange Pupa -> Mothman). Reddit's Mothman is a separate Main-pile row.",
+      "art": {
+        "pixel": {
+          "front": "pixel:mothman",
+          "back": "pixel:upgrade"
+        },
+        "hand": {
+          "front": "hand:animales/cartas_raras/hombre_polilla",
+          "back": "hand:upgrade"
+        }
+      }
+    },
+    {
+      "id": "raven__upgrade_pile",
+      "order": 120,
+      "name": "Raven",
+      "nameEs": "",
+      "type": "Upgrade",
+      "pile": "Upgrade pile",
+      "qty": {
+        "ccBase": 2,
+        "ccMod": 2,
+        "reddit": 0
+      },
+      "foundIn": "CrypticCrafter only",
+      "special": "",
+      "verified": false,
+      "notes": "CC: Upgrade x2 + Upgrade x2 (Mod)",
+      "art": {
+        "pixel": {
+          "front": "pixel:raven",
+          "back": "pixel:upgrade"
+        },
+        "hand": {
+          "front": "hand:animales/cuervo",
+          "back": "hand:upgrade"
+        }
+      }
+    },
+    {
+      "id": "strange_pupa__upgrade_pile",
+      "order": 121,
+      "name": "Strange Pupa",
+      "nameEs": "",
+      "type": "Upgrade",
+      "pile": "Upgrade pile",
+      "qty": {
+        "ccBase": 2,
+        "ccMod": 0,
+        "reddit": 0
+      },
+      "foundIn": "CrypticCrafter only",
+      "special": "",
+      "verified": false,
+      "notes": "CC 'Other' reason: Too Hard | Upgrade pile per manual (Strange Larva -> Strange Pupa -> Mothman).",
+      "art": {
+        "pixel": {
+          "front": "pixel:strange_pupa",
+          "back": "pixel:upgrade"
+        },
+        "hand": {
+          "front": null,
+          "back": "hand:upgrade"
+        }
+      }
+    },
+    {
+      "id": "wolf__upgrade_pile",
+      "order": 122,
+      "name": "Wolf",
+      "nameEs": "",
+      "type": "Upgrade",
+      "pile": "Upgrade pile",
+      "qty": {
+        "ccBase": 3,
+        "ccMod": 0,
+        "reddit": 0
+      },
+      "foundIn": "CrypticCrafter only",
+      "special": "",
+      "verified": false,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": "pixel:wolf",
+          "back": "pixel:upgrade"
+        },
+        "hand": {
+          "front": "hand:animales/lobo",
+          "back": "hand:upgrade"
+        }
+      }
+    },
+    {
+      "id": "bee__swap_pile",
+      "order": 123,
+      "name": "Bee",
+      "nameEs": "",
+      "type": "Token / Swap",
+      "pile": "Swap pile",
+      "qty": {
+        "ccBase": 4,
+        "ccMod": 0,
+        "reddit": 0
+      },
+      "foundIn": "CrypticCrafter only",
+      "special": "",
+      "verified": false,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": "pixel:bee",
+          "back": "pixel:swap"
+        },
+        "hand": {
+          "front": "hand:animales/abeja",
+          "back": "hand:swap"
+        }
+      }
+    },
+    {
+      "id": "bell_tentacle__swap_pile",
+      "order": 124,
+      "name": "Bell Tentacle",
+      "nameEs": "",
+      "type": "Token / Swap",
+      "pile": "Swap pile",
+      "qty": {
+        "ccBase": 0,
+        "ccMod": 1,
+        "reddit": 0
+      },
+      "foundIn": "Kaycee's Mod only",
+      "special": "",
+      "verified": false,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": "pixel:squid_bell",
+          "back": "pixel:swap"
+        },
+        "hand": {
+          "front": null,
+          "back": "hand:swap"
+        }
+      }
+    },
+    {
+      "id": "black_goat__swap_pile",
+      "order": 125,
+      "name": "Black Goat",
+      "nameEs": "",
+      "type": "Token / Swap",
+      "pile": "Swap pile",
+      "qty": {
+        "ccBase": 1,
+        "ccMod": 0,
+        "reddit": 0
+      },
+      "foundIn": "CrypticCrafter only",
+      "special": "",
+      "verified": false,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": "pixel:black_goat",
+          "back": "pixel:swap"
+        },
+        "hand": {
+          "front": "hand:animales/cabra_negra",
+          "back": "hand:swap"
+        }
+      }
+    },
+    {
+      "id": "broken_egg__swap_pile",
+      "order": 126,
+      "name": "Broken Egg",
+      "nameEs": "",
+      "type": "Token / Swap",
+      "pile": "Swap pile",
+      "qty": {
+        "ccBase": 0,
+        "ccMod": 2,
+        "reddit": 0
+      },
+      "foundIn": "Kaycee's Mod only",
+      "special": "",
+      "verified": false,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": null,
+          "back": "pixel:swap"
+        },
+        "hand": {
+          "front": null,
+          "back": "hand:swap"
+        }
+      }
+    },
+    {
+      "id": "chime__swap_pile",
+      "order": 127,
+      "name": "Chime",
+      "nameEs": "",
+      "type": "Token / Swap",
+      "pile": "Swap pile",
+      "qty": {
+        "ccBase": 4,
+        "ccMod": 0,
+        "reddit": 0
+      },
+      "foundIn": "CrypticCrafter only",
+      "special": "",
+      "verified": false,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": "pixel:chime",
+          "back": "pixel:swap"
+        },
+        "hand": {
+          "front": null,
+          "back": "hand:swap"
+        }
+      }
+    },
+    {
+      "id": "dam__swap_pile",
+      "order": 128,
+      "name": "Dam",
+      "nameEs": "",
+      "type": "Token / Swap",
+      "pile": "Swap pile",
+      "qty": {
+        "ccBase": 4,
+        "ccMod": 0,
+        "reddit": 0
+      },
+      "foundIn": "CrypticCrafter only",
+      "special": "",
+      "verified": false,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": "pixel:dam",
+          "back": "pixel:swap"
+        },
+        "hand": {
+          "front": null,
+          "back": "hand:swap"
+        }
+      }
+    },
+    {
+      "id": "field_mice_no_sigil__swap_pile",
+      "order": 129,
+      "name": "Field Mice (no sigil)",
+      "nameEs": "",
+      "type": "Token / Swap",
+      "pile": "Swap pile",
+      "qty": {
+        "ccBase": 2,
+        "ccMod": 0,
+        "reddit": 0
+      },
+      "foundIn": "CrypticCrafter only",
+      "special": "SPECIAL: CC adaptation (sigil removed for IRL play). Reddit does not use it.",
+      "verified": false,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": "pixel:field_mice",
+          "back": "pixel:swap"
+        },
+        "hand": {
+          "front": null,
+          "back": "hand:swap"
+        }
+      }
+    },
+    {
+      "id": "golden_pelt__swap_pile",
+      "order": 130,
+      "name": "Golden Pelt",
+      "nameEs": "",
+      "type": "Token / Swap",
+      "pile": "Swap pile",
+      "qty": {
+        "ccBase": 0,
+        "ccMod": 2,
+        "reddit": 0
+      },
+      "foundIn": "Kaycee's Mod only",
+      "special": "",
+      "verified": false,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": "pixel:golden_pelt",
+          "back": "pixel:swap"
+        },
+        "hand": {
+          "front": null,
+          "back": "hand:swap"
+        }
+      }
+    },
+    {
+      "id": "hand_tentacle__swap_pile",
+      "order": 131,
+      "name": "Hand Tentacle",
+      "nameEs": "",
+      "type": "Token / Swap",
+      "pile": "Swap pile",
+      "qty": {
+        "ccBase": 0,
+        "ccMod": 1,
+        "reddit": 0
+      },
+      "foundIn": "Kaycee's Mod only",
+      "special": "",
+      "verified": false,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": "pixel:squid_cards",
+          "back": "pixel:swap"
+        },
+        "hand": {
+          "front": "hand:animales/tentaculo_mano",
+          "back": "hand:swap"
+        }
+      }
+    },
+    {
+      "id": "mirror_tentacle__swap_pile",
+      "order": 132,
+      "name": "Mirror Tentacle",
+      "nameEs": "",
+      "type": "Token / Swap",
+      "pile": "Swap pile",
+      "qty": {
+        "ccBase": 0,
+        "ccMod": 1,
+        "reddit": 0
+      },
+      "foundIn": "Kaycee's Mod only",
+      "special": "",
+      "verified": false,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": "pixel:squid_mirror",
+          "back": "pixel:swap"
+        },
+        "hand": {
+          "front": "hand:animales/tentaculo_espejo",
+          "back": "hand:swap"
+        }
+      }
+    },
+    {
+      "id": "mud_turtle__swap_pile",
+      "order": 133,
+      "name": "Mud Turtle",
+      "nameEs": "",
+      "type": "Token / Swap",
+      "pile": "Swap pile",
+      "qty": {
+        "ccBase": 0,
+        "ccMod": 2,
+        "reddit": 0
+      },
+      "foundIn": "Kaycee's Mod only",
+      "special": "",
+      "verified": false,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": null,
+          "back": "pixel:swap"
+        },
+        "hand": {
+          "front": null,
+          "back": "hand:swap"
+        }
+      }
+    },
+    {
+      "id": "opossum__swap_pile",
+      "order": 134,
+      "name": "Opossum",
+      "nameEs": "",
+      "type": "Token / Swap",
+      "pile": "Swap pile",
+      "qty": {
+        "ccBase": 1,
+        "ccMod": 0,
+        "reddit": 0
+      },
+      "foundIn": "CrypticCrafter only",
+      "special": "",
+      "verified": false,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": "pixel:opossum",
+          "back": "pixel:swap"
+        },
+        "hand": {
+          "front": "hand:animales/zarigueya",
+          "back": "hand:swap"
+        }
+      }
+    },
+    {
+      "id": "rabbit__swap_pile",
+      "order": 135,
+      "name": "Rabbit",
+      "nameEs": "",
+      "type": "Token / Swap",
+      "pile": "Swap pile",
+      "qty": {
+        "ccBase": 2,
+        "ccMod": 0,
+        "reddit": 0
+      },
+      "foundIn": "CrypticCrafter only",
+      "special": "",
+      "verified": false,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": "pixel:rabbit",
+          "back": "pixel:swap"
+        },
+        "hand": {
+          "front": "hand:animales/conejo",
+          "back": "hand:swap"
+        }
+      }
+    },
+    {
+      "id": "rabbit_pelt__swap_pile",
+      "order": 136,
+      "name": "Rabbit Pelt",
+      "nameEs": "",
+      "type": "Token / Swap",
+      "pile": "Swap pile",
+      "qty": {
+        "ccBase": 0,
+        "ccMod": 2,
+        "reddit": 0
+      },
+      "foundIn": "Kaycee's Mod only",
+      "special": "",
+      "verified": false,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": "pixel:rabbit_pelt",
+          "back": "pixel:swap"
+        },
+        "hand": {
+          "front": null,
+          "back": "hand:swap"
+        }
+      }
+    },
+    {
+      "id": "raven_egg__swap_pile",
+      "order": 137,
+      "name": "Raven Egg",
+      "nameEs": "",
+      "type": "Token / Swap",
+      "pile": "Swap pile",
+      "qty": {
+        "ccBase": 0,
+        "ccMod": 2,
+        "reddit": 0
+      },
+      "foundIn": "Kaycee's Mod only",
+      "special": "",
+      "verified": false,
+      "notes": "USER NOTE: Different sigils. One contains 3(wing)2. Second contains 1clock",
+      "art": {
+        "pixel": {
+          "front": "pixel:raven_egg",
+          "back": "pixel:swap"
+        },
+        "hand": {
+          "front": "hand:animales/huevo_de_cuervo",
+          "back": "hand:swap"
+        }
+      }
+    },
+    {
+      "id": "vertebrae__swap_pile",
+      "order": 138,
+      "name": "Vertebrae",
+      "nameEs": "",
+      "type": "Token / Swap",
+      "pile": "Swap pile",
+      "qty": {
+        "ccBase": 4,
+        "ccMod": 0,
+        "reddit": 0
+      },
+      "foundIn": "CrypticCrafter only",
+      "special": "",
+      "verified": false,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": null,
+          "back": "pixel:swap"
+        },
+        "hand": {
+          "front": null,
+          "back": "hand:swap"
+        }
+      }
+    },
+    {
+      "id": "wolf_pelt__swap_pile",
+      "order": 139,
+      "name": "Wolf Pelt",
+      "nameEs": "",
+      "type": "Token / Swap",
+      "pile": "Swap pile",
+      "qty": {
+        "ccBase": 0,
+        "ccMod": 2,
+        "reddit": 0
+      },
+      "foundIn": "Kaycee's Mod only",
+      "special": "",
+      "verified": false,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": "pixel:wolf_pelt",
+          "back": "pixel:swap"
+        },
+        "hand": {
+          "front": null,
+          "back": "hand:swap"
+        }
+      }
+    },
+    {
+      "id": "worker_ant__swap_pile",
+      "order": 140,
+      "name": "Worker Ant",
+      "nameEs": "",
+      "type": "Token / Swap",
+      "pile": "Swap pile",
+      "qty": {
+        "ccBase": 2,
+        "ccMod": 0,
+        "reddit": 0
+      },
+      "foundIn": "CrypticCrafter only",
+      "special": "",
+      "verified": false,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": "pixel:worker_ant",
+          "back": "pixel:swap"
+        },
+        "hand": {
+          "front": "hand:animales/hormiga_obrera",
+          "back": "hand:swap"
+        }
+      }
+    },
+    {
+      "id": "wriggling_tail__swap_pile",
+      "order": 141,
+      "name": "Wriggling Tail",
+      "nameEs": "",
+      "type": "Token / Swap",
+      "pile": "Swap pile",
+      "qty": {
+        "ccBase": 2,
+        "ccMod": 0,
+        "reddit": 0
+      },
+      "foundIn": "CrypticCrafter only",
+      "special": "",
+      "verified": false,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": "pixel:wriggling_tail",
+          "back": "pixel:swap"
+        },
+        "hand": {
+          "front": null,
+          "back": "hand:swap"
+        }
+      }
+    },
+    {
+      "id": "totem_birds",
+      "order": 142,
+      "name": "Totem: Birds",
+      "nameEs": "TOTEM PAJAROS",
+      "type": "Totem",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 0,
+        "ccMod": 0,
+        "reddit": 1
+      },
+      "foundIn": "Reddit only",
+      "special": "",
+      "verified": false,
+      "notes": "ES: Literal translation.",
+      "art": {
+        "pixel": {
+          "front": null,
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": "hand:totems/cabezas/cabeza_de_pajaro",
+          "back": "hand:totems"
+        }
+      }
+    },
+    {
+      "id": "totem_bugs",
+      "order": 143,
+      "name": "Totem: Bugs",
+      "nameEs": "TOTEM BICHOS",
+      "type": "Totem",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 0,
+        "ccMod": 0,
+        "reddit": 1
+      },
+      "foundIn": "Reddit only",
+      "special": "",
+      "verified": false,
+      "notes": "ES: Literal translation.",
+      "art": {
+        "pixel": {
+          "front": null,
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": "hand:totems/cabezas/cabeza_de_insecto",
+          "back": "hand:totems"
+        }
+      }
+    },
+    {
+      "id": "totem_deer",
+      "order": 144,
+      "name": "Totem: Deer",
+      "nameEs": "TOTEM CIERVOS",
+      "type": "Totem",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 0,
+        "ccMod": 0,
+        "reddit": 1
+      },
+      "foundIn": "Reddit only",
+      "special": "",
+      "verified": false,
+      "notes": "ES: Literal translation.",
+      "art": {
+        "pixel": {
+          "front": null,
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": "hand:totems/cabezas/cabeza_de_ciervo",
+          "back": "hand:totems"
+        }
+      }
+    },
+    {
+      "id": "totem_reptiles",
+      "order": 145,
+      "name": "Totem: Reptiles",
+      "nameEs": "TOTEM REPTILES",
+      "type": "Totem",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 0,
+        "ccMod": 0,
+        "reddit": 1
+      },
+      "foundIn": "Reddit only",
+      "special": "",
+      "verified": false,
+      "notes": "ES: Literal translation.",
+      "art": {
+        "pixel": {
+          "front": null,
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": "hand:totems/cabezas/cabeza_de_reptil",
+          "back": "hand:totems"
+        }
+      }
+    },
+    {
+      "id": "totem_squirrels",
+      "order": 146,
+      "name": "Totem: Squirrels",
+      "nameEs": "TOTEM ARDILLAS",
+      "type": "Totem",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 0,
+        "ccMod": 0,
+        "reddit": 1
+      },
+      "foundIn": "Reddit only",
+      "special": "",
+      "verified": false,
+      "notes": "ES: Literal translation.",
+      "art": {
+        "pixel": {
+          "front": null,
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": "hand:totems/cabezas/cabeza_de_ardilla",
+          "back": "hand:totems"
+        }
+      }
+    },
+    {
+      "id": "totem_wolves",
+      "order": 147,
+      "name": "Totem: Wolves",
+      "nameEs": "TOTEM LOBOS",
+      "type": "Totem",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 0,
+        "ccMod": 0,
+        "reddit": 1
+      },
+      "foundIn": "Reddit only",
+      "special": "",
+      "verified": false,
+      "notes": "ES: Literal translation.",
+      "art": {
+        "pixel": {
+          "front": null,
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": "hand:totems/cabezas/cabeza_de_lobo",
+          "back": "hand:totems"
+        }
+      }
+    },
+    {
+      "id": "sigil_airborne",
+      "order": 148,
+      "name": "Sigil: Airborne",
+      "nameEs": "AEREO",
+      "type": "Sigil",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 0,
+        "ccMod": 0,
+        "reddit": 1
+      },
+      "foundIn": "Reddit only",
+      "special": "",
+      "verified": false,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": null,
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": "hand:totems/totem_aereo",
+          "back": "hand:totems"
+        }
+      }
+    },
+    {
+      "id": "sigil_ant",
+      "order": 149,
+      "name": "Sigil: Ant",
+      "nameEs": "HORMIGA",
+      "type": "Sigil",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 0,
+        "ccMod": 0,
+        "reddit": 1
+      },
+      "foundIn": "Reddit only",
+      "special": "",
+      "verified": false,
+      "notes": "ES: Literal translation.",
+      "art": {
+        "pixel": {
+          "front": null,
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": "hand:totems/totem_hormiga",
+          "back": "hand:totems"
+        }
+      }
+    },
+    {
+      "id": "sigil_bifurcated_strike",
+      "order": 150,
+      "name": "Sigil: Bifurcated Strike",
+      "nameEs": "GOLPE BIFURCADO",
+      "type": "Sigil",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 0,
+        "ccMod": 0,
+        "reddit": 1
+      },
+      "foundIn": "Reddit only",
+      "special": "",
+      "verified": false,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": null,
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": "hand:totems/totem_golpe_bifurcado",
+          "back": "hand:totems"
+        }
+      }
+    },
+    {
+      "id": "sigil_bone_digger",
+      "order": 151,
+      "name": "Sigil: Bone Digger",
+      "nameEs": "EXCAVADOR",
+      "type": "Sigil",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 0,
+        "ccMod": 0,
+        "reddit": 1
+      },
+      "foundIn": "Reddit only",
+      "special": "",
+      "verified": false,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": null,
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": "hand:totems/totem_excavador",
+          "back": "hand:totems"
+        }
+      }
+    },
+    {
+      "id": "sigil_bone_king",
+      "order": 152,
+      "name": "Sigil: Bone King",
+      "nameEs": "REY DE LOS HUESOS",
+      "type": "Sigil",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 0,
+        "ccMod": 0,
+        "reddit": 1
+      },
+      "foundIn": "Reddit only",
+      "special": "",
+      "verified": false,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": null,
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": "hand:totems/totem_rey_de_los_huesos",
+          "back": "hand:totems"
+        }
+      }
+    },
+    {
+      "id": "sigil_deathtouch",
+      "order": 153,
+      "name": "Sigil: Deathtouch",
+      "nameEs": "TOQUE DE LA MUERTE",
+      "type": "Sigil",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 0,
+        "ccMod": 0,
+        "reddit": 1
+      },
+      "foundIn": "Reddit only",
+      "special": "",
+      "verified": false,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": null,
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": "hand:totems/totem_toque_de_la_muerte",
+          "back": "hand:totems"
+        }
+      }
+    },
+    {
+      "id": "sigil_guardian",
+      "order": 154,
+      "name": "Sigil: Guardian",
+      "nameEs": "GUARDIAN",
+      "type": "Sigil",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 0,
+        "ccMod": 0,
+        "reddit": 1
+      },
+      "foundIn": "Reddit only",
+      "special": "",
+      "verified": false,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": null,
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": "hand:totems/totem_guardian",
+          "back": "hand:totems"
+        }
+      }
+    },
+    {
+      "id": "sigil_hefty",
+      "order": 155,
+      "name": "Sigil: Hefty",
+      "nameEs": "ROBUSTO",
+      "type": "Sigil",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 0,
+        "ccMod": 0,
+        "reddit": 1
+      },
+      "foundIn": "Reddit only",
+      "special": "",
+      "verified": false,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": null,
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": "hand:totems/totem_robusto",
+          "back": "hand:totems"
+        }
+      }
+    },
+    {
+      "id": "sigil_item_bearer",
+      "order": 156,
+      "name": "Sigil: Item Bearer",
+      "nameEs": "PORTADOR DE ABALORIOS",
+      "type": "Sigil",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 0,
+        "ccMod": 0,
+        "reddit": 1
+      },
+      "foundIn": "Reddit only",
+      "special": "",
+      "verified": false,
+      "notes": "ES: Probably Item Bearer ('bead/trinket bearer' literally).",
+      "art": {
+        "pixel": {
+          "front": null,
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": "hand:totems/totem_mochilero",
+          "back": "hand:totems"
+        }
+      }
+    },
+    {
+      "id": "sigil_leader",
+      "order": 157,
+      "name": "Sigil: Leader",
+      "nameEs": "LIDER",
+      "type": "Sigil",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 0,
+        "ccMod": 0,
+        "reddit": 1
+      },
+      "foundIn": "Reddit only",
+      "special": "",
+      "verified": false,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": null,
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": "hand:totems/totem_lider",
+          "back": "hand:totems"
+        }
+      }
+    },
+    {
+      "id": "sigil_many_lives",
+      "order": 158,
+      "name": "Sigil: Many Lives",
+      "nameEs": "MUCHAS VIDAS",
+      "type": "Sigil",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 0,
+        "ccMod": 0,
+        "reddit": 1
+      },
+      "foundIn": "Reddit only",
+      "special": "",
+      "verified": false,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": null,
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": "hand:totems/totem_muchas_vidas",
+          "back": "hand:totems"
+        }
+      }
+    },
+    {
+      "id": "sigil_mighty_leap",
+      "order": 159,
+      "name": "Sigil: Mighty Leap",
+      "nameEs": "SALTO PODEROSO",
+      "type": "Sigil",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 0,
+        "ccMod": 0,
+        "reddit": 1
+      },
+      "foundIn": "Reddit only",
+      "special": "",
+      "verified": false,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": null,
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": "hand:totems/totem_salto_poderoso",
+          "back": "hand:totems"
+        }
+      }
+    },
+    {
+      "id": "sigil_sharp_quills",
+      "order": 160,
+      "name": "Sigil: Sharp Quills",
+      "nameEs": "ESPINAS AFILADAS",
+      "type": "Sigil",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 0,
+        "ccMod": 0,
+        "reddit": 1
+      },
+      "foundIn": "Reddit only",
+      "special": "",
+      "verified": false,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": null,
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": "hand:totems/totem_espinas_afiladas",
+          "back": "hand:totems"
+        }
+      }
+    },
+    {
+      "id": "sigil_sprinter",
+      "order": 161,
+      "name": "Sigil: Sprinter",
+      "nameEs": "VELOCISTA",
+      "type": "Sigil",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 0,
+        "ccMod": 0,
+        "reddit": 1
+      },
+      "foundIn": "Reddit only",
+      "special": "",
+      "verified": false,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": null,
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": "hand:totems/totem_velocista",
+          "back": "hand:totems"
+        }
+      }
+    },
+    {
+      "id": "sigil_stinky",
+      "order": 162,
+      "name": "Sigil: Stinky",
+      "nameEs": "APESTOSO",
+      "type": "Sigil",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 0,
+        "ccMod": 0,
+        "reddit": 1
+      },
+      "foundIn": "Reddit only",
+      "special": "",
+      "verified": false,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": null,
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": "hand:totems/totem_apestoso",
+          "back": "hand:totems"
+        }
+      }
+    },
+    {
+      "id": "sigil_trifurcated_strike",
+      "order": 163,
+      "name": "Sigil: Trifurcated Strike",
+      "nameEs": "GOLPE TRIFURCADO",
+      "type": "Sigil",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 0,
+        "ccMod": 0,
+        "reddit": 1
+      },
+      "foundIn": "Reddit only",
+      "special": "",
+      "verified": false,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": null,
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": "hand:totems/totem_golpe_trifurcado",
+          "back": "hand:totems"
+        }
+      }
+    },
+    {
+      "id": "sigil_unkillable",
+      "order": 164,
+      "name": "Sigil: Unkillable",
+      "nameEs": "INMATABLE",
+      "type": "Sigil",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 0,
+        "ccMod": 0,
+        "reddit": 1
+      },
+      "foundIn": "Reddit only",
+      "special": "",
+      "verified": false,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": null,
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": "hand:totems/totem_inmatable",
+          "back": "hand:totems"
+        }
+      }
+    },
+    {
+      "id": "sigil_waterborne",
+      "order": 165,
+      "name": "Sigil: Waterborne",
+      "nameEs": "ACUATICO",
+      "type": "Sigil",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 0,
+        "ccMod": 0,
+        "reddit": 1
+      },
+      "foundIn": "Reddit only",
+      "special": "",
+      "verified": false,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": null,
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": "hand:totems/totem_acuatico",
+          "back": "hand:totems"
+        }
+      }
+    },
+    {
+      "id": "sigil_worthy_sacrifice",
+      "order": 166,
+      "name": "Sigil: Worthy Sacrifice",
+      "nameEs": "SACRIFICIO DIGNO",
+      "type": "Sigil",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 0,
+        "ccMod": 0,
+        "reddit": 1
+      },
+      "foundIn": "Reddit only",
+      "special": "",
+      "verified": false,
+      "notes": "",
+      "art": {
+        "pixel": {
+          "front": null,
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": "hand:totems/totem_sacrificio_digno",
+          "back": "hand:totems"
+        }
+      }
+    },
+    {
+      "id": "trial_blood",
+      "order": 167,
+      "name": "Trial: Blood",
+      "nameEs": "Prueba de SANGRE",
+      "type": "Trial",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 0,
+        "ccMod": 0,
+        "reddit": 1
+      },
+      "foundIn": "Reddit only",
+      "special": "",
+      "verified": false,
+      "notes": "ES: Literal translation.",
+      "art": {
+        "pixel": {
+          "front": null,
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": "hand:pruebas/prueba_de_sangre",
+          "back": "hand:pruebas_beneficios"
+        }
+      }
+    },
+    {
+      "id": "trial_bones",
+      "order": 168,
+      "name": "Trial: Bones",
+      "nameEs": "Prueba de HUESOS",
+      "type": "Trial",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 0,
+        "ccMod": 0,
+        "reddit": 1
+      },
+      "foundIn": "Reddit only",
+      "special": "",
+      "verified": false,
+      "notes": "ES: Literal translation.",
+      "art": {
+        "pixel": {
+          "front": null,
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": "hand:pruebas/prueba_de_huesos",
+          "back": "hand:pruebas_beneficios"
+        }
+      }
+    },
+    {
+      "id": "trial_life",
+      "order": 169,
+      "name": "Trial: Life",
+      "nameEs": "Prueba de VIDA",
+      "type": "Trial",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 0,
+        "ccMod": 0,
+        "reddit": 1
+      },
+      "foundIn": "Reddit only",
+      "special": "",
+      "verified": false,
+      "notes": "ES: Literal translation.",
+      "art": {
+        "pixel": {
+          "front": null,
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": "hand:pruebas/prueba_de_salud",
+          "back": "hand:pruebas_beneficios"
+        }
+      }
+    },
+    {
+      "id": "trial_rarity",
+      "order": 170,
+      "name": "Trial: Rarity",
+      "nameEs": "Prueba de RAREZA",
+      "type": "Trial",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 0,
+        "ccMod": 0,
+        "reddit": 1
+      },
+      "foundIn": "Reddit only",
+      "special": "",
+      "verified": false,
+      "notes": "ES: Literal translation.",
+      "art": {
+        "pixel": {
+          "front": null,
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": "hand:pruebas/prueba_de_rareza",
+          "back": "hand:pruebas_beneficios"
+        }
+      }
+    },
+    {
+      "id": "trial_ring",
+      "order": 171,
+      "name": "Trial: Ring",
+      "nameEs": "Prueba del ANILLO",
+      "type": "Trial",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 0,
+        "ccMod": 0,
+        "reddit": 1
+      },
+      "foundIn": "Reddit only",
+      "special": "",
+      "verified": false,
+      "notes": "ES: Literal translation.",
+      "art": {
+        "pixel": {
+          "front": null,
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": "hand:pruebas/prueba_del_anillo",
+          "back": "hand:pruebas_beneficios"
+        }
+      }
+    },
+    {
+      "id": "trial_sigils",
+      "order": 172,
+      "name": "Trial: Sigils",
+      "nameEs": "Prueba de SELLOS",
+      "type": "Trial",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 0,
+        "ccMod": 0,
+        "reddit": 1
+      },
+      "foundIn": "Reddit only",
+      "special": "",
+      "verified": false,
+      "notes": "ES: Literal translation.",
+      "art": {
+        "pixel": {
+          "front": null,
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": "hand:pruebas/prueba_de_sellos",
+          "back": "hand:pruebas_beneficios"
+        }
+      }
+    },
+    {
+      "id": "trial_strength",
+      "order": 173,
+      "name": "Trial: Strength",
+      "nameEs": "Prueba de FUERZA",
+      "type": "Trial",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 0,
+        "ccMod": 0,
+        "reddit": 1
+      },
+      "foundIn": "Reddit only",
+      "special": "",
+      "verified": false,
+      "notes": "ES: Literal translation.",
+      "art": {
+        "pixel": {
+          "front": null,
+          "back": "pixel:common"
+        },
+        "hand": {
+          "front": "hand:pruebas/prueba_de_fuerza",
+          "back": "hand:pruebas_beneficios"
+        }
+      }
+    },
+    {
+      "id": "blank_death_cards",
+      "order": 174,
+      "name": "Blank Death Cards",
+      "nameEs": "",
+      "type": "Death card",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 0,
+        "ccMod": 0,
+        "reddit": 0
+      },
+      "foundIn": "Skipped",
+      "special": "",
+      "verified": false,
+      "notes": "SKIPPED: use the Reddit death cards instead (Source CC, Print? = 0).",
+      "art": {
+        "pixel": {
+          "front": "pixel:blank",
+          "back": "pixel:deathcard"
+        },
+        "hand": {
+          "front": null,
+          "back": "hand:cartas"
+        }
+      }
+    },
+    {
+      "id": "death_card_1",
+      "order": 175,
+      "name": "Death Card 1",
+      "nameEs": "CARTAS DE MUERTE 1",
+      "type": "Death card",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 0,
+        "ccMod": 0,
+        "reddit": 4
+      },
+      "foundIn": "Reddit only",
+      "special": "",
+      "verified": false,
+      "notes": "ES: Literal translation. Used instead of CrypticCrafter's blank death cards.",
+      "art": {
+        "pixel": {
+          "front": null,
+          "back": "pixel:deathcard"
+        },
+        "hand": {
+          "front": "hand:cartas_de_la_muerte/deathcard_1",
+          "back": "hand:cartas"
+        }
+      }
+    },
+    {
+      "id": "death_card_2",
+      "order": 176,
+      "name": "Death Card 2",
+      "nameEs": "CARTAS DE MUERTE 2",
+      "type": "Death card",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 0,
+        "ccMod": 0,
+        "reddit": 4
+      },
+      "foundIn": "Reddit only",
+      "special": "",
+      "verified": false,
+      "notes": "ES: Literal translation. Used instead of CrypticCrafter's blank death cards.",
+      "art": {
+        "pixel": {
+          "front": null,
+          "back": "pixel:deathcard"
+        },
+        "hand": {
+          "front": "hand:cartas_de_la_muerte/deathcard_2",
+          "back": "hand:cartas"
+        }
+      }
+    },
+    {
+      "id": "death_card_3",
+      "order": 177,
+      "name": "Death Card 3",
+      "nameEs": "CARTAS DE MUERTE 3",
+      "type": "Death card",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 0,
+        "ccMod": 0,
+        "reddit": 4
+      },
+      "foundIn": "Reddit only",
+      "special": "",
+      "verified": false,
+      "notes": "ES: Literal translation. Used instead of CrypticCrafter's blank death cards.",
+      "art": {
+        "pixel": {
+          "front": null,
+          "back": "pixel:deathcard"
+        },
+        "hand": {
+          "front": "hand:cartas_de_la_muerte/deathcard_3",
+          "back": "hand:cartas"
+        }
+      }
+    },
+    {
+      "id": "death_card_4",
+      "order": 178,
+      "name": "Death Card 4",
+      "nameEs": "CARTAS DE MUERTE 4",
+      "type": "Death card",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 0,
+        "ccMod": 0,
+        "reddit": 4
+      },
+      "foundIn": "Reddit only",
+      "special": "",
+      "verified": false,
+      "notes": "ES: Literal translation. Used instead of CrypticCrafter's blank death cards.",
+      "art": {
+        "pixel": {
+          "front": null,
+          "back": "pixel:deathcard"
+        },
+        "hand": {
+          "front": "hand:cartas_de_la_muerte/deathcard_4",
+          "back": "hand:cartas"
+        }
+      }
+    },
+    {
+      "id": "death_card_5",
+      "order": 179,
+      "name": "Death Card 5",
+      "nameEs": "CARTAS DE MUERTE 5",
+      "type": "Death card",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 0,
+        "ccMod": 0,
+        "reddit": 4
+      },
+      "foundIn": "Reddit only",
+      "special": "",
+      "verified": false,
+      "notes": "ES: Literal translation. Used instead of CrypticCrafter's blank death cards.",
+      "art": {
+        "pixel": {
+          "front": null,
+          "back": "pixel:deathcard"
+        },
+        "hand": {
+          "front": "hand:cartas_de_la_muerte/deathcard_5",
+          "back": "hand:cartas"
+        }
+      }
+    },
+    {
+      "id": "death_card_6",
+      "order": 180,
+      "name": "Death Card 6",
+      "nameEs": "CARTAS DE MUERTE 6",
+      "type": "Death card",
+      "pile": "Main",
+      "qty": {
+        "ccBase": 0,
+        "ccMod": 0,
+        "reddit": 4
+      },
+      "foundIn": "Reddit only",
+      "special": "",
+      "verified": false,
+      "notes": "ES: Literal translation. Used instead of CrypticCrafter's blank death cards.",
+      "art": {
+        "pixel": {
+          "front": null,
+          "back": "pixel:deathcard"
+        },
+        "hand": {
+          "front": "hand:cartas_de_la_muerte/deathcard_6",
+          "back": "hand:cartas"
+        }
+      }
+    }
+  ],
+  "assets": {
+    "pixel": {
+      "fronts": [
+        "adder",
+        "alpha",
+        "amalgam",
+        "amoeba",
+        "ant_queen",
+        "bait_bucket",
+        "bat",
+        "beaver",
+        "bee",
+        "beehive",
+        "black_goat",
+        "black_goat_sexy",
+        "blank",
+        "bloodhound",
+        "boulder",
+        "bullfrog",
+        "caged_wolf",
+        "cat",
+        "child_13",
+        "child_13_awake",
+        "chime",
+        "cockroach",
+        "corpse_maggots",
+        "coyote",
+        "dam",
+        "elk",
+        "elk_fawn",
+        "field_mice",
+        "frozen_opossum",
+        "furry_tail",
+        "geck",
+        "gold_nugget",
+        "golden_pelt",
+        "grand_fir",
+        "great_white",
+        "greater_smoke",
+        "grizzly",
+        "hungry_child",
+        "kingfisher",
+        "leaping_trap",
+        "leshy",
+        "long_elk",
+        "magpie",
+        "mantis",
+        "mantis_god",
+        "mole",
+        "mole_man",
+        "moose_buck",
+        "mothman",
+        "opossum",
+        "ouroboros",
+        "pack_mule",
+        "pack_rat",
+        "porcupine",
+        "pronghorn",
+        "rabbit",
+        "rabbit_pelt",
+        "rat_king",
+        "rattler",
+        "raven",
+        "raven_egg",
+        "ring_worm",
+        "river_otter",
+        "river_snapper",
+        "skink",
+        "skunk",
+        "snowy_fir",
+        "sparrow",
+        "squid_bell",
+        "squid_cards",
+        "squid_mirror",
+        "squirrel",
+        "starvation",
+        "starvation_flying",
+        "stinkbug_talking",
+        "stoat_talking",
+        "strange_frog",
+        "strange_larva",
+        "strange_pupa",
+        "stump",
+        "tail_feathers",
+        "the_daus",
+        "the_smoke",
+        "turkey_vulture",
+        "undead_cat",
+        "urayuli",
+        "warren",
+        "wolf",
+        "wolf_cub",
+        "wolf_pelt",
+        "wolf_talking",
+        "worker_ant",
+        "wriggling_leg",
+        "wriggling_tail"
+      ],
+      "backs": [
+        "bee",
+        "common",
+        "deathcard",
+        "item",
+        "smoke",
+        "squirrel",
+        "swap",
+        "upgrade"
+      ]
+    },
+    "blank": {
+      "fronts": [
+        "adder",
+        "alpha",
+        "amalgam",
+        "amoeba",
+        "ant_queen",
+        "bait_bucket",
+        "bat",
+        "beaver",
+        "bee",
+        "beehive",
+        "black_goat",
+        "black_goat_sexy",
+        "blank",
+        "bloodhound",
+        "boulder",
+        "bullfrog",
+        "caged_wolf",
+        "cat",
+        "child_13",
+        "child_13_awake",
+        "chime",
+        "cockroach",
+        "corpse_maggots",
+        "coyote",
+        "dam",
+        "elk",
+        "elk_fawn",
+        "field_mice",
+        "frozen_opossum",
+        "furry_tail",
+        "geck",
+        "gold_nugget",
+        "golden_pelt",
+        "grand_fir",
+        "great_white",
+        "greater_smoke",
+        "grizzly",
+        "hungry_child",
+        "kingfisher",
+        "leaping_trap",
+        "leshy",
+        "long_elk",
+        "magpie",
+        "mantis",
+        "mantis_god",
+        "mole",
+        "mole_man",
+        "moose_buck",
+        "mothman",
+        "opossum",
+        "ouroboros",
+        "pack_mule",
+        "pack_rat",
+        "porcupine",
+        "pronghorn",
+        "rabbit",
+        "rabbit_pelt",
+        "rat_king",
+        "rattler",
+        "raven",
+        "raven_egg",
+        "ring_worm",
+        "river_otter",
+        "river_snapper",
+        "skink",
+        "skunk",
+        "snowy_fir",
+        "sparrow",
+        "squid_bell",
+        "squid_cards",
+        "squid_mirror",
+        "squirrel",
+        "starvation",
+        "starvation_flying",
+        "stinkbug_talking",
+        "stoat_talking",
+        "strange_frog",
+        "strange_larva",
+        "strange_pupa",
+        "stump",
+        "tail_feathers",
+        "the_daus",
+        "the_smoke",
+        "turkey_vulture",
+        "undead_cat",
+        "urayuli",
+        "warren",
+        "wolf",
+        "wolf_cub",
+        "wolf_pelt",
+        "wolf_talking",
+        "worker_ant",
+        "wriggling_leg",
+        "wriggling_tail"
+      ],
+      "backs": [
+        "bee",
+        "common",
+        "deathcard",
+        "squirrel"
+      ]
+    },
+    "hand": {
+      "fronts": [
+        "animales/abeja",
+        "animales/acuardilla",
+        "animales/alce",
+        "animales/alce_macho",
+        "animales/alfa",
+        "animales/ardilla",
+        "animales/armino",
+        "animales/berrendo",
+        "animales/buitre_pavo",
+        "animales/cabra_negra",
+        "animales/cartas_raras/amalgama",
+        "animales/cartas_raras/dios_mantis",
+        "animales/cartas_raras/geco",
+        "animales/cartas_raras/hombre_polilla",
+        "animales/cartas_raras/hombre_topo",
+        "animales/cartas_raras/nina_13",
+        "animales/cartas_raras/ouroboros",
+        "animales/cartas_raras/rata_mochilera",
+        "animales/cartas_raras/uapiti_largo",
+        "animales/cartas_raras/urayuli",
+        "animales/chinche_apestosa",
+        "animales/conejo",
+        "animales/coyote",
+        "animales/cresas_de_cadaver",
+        "animales/crotalo",
+        "animales/cucaracha",
+        "animales/cuervo",
+        "animales/el_humo",
+        "animales/gato",
+        "animales/gorrion",
+        "animales/gran_blanco",
+        "animales/grizzly",
+        "animales/gusanillo",
+        "animales/hormiga_obrera",
+        "animales/hormiga_reina",
+        "animales/huevo_de_cuervo",
+        "animales/hurraca",
+        "animales/lobato",
+        "animales/lobo",
+        "animales/lobo_atrofiado",
+        "animales/mantis",
+        "animales/martin_pescador",
+        "animales/mofeta",
+        "animales/mula_de_carga",
+        "animales/murcielago",
+        "animales/nutria_de_rio",
+        "animales/puercoespin",
+        "animales/rana_toro",
+        "animales/rey_rata",
+        "animales/sabueso",
+        "animales/tentaculo_espejo",
+        "animales/tentaculo_mano",
+        "animales/topo",
+        "animales/tortuga_de_rio",
+        "animales/uapiti_cervatillo",
+        "animales/vibora",
+        "animales/zarigueya",
+        "beneficios/beneficio_de_la_sangre_de_cabra",
+        "beneficios/beneficio_del_ambidiestro",
+        "beneficios/beneficio_del_ojo_de_hurraca",
+        "beneficios/beneficio_del_senor_de_los_huesos",
+        "beneficios/beneficio_del_senor_de_los_huesos_menor",
+        "cartas_de_la_muerte/deathcard_1",
+        "cartas_de_la_muerte/deathcard_2",
+        "cartas_de_la_muerte/deathcard_3",
+        "cartas_de_la_muerte/deathcard_4",
+        "cartas_de_la_muerte/deathcard_5",
+        "cartas_de_la_muerte/deathcard_6",
+        "objetos/abanico",
+        "objetos/alicates",
+        "objetos/anzuelo",
+        "objetos/ardilla_embotellada",
+        "objetos/cerdito_hucha",
+        "objetos/daga_especial",
+        "objetos/fracaso",
+        "objetos/reloj_de_arena",
+        "objetos/tijeras",
+        "pruebas/prueba_de_fuerza",
+        "pruebas/prueba_de_huesos",
+        "pruebas/prueba_de_rareza",
+        "pruebas/prueba_de_salud",
+        "pruebas/prueba_de_sangre",
+        "pruebas/prueba_de_sellos",
+        "pruebas/prueba_del_anillo",
+        "totems/cabezas/cabeza_de_ardilla",
+        "totems/cabezas/cabeza_de_ciervo",
+        "totems/cabezas/cabeza_de_insecto",
+        "totems/cabezas/cabeza_de_lobo",
+        "totems/cabezas/cabeza_de_pajaro",
+        "totems/cabezas/cabeza_de_reptil",
+        "totems/totem_acuatico",
+        "totems/totem_aereo",
+        "totems/totem_apestoso",
+        "totems/totem_espinas_afiladas",
+        "totems/totem_excavador",
+        "totems/totem_golpe_bifurcado",
+        "totems/totem_golpe_trifurcado",
+        "totems/totem_guardian",
+        "totems/totem_hormiga",
+        "totems/totem_inmatable",
+        "totems/totem_lider",
+        "totems/totem_mochilero",
+        "totems/totem_muchas_vidas",
+        "totems/totem_rey_de_los_huesos",
+        "totems/totem_robusto",
+        "totems/totem_sacrificio_digno",
+        "totems/totem_salto_poderoso",
+        "totems/totem_toque_de_la_muerte",
+        "totems/totem_velocista"
+      ],
+      "backs": [
+        "ardillas",
+        "cartas",
+        "objetos",
+        "pruebas_beneficios",
+        "separadores",
+        "smoke",
+        "swap",
+        "totems",
+        "upgrade"
+      ]
+    },
+    "handExt": {
+      "beneficios/beneficio_de_la_sangre_de_cabra": ".png",
+      "beneficios/beneficio_del_senor_de_los_huesos": ".png",
+      "objetos/alicates": ".png",
+      "objetos/cerdito_hucha": ".png"
+    }
+  }
+}

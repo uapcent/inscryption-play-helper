@@ -1,0 +1,44 @@
+{
+ "Í": {
+  "file": "accents/00cd.png",
+  "capHeight": 105,
+  "top": -106,
+  "bottom": 0,
+  "width": 26
+ },
+ "É": {
+  "file": "accents/00c9.png",
+  "capHeight": 105,
+  "top": -106,
+  "bottom": -1,
+  "width": 48
+ },
+ "Ñ": {
+  "file": "accents/00d1.png",
+  "capHeight": 104,
+  "top": -105,
+  "bottom": 1,
+  "width": 57
+ },
+ "Ó": {
+  "file": "accents/00d3.png",
+  "capHeight": 103,
+  "top": -105,
+  "bottom": 2,
+  "width": 55
+ },
+ "Á": {
+  "file": "accents/00c1.png",
+  "capHeight": 67,
+  "top": -68,
+  "bottom": 1,
+  "width": 39
+ },
+ "Ü": {
+  "file": "accents/00dc.png",
+  "capHeight": 105,
+  "top": -104,
+  "bottom": 2,
+  "width": 53
+ }
+}

@@ -1,0 +1,1160 @@
+{
+  "app": "inscryption-cards",
+  "version": 2,
+  "exportedAt": "2026-10-12T21:22:09.342Z",
+  "state": {
+    "version": 2,
+    "preset": "base_reddit",
+    "variant": "border",
+    "preferredStyle": "pixel",
+    "language": "en",
+    "overrides": {
+      "aquasquirrels": {
+        "art": {
+          "hand": {
+            "front": "hand:animales/acuardilla"
+          },
+          "pixel": {
+            "front": "custom:427351a1-07a9-4fd0-bcc0-2ccec2880bb2"
+          }
+        },
+        "style": "pixel"
+      },
+      "cuckoo": {
+        "art": {
+          "pixel": {
+            "front": "custom:2e601c97-f38b-49dd-b9be-55d3729b4a2e"
+          }
+        }
+      },
+      "dire_wolf_pup": {
+        "art": {
+          "pixel": {
+            "front": "custom:4cba35ea-a4d9-42bd-8dd7-0963b08ec796"
+          }
+        }
+      },
+      "flying_ant": {
+        "art": {
+          "pixel": {
+            "front": "custom:3c08ad7b-6db3-43cf-a55f-e37eb7347b4d"
+          }
+        }
+      },
+      "kingfisher": {
+        "style": "pixel"
+      },
+      "magpie": {
+        "style": "pixel"
+      },
+      "mantis": {
+        "style": "pixel"
+      },
+      "elk_fawn": {
+        "style": "pixel"
+      },
+      "elk": {
+        "style": "pixel"
+      },
+      "coyote": {
+        "style": "pixel"
+      },
+      "corpse_maggots": {
+        "style": "pixel"
+      },
+      "cockroach": {
+        "style": "pixel"
+      },
+      "cat": {
+        "style": "pixel"
+      },
+      "squirrels": {
+        "style": "pixel"
+      },
+      "lammergeier": {
+        "art": {
+          "pixel": {
+            "front": "custom:261fda7b-11ab-4099-a77a-2c760177d9db"
+          }
+        }
+      },
+      "mealworm": {
+        "art": {
+          "pixel": {
+            "front": "custom:2c4ce366-1278-4b73-937c-d68617b73330"
+          }
+        }
+      },
+      "mud_turtle": {
+        "art": {
+          "pixel": {
+            "front": "custom:1d40f4c9-207b-4c10-996e-8ebe0d1212c3"
+          }
+        }
+      },
+      "red_hart": {
+        "art": {
+          "pixel": {
+            "front": "custom:dee802ff-6999-4218-a4cb-accd470a6b24"
+          }
+        }
+      },
+      "vertebrae__swap_pile": {
+        "art": {
+          "pixel": {
+            "front": "custom:b1d20bb4-eb37-4011-bc6e-b643ca4ef648"
+          }
+        }
+      },
+      "raccoon": {
+        "art": {
+          "pixel": {
+            "front": "custom:23eedd21-b6ad-4132-b220-923b3d01b1b4"
+          }
+        }
+      },
+      "stoat_natural": {
+        "art": {
+          "pixel": {
+            "front": "custom:36a3da39-b146-47ba-aca0-ee169f24e6f5"
+          }
+        }
+      },
+      "tadpole": {
+        "art": {
+          "pixel": {
+            "front": "custom:526495fd-4559-4751-94f3-6c16b36fb557"
+          }
+        }
+      },
+      "wild_bull": {
+        "art": {
+          "pixel": {
+            "front": "custom:b18e82d5-b018-436d-8bd6-d2d9eaf4a18d"
+          }
+        }
+      },
+      "wolverine": {
+        "art": {
+          "pixel": {
+            "front": "custom:a4c50dc5-d980-4425-b2db-7bbab7f70de1"
+          }
+        }
+      },
+      "curious_egg": {
+        "art": {
+          "pixel": {
+            "front": "custom:19470d66-b65a-4933-bf66-e309329d80f3"
+          }
+        }
+      },
+      "great_kraken": {
+        "art": {
+          "pixel": {
+            "front": "custom:b2499f3d-4c50-4e2c-999d-1b2abc72f96f"
+          }
+        }
+      },
+      "hodag": {
+        "art": {
+          "pixel": {
+            "front": "custom:91e639f1-9305-40ef-ab97-8afd14cf7ecd"
+          }
+        }
+      },
+      "pelt_lice_new_sigil": {
+        "art": {
+          "pixel": {
+            "front": "custom:d5e72cb4-acaf-4eee-9c16-e8dd10544b03"
+          }
+        },
+        "note": "Plays itself when playing any pelt (at least ingame)"
+      },
+      "ijiraq": {
+        "art": {
+          "pixel": {
+            "front": "custom:667248c1-bc84-4122-8a91-fb98509d6858"
+          }
+        }
+      },
+      "mole_seaman": {
+        "art": {
+          "pixel": {
+            "front": "custom:3ccb364f-e4b8-4ebb-850e-f4e6a8c17b68"
+          }
+        }
+      },
+      "skeleton_crew": {
+        "art": {
+          "pixel": {
+            "front": "custom:242dfbf6-5b56-4c73-8c7b-c0756e91de56"
+          }
+        }
+      },
+      "broken_egg__swap_pile": {
+        "art": {
+          "pixel": {
+            "front": "custom:ea8bb4f6-b014-4c8a-8270-4712491e2cbe"
+          }
+        }
+      },
+      "zombie_parrot": {
+        "art": {
+          "pixel": {
+            "front": "custom:859cc0b6-7a3e-4ef5-8edc-38642411301b"
+          }
+        }
+      },
+      "stinkbug": {
+        "style": "pixel"
+      },
+      "stoat": {
+        "style": "pixel"
+      },
+      "sparrow": {
+        "style": "pixel"
+      },
+      "skunk": {
+        "style": "pixel"
+      },
+      "wolf_cub": {
+        "style": "pixel"
+      },
+      "wolf": {
+        "style": "pixel"
+      },
+      "amalgam": {
+        "style": "pixel"
+      },
+      "mantis_god": {
+        "style": "pixel"
+      },
+      "mole_man": {
+        "style": "pixel"
+      },
+      "mothman": {
+        "style": "pixel"
+      },
+      "urayuli": {
+        "style": "pixel"
+      },
+      "magickal_bleach": {
+        "art": {
+          "pixel": {
+            "front": "custom:a44cbccc-8ca4-4596-96f5-ede286a51343"
+          }
+        }
+      },
+      "skinning_knife": {
+        "art": {
+          "pixel": {
+            "front": "custom:c350f49d-b923-4ebe-8463-ebab9b7df972"
+          }
+        }
+      },
+      "wiseclock": {
+        "art": {
+          "pixel": {
+            "front": "custom:3edf9683-dfba-4f10-bc4c-0d69fc56366e"
+          }
+        }
+      },
+      "bee": {
+        "style": "pixel"
+      },
+      "bat": {
+        "style": "pixel"
+      },
+      "ant_queen": {
+        "style": "pixel"
+      },
+      "alpha": {
+        "style": "pixel"
+      },
+      "adder": {
+        "style": "pixel"
+      },
+      "stunted_wolf": {
+        "style": "pixel"
+      },
+      "turkey_vulture": {
+        "style": "pixel"
+      },
+      "bullfrog__upgrade_pile": {
+        "style": "pixel"
+      },
+      "dire_wolf__upgrade_pile": {
+        "style": "pixel",
+        "art": {
+          "pixel": {
+            "front": "custom:629b58b2-c863-44c9-a35a-2850593a3543"
+          }
+        }
+      },
+      "wolf__upgrade_pile": {
+        "style": "pixel"
+      },
+      "raven__upgrade_pile": {
+        "style": "pixel"
+      },
+      "mothman__upgrade_pile": {
+        "style": "pixel"
+      },
+      "elk__upgrade_pile": {
+        "style": "pixel"
+      },
+      "hydra__upgrade_pile": {
+        "art": {
+          "pixel": {
+            "front": "custom:7add2522-2093-4b45-865b-4ecbd6f32714"
+          }
+        }
+      },
+      "mud_turtle__swap_pile": {
+        "art": {
+          "pixel": {
+            "front": "custom:e11c6848-c98e-4951-a514-8e3d51e18b4c"
+          }
+        }
+      },
+      "worker_ant": {
+        "style": "pixel"
+      },
+      "geck": {
+        "style": "pixel"
+      },
+      "long_elk": {
+        "art": {
+          "pixel": {
+            "front": "custom:d926dda7-0172-44ba-949b-307e59f1da0f"
+          }
+        },
+        "style": "pixel"
+      },
+      "black_goat": {
+        "style": "pixel"
+      },
+      "bloodhound": {
+        "style": "pixel"
+      },
+      "bullfrog": {
+        "style": "pixel"
+      },
+      "mole": {
+        "style": "pixel"
+      },
+      "moose_buck": {
+        "style": "pixel"
+      },
+      "opossum": {
+        "style": "pixel"
+      },
+      "porcupine": {
+        "style": "pixel"
+      },
+      "pronghorn": {
+        "style": "pixel"
+      },
+      "rabbit": {
+        "style": "pixel"
+      },
+      "rat_king": {
+        "style": "pixel"
+      },
+      "rattler": {
+        "style": "pixel"
+      },
+      "raven": {
+        "style": "pixel"
+      },
+      "raven_egg": {
+        "style": "pixel"
+      },
+      "ringworm": {
+        "style": "pixel"
+      },
+      "river_otter": {
+        "style": "pixel"
+      },
+      "river_snapper": {
+        "style": "pixel"
+      },
+      "pack_rat": {
+        "style": "pixel"
+      },
+      "child_13": {
+        "style": "pixel"
+      },
+      "pack_mule": {
+        "style": "pixel"
+      },
+      "smoke": {
+        "style": "pixel"
+      },
+      "ouroboros": {
+        "style": "pixel"
+      },
+      "opossum__swap_pile": {
+        "style": "pixel"
+      },
+      "rabbit__swap_pile": {
+        "style": "pixel"
+      },
+      "raven_egg__swap_pile": {
+        "style": "pixel"
+      },
+      "worker_ant__swap_pile": {
+        "style": "pixel"
+      },
+      "grizzly": {
+        "style": "pixel"
+      },
+      "great_white": {
+        "style": "pixel"
+      },
+      "bee__swap_pile": {
+        "style": "pixel"
+      },
+      "black_goat__swap_pile": {
+        "style": "pixel"
+      },
+      "hand_tentacle": {
+        "style": "pixel",
+        "verified": true
+      },
+      "hand_tentacle__swap_pile": {
+        "style": "pixel"
+      },
+      "mirror_tentacle__swap_pile": {
+        "style": "pixel"
+      },
+      "mirror_tentacle": {
+        "style": "pixel",
+        "verified": true
+      },
+      "death_card_1": {
+        "art": {
+          "pixel": {
+            "front": "custom:a28ab567-fd4b-40d9-9532-7781a88ba82b"
+          }
+        }
+      },
+      "death_card_2": {
+        "art": {
+          "pixel": {
+            "front": "custom:82feaf94-cde3-4fd1-9e56-a3b198da56b6"
+          }
+        }
+      },
+      "death_card_3": {
+        "art": {
+          "pixel": {
+            "front": "custom:9b188637-a940-4342-ae92-dc975d2d6c1e"
+          }
+        }
+      },
+      "death_card_4": {
+        "art": {
+          "pixel": {
+            "front": "custom:9829e374-f3dd-41b8-8300-ea1588d4a301"
+          }
+        }
+      },
+      "death_card_5": {
+        "art": {
+          "pixel": {
+            "front": "custom:ae4182ba-0b91-48d7-811b-7fc13c3276cd"
+          }
+        }
+      },
+      "death_card_6": {
+        "art": {
+          "pixel": {
+            "front": "custom:14ea7a52-390b-4399-9260-6ed1dc5fee72"
+          }
+        }
+      }
+    },
+    "customCards": []
+  },
+  "images": [
+    {
+      "id": "2e601c97-f38b-49dd-b9be-55d3729b4a2e",
+      "name": "CUCKOO (generated)",
+      "spec": {
+        "name": "CUCKOO",
+        "frame": "card_empty",
+        "portrait": "portrait_cuckoo",
+        "tribe": "tribeicon_bird",
+        "cost": "cost_1blood",
+        "sigils": [
+          "ability_flying",
+          "ability_createegg"
+        ],
+        "attack": "1",
+        "health": "1"
+      },
+      "file": "2e601c97-f38b-49dd-b9be-55d3729b4a2e.png"
+    },
+    {
+      "id": "4cba35ea-a4d9-42bd-8dd7-0963b08ec796",
+      "name": "DIRE WOLF PUP (generated)",
+      "spec": {
+        "name": "DIRE WOLF PUP",
+        "frame": "card_empty",
+        "portrait": "portrait_direwolfcub",
+        "tribe": "tribeicon_canine",
+        "cost": "cost_2blood",
+        "sigils": [
+          "ability_bonedigger",
+          "ability_evolve_1"
+        ],
+        "attack": "1",
+        "health": "1"
+      },
+      "file": "4cba35ea-a4d9-42bd-8dd7-0963b08ec796.png"
+    },
+    {
+      "id": "3c08ad7b-6db3-43cf-a55f-e37eb7347b4d",
+      "name": "FLYING ANT (generated)",
+      "spec": {
+        "name": "FLYING ANT",
+        "frame": "card_empty",
+        "portrait": "portrait_antflying",
+        "tribe": "tribeicon_insect",
+        "cost": "cost_1blood",
+        "sigils": [
+          "ability_flying"
+        ],
+        "attack": "icon:ants",
+        "health": "1"
+      },
+      "file": "3c08ad7b-6db3-43cf-a55f-e37eb7347b4d.png"
+    },
+    {
+      "id": "427351a1-07a9-4fd0-bcc0-2ccec2880bb2",
+      "name": "AQUASQUIRREL (generated)",
+      "spec": {
+        "name": "AQUASQUIRREL",
+        "frame": "card_empty",
+        "portrait": "portrait_aquasquirrel",
+        "tribe": null,
+        "cost": null,
+        "sigils": [],
+        "attack": "0",
+        "health": "1"
+      },
+      "file": "427351a1-07a9-4fd0-bcc0-2ccec2880bb2.png"
+    },
+    {
+      "id": "261fda7b-11ab-4099-a77a-2c760177d9db",
+      "name": "LAMMERGEIER (generated)",
+      "spec": {
+        "name": "LAMMERGEIER",
+        "frame": "card_empty",
+        "portrait": "portrait_lammergeier",
+        "tribe": "tribeicon_bird",
+        "cost": "cost_3blood",
+        "sigils": [
+          "ability_flying"
+        ],
+        "attack": "icon:bones",
+        "health": "4"
+      },
+      "file": "261fda7b-11ab-4099-a77a-2c760177d9db.png"
+    },
+    {
+      "id": "2c4ce366-1278-4b73-937c-d68617b73330",
+      "name": "MEALWORM (generated)",
+      "spec": {
+        "name": "MEALWORM",
+        "frame": "card_empty",
+        "portrait": "portrait_mealworm",
+        "tribe": "tribeicon_insect",
+        "cost": "cost_2bone",
+        "sigils": [
+          "ability_morsel"
+        ],
+        "attack": "0",
+        "health": "2"
+      },
+      "file": "2c4ce366-1278-4b73-937c-d68617b73330.png"
+    },
+    {
+      "id": "1d40f4c9-207b-4c10-996e-8ebe0d1212c3",
+      "name": "MUD TURTLE (generated)",
+      "spec": {
+        "name": "MUD TURTLE",
+        "frame": "card_empty",
+        "portrait": "portrait_mudturtle_shelled",
+        "tribe": "tribeicon_reptile",
+        "cost": "cost_2blood",
+        "sigils": [
+          "ability_deathshield"
+        ],
+        "attack": "0",
+        "health": "2"
+      },
+      "file": "1d40f4c9-207b-4c10-996e-8ebe0d1212c3.png"
+    },
+    {
+      "id": "dee802ff-6999-4218-a4cb-accd470a6b24",
+      "name": "RED HART (generated)",
+      "spec": {
+        "name": "RED HART",
+        "frame": "card_empty",
+        "portrait": "portrait_redhart",
+        "tribe": "tribeicon_hooved",
+        "cost": "cost_2blood",
+        "sigils": [
+          "ability_strafe"
+        ],
+        "attack": "icon:sacrifices",
+        "health": "2"
+      },
+      "file": "dee802ff-6999-4218-a4cb-accd470a6b24.png"
+    },
+    {
+      "id": "70a73d08-bae5-4713-892e-23696bfd694a",
+      "name": "decal_snelk_3",
+      "file": "70a73d08-bae5-4713-892e-23696bfd694a.png"
+    },
+    {
+      "id": "b61279f3-cdbf-4505-a438-b12100bd3b99",
+      "name": "decal_snelk_4",
+      "file": "b61279f3-cdbf-4505-a438-b12100bd3b99.png"
+    },
+    {
+      "id": "b1d20bb4-eb37-4011-bc6e-b643ca4ef648",
+      "name": "VERTEBRAE (generated)",
+      "spec": {
+        "name": "VERTEBRAE",
+        "frame": "card_empty",
+        "portrait": "custom:b61279f3-cdbf-4505-a438-b12100bd3b99",
+        "tribe": "tribeicon_hooved",
+        "cost": null,
+        "sigils": [],
+        "attack": "0",
+        "health": "1"
+      },
+      "file": "b1d20bb4-eb37-4011-bc6e-b643ca4ef648.png"
+    },
+    {
+      "id": "23eedd21-b6ad-4132-b220-923b3d01b1b4",
+      "name": "RACCOON (generated)",
+      "spec": {
+        "name": "RACCOON",
+        "frame": "card_empty",
+        "portrait": "portrait_raccoon",
+        "tribe": null,
+        "cost": "cost_1blood",
+        "sigils": [
+          "ability_opponentbones"
+        ],
+        "attack": "1",
+        "health": "1"
+      },
+      "file": "23eedd21-b6ad-4132-b220-923b3d01b1b4.png"
+    },
+    {
+      "id": "36a3da39-b146-47ba-aca0-ee169f24e6f5",
+      "name": "STOAT (generated)",
+      "spec": {
+        "name": "STOAT",
+        "frame": "card_empty",
+        "portrait": "portrait_stoat",
+        "tribe": null,
+        "cost": "cost_1blood",
+        "sigils": [],
+        "attack": "1",
+        "health": "2"
+      },
+      "file": "36a3da39-b146-47ba-aca0-ee169f24e6f5.png"
+    },
+    {
+      "id": "526495fd-4559-4751-94f3-6c16b36fb557",
+      "name": "TADPOLE (generated)",
+      "spec": {
+        "name": "TADPOLE",
+        "frame": "card_empty",
+        "portrait": "portrait_tadpole",
+        "tribe": "tribeicon_reptile",
+        "cost": null,
+        "sigils": [
+          "ability_submerge",
+          "ability_evolve_1"
+        ],
+        "attack": "0",
+        "health": "1"
+      },
+      "file": "526495fd-4559-4751-94f3-6c16b36fb557.png"
+    },
+    {
+      "id": "b18e82d5-b018-436d-8bd6-d2d9eaf4a18d",
+      "name": "WILD BULL (generated)",
+      "spec": {
+        "name": "WILD BULL",
+        "frame": "card_empty",
+        "portrait": "portrait_bull",
+        "tribe": "tribeicon_hooved",
+        "cost": "cost_2blood",
+        "sigils": [
+          "ability_strafeswap"
+        ],
+        "attack": "3",
+        "health": "2"
+      },
+      "file": "b18e82d5-b018-436d-8bd6-d2d9eaf4a18d.png"
+    },
+    {
+      "id": "a4c50dc5-d980-4425-b2db-7bbab7f70de1",
+      "name": "WOLVERINE (generated)",
+      "spec": {
+        "name": "WOLVERINE",
+        "frame": "card_empty",
+        "portrait": "portrait_wolverine",
+        "tribe": null,
+        "cost": "cost_5bone",
+        "sigils": [
+          "ability_gainattackonkill"
+        ],
+        "attack": "1",
+        "health": "3"
+      },
+      "file": "a4c50dc5-d980-4425-b2db-7bbab7f70de1.png"
+    },
+    {
+      "id": "19470d66-b65a-4933-bf66-e309329d80f3",
+      "name": "CURIOUS EGG (generated)",
+      "spec": {
+        "name": "CURIOUS EGG",
+        "frame": "card_empty_rare",
+        "portrait": "portrait_hydraegg",
+        "tribe": null,
+        "cost": "cost_1bone",
+        "sigils": [
+          "ability_hydraegg"
+        ],
+        "attack": "0",
+        "health": "1"
+      },
+      "file": "19470d66-b65a-4933-bf66-e309329d80f3.png"
+    },
+    {
+      "id": "b2499f3d-4c50-4e2c-999d-1b2abc72f96f",
+      "name": "GREAT KRAKEN (generated)",
+      "spec": {
+        "name": "GREAT KRAKEN",
+        "frame": "card_empty_rare",
+        "portrait": "portrait_kraken",
+        "tribe": null,
+        "cost": "cost_1blood",
+        "sigils": [
+          "ability_submergesquid"
+        ],
+        "attack": "1",
+        "health": "1"
+      },
+      "file": "b2499f3d-4c50-4e2c-999d-1b2abc72f96f.png"
+    },
+    {
+      "id": "91e639f1-9305-40ef-ab97-8afd14cf7ecd",
+      "name": "HODAG (generated)",
+      "spec": {
+        "name": "HODAG",
+        "frame": "card_empty_rare",
+        "portrait": "portrait_hodag",
+        "tribe": null,
+        "cost": "cost_2blood",
+        "sigils": [
+          "ability_gainattackonkill"
+        ],
+        "attack": "1",
+        "health": "5"
+      },
+      "file": "91e639f1-9305-40ef-ab97-8afd14cf7ecd.png"
+    },
+    {
+      "id": "d5e72cb4-acaf-4eee-9c16-e8dd10544b03",
+      "name": "PELT LICE (generated)",
+      "spec": {
+        "name": "PELT LICE",
+        "frame": "card_empty_rare",
+        "portrait": "portrait_lice",
+        "tribe": "tribeicon_insect",
+        "cost": "cost_4blood",
+        "sigils": [
+          "ability_doublestrike"
+        ],
+        "attack": "1",
+        "health": "1"
+      },
+      "file": "d5e72cb4-acaf-4eee-9c16-e8dd10544b03.png"
+    },
+    {
+      "id": "667248c1-bc84-4122-8a91-fb98509d6858",
+      "name": "IJIRAQ (generated)",
+      "spec": {
+        "name": "IJIRAQ",
+        "frame": "card_empty",
+        "portrait": "portrait_ijiraq",
+        "tribe": null,
+        "cost": null,
+        "sigils": [
+          "ability_preventattack"
+        ],
+        "attack": "4",
+        "health": "1"
+      },
+      "file": "667248c1-bc84-4122-8a91-fb98509d6858.png"
+    },
+    {
+      "id": "3ccb364f-e4b8-4ebb-850e-f4e6a8c17b68",
+      "name": "MOLE SEAMAN (generated)",
+      "spec": {
+        "name": "MOLE SEAMAN",
+        "frame": "card_empty",
+        "portrait": "portrait_moleseaman",
+        "tribe": null,
+        "cost": "cost_1blood",
+        "sigils": [
+          "ability_whackamole",
+          "ability_reach"
+        ],
+        "attack": "1",
+        "health": "8"
+      },
+      "file": "3ccb364f-e4b8-4ebb-850e-f4e6a8c17b68.png"
+    },
+    {
+      "id": "242dfbf6-5b56-4c73-8c7b-c0756e91de56",
+      "name": "SKELETON CREW (generated)",
+      "spec": {
+        "name": "SKELETON CREW",
+        "frame": "card_empty",
+        "portrait": "portrait_skeletonpirate",
+        "tribe": null,
+        "cost": null,
+        "sigils": [
+          "ability_brittle"
+        ],
+        "attack": "2",
+        "health": "1"
+      },
+      "file": "242dfbf6-5b56-4c73-8c7b-c0756e91de56.png"
+    },
+    {
+      "id": "ea8bb4f6-b014-4c8a-8270-4712491e2cbe",
+      "name": "BROKEN EGG (generated)",
+      "spec": {
+        "name": "BROKEN EGG",
+        "frame": "card_terrain_empty",
+        "portrait": "portrait_brokenegg",
+        "tribe": null,
+        "cost": null,
+        "sigils": [],
+        "attack": null,
+        "health": "1"
+      },
+      "file": "ea8bb4f6-b014-4c8a-8270-4712491e2cbe.png"
+    },
+    {
+      "id": "859cc0b6-7a3e-4ef5-8edc-38642411301b",
+      "name": "ZOMBIE PARROT (generated)",
+      "spec": {
+        "name": "ZOMBIE PARROT",
+        "frame": "card_empty",
+        "portrait": "portrait_skeletonparrot",
+        "tribe": null,
+        "cost": null,
+        "sigils": [
+          "ability_flying",
+          "ability_brittle"
+        ],
+        "attack": "2",
+        "health": "3"
+      },
+      "file": "859cc0b6-7a3e-4ef5-8edc-38642411301b.png"
+    },
+    {
+      "id": "f99a6086-3465-49df-bc69-1bcb88aa2bdc",
+      "name": "Rulebookitemicon_bleachpot-resources.assets-3689",
+      "file": "f99a6086-3465-49df-bc69-1bcb88aa2bdc.webp"
+    },
+    {
+      "id": "99dcd8d7-f046-4256-b830-ef6c379850f4",
+      "name": "Rulebookitemicon_bleachpot-resources.assets-3689",
+      "file": "99dcd8d7-f046-4256-b830-ef6c379850f4.png"
+    },
+    {
+      "id": "a44cbccc-8ca4-4596-96f5-ede286a51343",
+      "name": "MAGICKAL BLEACH (generated)",
+      "spec": {
+        "name": "MAGICKAL BLEACH",
+        "frame": "card_empty_rare_colored",
+        "portrait": "custom:99dcd8d7-f046-4256-b830-ef6c379850f4",
+        "tribe": null,
+        "cost": null,
+        "sigils": [],
+        "attack": null,
+        "health": null,
+        "description": "YOUR ADVERSARY'S CARDS CURRENTLY ON THE BOARD WILL LOSE ALL OF THEIR SIGILS."
+      },
+      "file": "a44cbccc-8ca4-4596-96f5-ede286a51343.png"
+    },
+    {
+      "id": "6e1c26a8-8719-426c-9e06-0c80bdeab250",
+      "name": "SkinningKnife",
+      "file": "6e1c26a8-8719-426c-9e06-0c80bdeab250.png"
+    },
+    {
+      "id": "c350f49d-b923-4ebe-8463-ebab9b7df972",
+      "name": "SKINNING KNIFE (generated)",
+      "spec": {
+        "name": "SKINNING KNIFE",
+        "frame": "card_empty_rare_colored",
+        "portrait": "custom:6e1c26a8-8719-426c-9e06-0c80bdeab250",
+        "tribe": null,
+        "cost": null,
+        "sigils": [],
+        "attack": null,
+        "health": null,
+        "description": "YOU MIGHT SKIN ONE\n      OF YOUR ADVERSARY'S\n      CARDS.\n      IT IS DESTROYED."
+      },
+      "file": "c350f49d-b923-4ebe-8463-ebab9b7df972.png"
+    },
+    {
+      "id": "2af0c70d-76d2-4af8-8ca7-ecb7ff23209a",
+      "name": "SkinningKnife",
+      "file": "2af0c70d-76d2-4af8-8ca7-ecb7ff23209a.png"
+    },
+    {
+      "id": "c8ae865e-47cc-46ed-89f8-5da5cde54e84",
+      "name": "Rulebookitemicon_pocketwatch-resources.assets-3468",
+      "file": "c8ae865e-47cc-46ed-89f8-5da5cde54e84.webp"
+    },
+    {
+      "id": "3edf9683-dfba-4f10-bc4c-0d69fc56366e",
+      "name": "WISECLOCK (generated)",
+      "spec": {
+        "name": "WISECLOCK",
+        "frame": "card_empty_rare_colored",
+        "portrait": "custom:c8ae865e-47cc-46ed-89f8-5da5cde54e84",
+        "tribe": null,
+        "cost": null,
+        "sigils": [],
+        "attack": null,
+        "health": null,
+        "descriptionEn": "All creatures on the board will rotate one space clockwise. ",
+        "description": "TODAS LAS CRIATURAS \nDEL TABLERO ROTAN \n        UN ESPACIO\n        EN SENTIDO \n        HORARIO"
+      },
+      "file": "3edf9683-dfba-4f10-bc4c-0d69fc56366e.png"
+    },
+    {
+      "id": "629b58b2-c863-44c9-a35a-2850593a3543",
+      "name": "DIRE WOLF (generated)",
+      "spec": {
+        "name": "DIRE WOLF",
+        "frame": "card_empty",
+        "portrait": "portrait_direwolf",
+        "tribe": "tribeicon_canine",
+        "cost": "cost_3blood",
+        "sigils": [
+          "ability_doublestrike"
+        ],
+        "attack": "2",
+        "health": "5"
+      },
+      "file": "629b58b2-c863-44c9-a35a-2850593a3543.png"
+    },
+    {
+      "id": "7add2522-2093-4b45-865b-4ecbd6f32714",
+      "name": "HYDRA (generated)",
+      "spec": {
+        "name": "HYDRA",
+        "frame": "card_empty_rare",
+        "portrait": "portrait_hydra",
+        "tribe": [
+          "tribeicon_bird",
+          "tribeicon_canine",
+          "tribeicon_hooved",
+          "tribeicon_reptile",
+          "tribeicon_insect"
+        ],
+        "cost": "cost_1bone",
+        "sigils": [
+          "ability_splitstrike",
+          "ability_tristrike"
+        ],
+        "attack": "1",
+        "health": "5"
+      },
+      "file": "7add2522-2093-4b45-865b-4ecbd6f32714.png"
+    },
+    {
+      "id": "e11c6848-c98e-4951-a514-8e3d51e18b4c",
+      "name": "MUD TURTLE (generated)",
+      "spec": {
+        "name": "MUD TURTLE",
+        "frame": "card_empty",
+        "portrait": "portrait_mudturtle",
+        "tribe": "tribeicon_reptile",
+        "cost": "cost_2blood",
+        "sigils": [
+          "ability_deathshield"
+        ],
+        "attack": "2",
+        "health": "2"
+      },
+      "file": "e11c6848-c98e-4951-a514-8e3d51e18b4c.png"
+    },
+    {
+      "id": "ff6b9b9c-adab-43b8-a32e-8a77c57bbc61",
+      "name": "decal_snelk_main",
+      "file": "ff6b9b9c-adab-43b8-a32e-8a77c57bbc61.png"
+    },
+    {
+      "id": "c15c4b9b-ec51-440a-9bc4-a9147f5eab0f",
+      "name": "decal_snelk_main",
+      "file": "c15c4b9b-ec51-440a-9bc4-a9147f5eab0f.png"
+    },
+    {
+      "id": "d926dda7-0172-44ba-949b-307e59f1da0f",
+      "name": "UAPITI LARGO (generated)",
+      "spec": {
+        "frame": "card_empty_rare",
+        "portrait": "custom:c15c4b9b-ec51-440a-9bc4-a9147f5eab0f",
+        "tribe": "tribeicon_hooved",
+        "cost": "cost_4bone",
+        "sigils": [
+          "ability_strafe",
+          "ability_deathtouch"
+        ],
+        "attack": "1",
+        "health": "2",
+        "name": "UAPITI LARGO"
+      },
+      "file": "d926dda7-0172-44ba-949b-307e59f1da0f.png"
+    },
+    {
+      "id": "a28ab567-fd4b-40d9-9532-7781a88ba82b",
+      "name": "Death Card 1 (death card)",
+      "spec": {
+        "name": "",
+        "frame": "card_empty",
+        "portrait": null,
+        "tribe": null,
+        "cost": null,
+        "sigils": [],
+        "attack": null,
+        "health": null,
+        "face": {
+          "head": "deathcard_head_wildling",
+          "eyes": "deathcard_eyes_5",
+          "mouth": "deathcard_mouth_5"
+        }
+      },
+      "file": "a28ab567-fd4b-40d9-9532-7781a88ba82b.png"
+    },
+    {
+      "id": "82feaf94-cde3-4fd1-9e56-a3b198da56b6",
+      "name": "Death Card 2 (death card)",
+      "spec": {
+        "name": "",
+        "frame": "card_empty",
+        "portrait": null,
+        "tribe": null,
+        "cost": null,
+        "sigils": [],
+        "attack": null,
+        "health": null,
+        "face": {
+          "head": "deathcard_head_prospector",
+          "eyes": "deathcard_eyes_1",
+          "mouth": "deathcard_mouth_3"
+        }
+      },
+      "file": "82feaf94-cde3-4fd1-9e56-a3b198da56b6.png"
+    },
+    {
+      "id": "9b188637-a940-4342-ae92-dc975d2d6c1e",
+      "name": "Death Card 3 (death card)",
+      "spec": {
+        "name": "",
+        "frame": "card_empty",
+        "portrait": null,
+        "tribe": null,
+        "cost": null,
+        "sigils": [],
+        "attack": null,
+        "health": null,
+        "face": {
+          "head": "deathcard_head_settlerman",
+          "eyes": "deathcard_eyes_4",
+          "mouth": "deathcard_mouth_1"
+        }
+      },
+      "file": "9b188637-a940-4342-ae92-dc975d2d6c1e.png"
+    },
+    {
+      "id": "9829e374-f3dd-41b8-8300-ea1588d4a301",
+      "name": "Death Card 4 (death card)",
+      "spec": {
+        "name": "",
+        "frame": "card_empty",
+        "portrait": null,
+        "tribe": null,
+        "cost": null,
+        "sigils": [],
+        "attack": null,
+        "health": null,
+        "face": {
+          "head": "deathcard_head_chief",
+          "eyes": "deathcard_eyes_3",
+          "mouth": "deathcard_mouth_4"
+        }
+      },
+      "file": "9829e374-f3dd-41b8-8300-ea1588d4a301.png"
+    },
+    {
+      "id": "ae4182ba-0b91-48d7-811b-7fc13c3276cd",
+      "name": "Death Card 5 (death card)",
+      "spec": {
+        "name": "",
+        "frame": "card_empty",
+        "portrait": null,
+        "tribe": null,
+        "cost": null,
+        "sigils": [],
+        "attack": null,
+        "health": null,
+        "face": {
+          "head": "deathcard_head_enchantress",
+          "eyes": "deathcard_eyes_2",
+          "mouth": "deathcard_mouth_2"
+        }
+      },
+      "file": "ae4182ba-0b91-48d7-811b-7fc13c3276cd.png"
+    },
+    {
+      "id": "14ea7a52-390b-4399-9260-6ed1dc5fee72",
+      "name": "Death Card 6 (death card)",
+      "spec": {
+        "name": "",
+        "frame": "card_empty",
+        "portrait": null,
+        "tribe": null,
+        "cost": null,
+        "sigils": [],
+        "attack": null,
+        "health": null,
+        "face": {
+          "head": "deathcard_head_gravedigger",
+          "eyes": "deathcard_eyes_6",
+          "mouth": "deathcard_mouth_6"
+        }
+      },
+      "file": "14ea7a52-390b-4399-9260-6ed1dc5fee72.png"
+    }
+  ]
+}

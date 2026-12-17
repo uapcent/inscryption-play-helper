@@ -1,0 +1,2407 @@
+{
+ "frames": [
+  {
+   "key": "card_empty",
+   "w": 125,
+   "h": 190
+  },
+  {
+   "key": "card_empty_nostats",
+   "w": 125,
+   "h": 190
+  },
+  {
+   "key": "card_empty_rare",
+   "w": 125,
+   "h": 190
+  },
+  {
+   "key": "card_empty_rare_colored",
+   "w": 125,
+   "h": 190
+  },
+  {
+   "key": "card_empty_variation_1",
+   "w": 125,
+   "h": 190
+  },
+  {
+   "key": "card_empty_variation_2",
+   "w": 125,
+   "h": 190
+  },
+  {
+   "key": "card_empty_variation_3",
+   "w": 125,
+   "h": 190
+  },
+  {
+   "key": "card_terrain_empty",
+   "w": 125,
+   "h": 190
+  }
+ ],
+ "portraits": [
+  {
+   "key": "portrait_adder",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_alarmbot",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_alpha",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_amalgam",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_amoeba",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_amoebot",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_ant",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_antflying",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_antqueen",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_aquasquirrel",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_automaton",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_badfish",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_baitbucket",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_banshee",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_bat",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_batterybot",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_battransformer_beastmode",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_battransformer_botmode",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_beartransformer_beastmode",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_beartransformer_botmode",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_beaver",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_bee",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_beehive",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_bird_tail",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_bloodhound",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_bluemage",
+   "w": 125,
+   "h": 190
+  },
+  {
+   "key": "portrait_bolthound",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_bombbot",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_bomblatcher",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_bonehound",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_boulder",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_brittlelatcher",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_brokenegg",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_bull",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_bullfrog",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_bustedprinter",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_cagedwolf",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_canine_tail",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_captivefile",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_cat",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_cat_undead",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_cellbuff",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_cellgift",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_celltri",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_cockroach",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_conduitattack",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_conduitgems",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_conduitnull",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_coyote",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_cuckoo",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_dam",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_daus",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_dausbell",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_deer",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_deercub",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_direwolf",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_direwolfcub",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_emeraldmox",
+   "w": 125,
+   "h": 190
+  },
+  {
+   "key": "portrait_emptyvessel",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_emptyvessel_gem_blue",
+   "w": 26,
+   "h": 26
+  },
+  {
+   "key": "portrait_emptyvessel_gem_green",
+   "w": 26,
+   "h": 26
+  },
+  {
+   "key": "portrait_emptyvessel_gem_orange",
+   "w": 26,
+   "h": 26
+  },
+  {
+   "key": "portrait_fieldmice",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_franknstein",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_frozen_opossum",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_geck",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_gemexploder",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_gemfiend",
+   "w": 125,
+   "h": 190
+  },
+  {
+   "key": "portrait_gemripper",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_gemshielder",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_giftbot",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_goat",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_goat_sexy",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_goldnugget",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_goodfish",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_gravedigger",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_grizzly",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_gunnerbot",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_hodag",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_hunterhare",
+   "w": 114,
+   "h": 152
+  },
+  {
+   "key": "portrait_hydra",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_hydraegg",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_hydraegg_light",
+   "w": 6,
+   "h": 4
+  },
+  {
+   "key": "portrait_ijiraq",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_insect_tail",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_insectodrone",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_jerseydevil",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_jerseydevil_sleeping",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_juniorsage",
+   "w": 125,
+   "h": 190
+  },
+  {
+   "key": "portrait_kingfisher",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_kraken",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_lammergeier",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_leapbot",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_librarian",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_lice",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_maggots",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_magpie",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_mantis",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_mantisgod",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_mealworm",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_minecart",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_mole",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_moleman",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_moleseaman",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_moose",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_morefish",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_mothman_1",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_mothman_2",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_mothman_3",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_mudturtle",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_mudturtle_shelled",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_mule",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_mycobot",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_opossum",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_orangemage",
+   "w": 125,
+   "h": 190
+  },
+  {
+   "key": "portrait_otter",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_ouroboros",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_ourobot",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_packrat",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_pelt_golden",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_pelt_hare",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_pelt_wolf",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_porcupine",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_porcupinetransformer_beastmode",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_porcupinetransformer_botmode",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_practicemage",
+   "w": 125,
+   "h": 190
+  },
+  {
+   "key": "portrait_pronghorn",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_rabbit",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_raccoon",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_ratking",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_rattler",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_raven",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_ravenegg",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_redhart",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_revenant",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_ringworm",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_roboskeleton",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_rubygolem",
+   "w": 125,
+   "h": 190
+  },
+  {
+   "key": "portrait_rubymox",
+   "w": 125,
+   "h": 190
+  },
+  {
+   "key": "portrait_sapphiremox",
+   "w": 125,
+   "h": 190
+  },
+  {
+   "key": "portrait_sentinel_blue",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_sentinel_green",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_sentinel_orange",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_sentrybot",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_shark",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_shieldbot",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_shieldlatcher",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_shutterbug",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_sinkhole",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_skeleton",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_skeletonparrot",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_skeletonpirate",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_skink",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_skink_tail",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_skink_tailless",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_skunk",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_smoke",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_smoke_improved",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_sniper",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_sparrow",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_squidbell",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_squidcards",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_squidmirror",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_squirrel",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_squirrel_scared",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_starvingman",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_stoat",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_stoat_bloated",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_stones",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_stump",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_swapbot",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_swapbot_swapped",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_tadpole",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_transformer_adder",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_transformer_raven",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_transformer_wolf",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_trap",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_trap_closed",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_trapfrog",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_tree",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_tree_snowcovered",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_turtle",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_urayuli",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_vulture",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_warren",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_warren_eaten1",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_warren_eaten2",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_warren_eaten3",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_wolf",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_wolfcub",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_wolverine",
+   "w": 114,
+   "h": 94
+  }
+ ],
+ "emission": [
+  {
+   "key": "portrait_adder",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_alpha",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_amalgam",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_amoeba",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_ant",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_antflying",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_antqueen",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_banshee",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_bat",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_beaver",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_bee",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_beehive",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_bloodhound",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_bonehound",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_bull",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_bullfrog",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_cagedwolf",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_cat",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_cockroach",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_coyote",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_cuckoo",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_daus",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_deer",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_deercub",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_direwolf",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_direwolfcub",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_fieldmice",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_franknstein",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_geck",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_goat",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_goldnugget",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_gravedigger",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_grizzly",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_hodag",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_hydra",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_ijiraq",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_jerseydevil",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_kingfisher",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_kraken",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_lammergeier",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_lice",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_maggots",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_magpie",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_mantis",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_mantisgod",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_mealworm",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_mole",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_moleman",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_moose",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_mothman_3",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_mudturtle",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_mudturtle_shelled",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_opossum",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_otter",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_ouroboros",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_packrat",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_pelt_golden",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_porcupine",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_pronghorn",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_rabbit",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_raccoon",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_ratking",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_rattler",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_raven",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_ravenegg",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_redhart",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_revenant",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_ringworm",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_shark",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_skeleton",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_skink",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_skink_tailless",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_skunk",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_smoke_improved",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_sparrow",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_squidbell",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_squidmirror",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_squirrel",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_stoat_bloated",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_stoat",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_tadpole",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_turtle",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_urayuli",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_vulture",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_warren",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_wolf",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_wolfcub",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "portrait_wolverine",
+   "w": 114,
+   "h": 94
+  }
+ ],
+ "sigils": [
+  {
+   "key": "ability_allstrike",
+   "w": 49,
+   "h": 49
+  },
+  {
+   "key": "ability_apparition",
+   "w": 49,
+   "h": 49
+  },
+  {
+   "key": "ability_banding",
+   "w": 49,
+   "h": 49
+  },
+  {
+   "key": "ability_beesonhit",
+   "w": 49,
+   "h": 49
+  },
+  {
+   "key": "ability_bloodguzzler",
+   "w": 49,
+   "h": 49
+  },
+  {
+   "key": "ability_bonedigger",
+   "w": 49,
+   "h": 49
+  },
+  {
+   "key": "ability_brittle",
+   "w": 49,
+   "h": 49
+  },
+  {
+   "key": "ability_buffenemy",
+   "w": 49,
+   "h": 49
+  },
+  {
+   "key": "ability_buffenemy_opponent",
+   "w": 49,
+   "h": 49
+  },
+  {
+   "key": "ability_buffgems",
+   "w": 49,
+   "h": 49
+  },
+  {
+   "key": "ability_buffneighbours",
+   "w": 49,
+   "h": 49
+  },
+  {
+   "key": "ability_cellbuffself",
+   "w": 49,
+   "h": 49
+  },
+  {
+   "key": "ability_celldrawrandomcardondeath",
+   "w": 49,
+   "h": 49
+  },
+  {
+   "key": "ability_celltristrike",
+   "w": 49,
+   "h": 49
+  },
+  {
+   "key": "ability_conduitbuffattack",
+   "w": 49,
+   "h": 49
+  },
+  {
+   "key": "ability_conduitnull",
+   "w": 49,
+   "h": 49
+  },
+  {
+   "key": "ability_conduitspawngems",
+   "w": 49,
+   "h": 49
+  },
+  {
+   "key": "ability_corpseeater",
+   "w": 49,
+   "h": 49
+  },
+  {
+   "key": "ability_corpseeater_scratched",
+   "w": 49,
+   "h": 49
+  },
+  {
+   "key": "ability_createbells",
+   "w": 49,
+   "h": 49
+  },
+  {
+   "key": "ability_createdams",
+   "w": 49,
+   "h": 49
+  },
+  {
+   "key": "ability_createegg",
+   "w": 49,
+   "h": 49
+  },
+  {
+   "key": "ability_deathshield",
+   "w": 49,
+   "h": 49
+  },
+  {
+   "key": "ability_deathtouch",
+   "w": 49,
+   "h": 49
+  },
+  {
+   "key": "ability_deathtouch_scratched",
+   "w": 49,
+   "h": 49
+  },
+  {
+   "key": "ability_debuffenemy",
+   "w": 49,
+   "h": 49
+  },
+  {
+   "key": "ability_deletefile",
+   "w": 49,
+   "h": 49
+  },
+  {
+   "key": "ability_doublestrike",
+   "w": 49,
+   "h": 49
+  },
+  {
+   "key": "ability_drawant",
+   "w": 49,
+   "h": 49
+  },
+  {
+   "key": "ability_drawant_scratched",
+   "w": 49,
+   "h": 49
+  },
+  {
+   "key": "ability_drawcopy",
+   "w": 49,
+   "h": 49
+  },
+  {
+   "key": "ability_drawcopy_scratched",
+   "w": 49,
+   "h": 49
+  },
+  {
+   "key": "ability_drawcopyondeath",
+   "w": 49,
+   "h": 49
+  },
+  {
+   "key": "ability_drawcopyondeath_scratched",
+   "w": 49,
+   "h": 49
+  },
+  {
+   "key": "ability_drawrabbits",
+   "w": 49,
+   "h": 49
+  },
+  {
+   "key": "ability_drawrabbits_old",
+   "w": 49,
+   "h": 49
+  },
+  {
+   "key": "ability_drawrabbits_scratched",
+   "w": 49,
+   "h": 49
+  },
+  {
+   "key": "ability_drawrandomcardondeath",
+   "w": 49,
+   "h": 49
+  },
+  {
+   "key": "ability_drawvesselonhit",
+   "w": 49,
+   "h": 49
+  },
+  {
+   "key": "ability_droprubyondeath",
+   "w": 49,
+   "h": 49
+  },
+  {
+   "key": "ability_edaxioarms",
+   "w": 49,
+   "h": 49
+  },
+  {
+   "key": "ability_edaxiohead",
+   "w": 49,
+   "h": 49
+  },
+  {
+   "key": "ability_edaxiolegs",
+   "w": 49,
+   "h": 49
+  },
+  {
+   "key": "ability_edaxiotorso",
+   "w": 49,
+   "h": 49
+  },
+  {
+   "key": "ability_evolve",
+   "w": 49,
+   "h": 49
+  },
+  {
+   "key": "ability_evolve_1",
+   "w": 49,
+   "h": 49
+  },
+  {
+   "key": "ability_evolve_2",
+   "w": 49,
+   "h": 49
+  },
+  {
+   "key": "ability_evolve_3",
+   "w": 49,
+   "h": 49
+  },
+  {
+   "key": "ability_explodegems",
+   "w": 49,
+   "h": 49
+  },
+  {
+   "key": "ability_explodeondeath",
+   "w": 49,
+   "h": 49
+  },
+  {
+   "key": "ability_explodingcorpse",
+   "w": 49,
+   "h": 49
+  },
+  {
+   "key": "ability_filesizedamage",
+   "w": 49,
+   "h": 49
+  },
+  {
+   "key": "ability_filler",
+   "w": 64,
+   "h": 64
+  },
+  {
+   "key": "ability_flying",
+   "w": 49,
+   "h": 49
+  },
+  {
+   "key": "ability_flying_scratched",
+   "w": 49,
+   "h": 49
+  },
+  {
+   "key": "ability_gainattackonkill",
+   "w": 49,
+   "h": 49
+  },
+  {
+   "key": "ability_gainbattery",
+   "w": 49,
+   "h": 49
+  },
+  {
+   "key": "ability_gaingemblue",
+   "w": 49,
+   "h": 49
+  },
+  {
+   "key": "ability_gaingemgreen",
+   "w": 49,
+   "h": 49
+  },
+  {
+   "key": "ability_gaingemorange",
+   "w": 49,
+   "h": 49
+  },
+  {
+   "key": "ability_gemdependant",
+   "w": 49,
+   "h": 49
+  },
+  {
+   "key": "ability_gemsdraw",
+   "w": 49,
+   "h": 49
+  },
+  {
+   "key": "ability_guarddog",
+   "w": 49,
+   "h": 49
+  },
+  {
+   "key": "ability_haunter",
+   "w": 49,
+   "h": 49
+  },
+  {
+   "key": "ability_hydraegg",
+   "w": 49,
+   "h": 49
+  },
+  {
+   "key": "ability_icecube",
+   "w": 49,
+   "h": 49
+  },
+  {
+   "key": "ability_latchbrittle",
+   "w": 49,
+   "h": 49
+  },
+  {
+   "key": "ability_latchdeathshield",
+   "w": 49,
+   "h": 49
+  },
+  {
+   "key": "ability_latchexplodeondeath",
+   "w": 49,
+   "h": 49
+  },
+  {
+   "key": "ability_madeofstone",
+   "w": 49,
+   "h": 49
+  },
+  {
+   "key": "ability_morsel",
+   "w": 49,
+   "h": 49
+  },
+  {
+   "key": "ability_movebeside",
+   "w": 49,
+   "h": 49
+  },
+  {
+   "key": "ability_none",
+   "w": 49,
+   "h": 49
+  },
+  {
+   "key": "ability_opponentbones",
+   "w": 49,
+   "h": 49
+  },
+  {
+   "key": "ability_permadeath",
+   "w": 49,
+   "h": 49
+  },
+  {
+   "key": "ability_preventattack",
+   "w": 49,
+   "h": 49
+  },
+  {
+   "key": "ability_preventattack_scratched",
+   "w": 49,
+   "h": 49
+  },
+  {
+   "key": "ability_quadruplebones",
+   "w": 49,
+   "h": 49
+  },
+  {
+   "key": "ability_quadruplebones_scratched",
+   "w": 49,
+   "h": 49
+  },
+  {
+   "key": "ability_randomability",
+   "w": 49,
+   "h": 49
+  },
+  {
+   "key": "ability_randomconsumable",
+   "w": 49,
+   "h": 49
+  },
+  {
+   "key": "ability_randomconsumable_scratched",
+   "w": 49,
+   "h": 49
+  },
+  {
+   "key": "ability_reach",
+   "w": 49,
+   "h": 49
+  },
+  {
+   "key": "ability_reach_scratched",
+   "w": 49,
+   "h": 49
+  },
+  {
+   "key": "ability_sacrificial",
+   "w": 49,
+   "h": 49
+  },
+  {
+   "key": "ability_sacrificial_scratched",
+   "w": 49,
+   "h": 49
+  },
+  {
+   "key": "ability_sentry",
+   "w": 49,
+   "h": 49
+  },
+  {
+   "key": "ability_sharp",
+   "w": 49,
+   "h": 49
+  },
+  {
+   "key": "ability_sharp_scratched",
+   "w": 49,
+   "h": 49
+  },
+  {
+   "key": "ability_shieldgems",
+   "w": 49,
+   "h": 49
+  },
+  {
+   "key": "ability_sinkhole",
+   "w": 49,
+   "h": 49
+  },
+  {
+   "key": "ability_skulduggery",
+   "w": 49,
+   "h": 49
+  },
+  {
+   "key": "ability_sniper",
+   "w": 49,
+   "h": 49
+  },
+  {
+   "key": "ability_splitstrike",
+   "w": 49,
+   "h": 49
+  },
+  {
+   "key": "ability_splitstrike_scratched",
+   "w": 49,
+   "h": 49
+  },
+  {
+   "key": "ability_squirrelorbit",
+   "w": 49,
+   "h": 49
+  },
+  {
+   "key": "ability_stamp_frame",
+   "w": 75,
+   "h": 75
+  },
+  {
+   "key": "ability_stamp_shadow",
+   "w": 75,
+   "h": 75
+  },
+  {
+   "key": "ability_steeltrap",
+   "w": 49,
+   "h": 49
+  },
+  {
+   "key": "ability_strafe",
+   "w": 49,
+   "h": 49
+  },
+  {
+   "key": "ability_strafe_scratched",
+   "w": 49,
+   "h": 49
+  },
+  {
+   "key": "ability_strafepush",
+   "w": 49,
+   "h": 49
+  },
+  {
+   "key": "ability_strafepush_scratched",
+   "w": 49,
+   "h": 49
+  },
+  {
+   "key": "ability_strafeswap",
+   "w": 49,
+   "h": 49
+  },
+  {
+   "key": "ability_submerge",
+   "w": 49,
+   "h": 49
+  },
+  {
+   "key": "ability_submerge_scratched",
+   "w": 49,
+   "h": 49
+  },
+  {
+   "key": "ability_submergesquid",
+   "w": 49,
+   "h": 49
+  },
+  {
+   "key": "ability_swapstats",
+   "w": 49,
+   "h": 49
+  },
+  {
+   "key": "ability_tailonhit",
+   "w": 49,
+   "h": 49
+  },
+  {
+   "key": "ability_tailonhit_scratched",
+   "w": 49,
+   "h": 49
+  },
+  {
+   "key": "ability_transformer",
+   "w": 49,
+   "h": 49
+  },
+  {
+   "key": "ability_tripleblood",
+   "w": 49,
+   "h": 49
+  },
+  {
+   "key": "ability_tripleblood_scratched",
+   "w": 49,
+   "h": 49
+  },
+  {
+   "key": "ability_tristrike",
+   "w": 49,
+   "h": 49
+  },
+  {
+   "key": "ability_tutor",
+   "w": 49,
+   "h": 49
+  },
+  {
+   "key": "ability_tutor_scratched",
+   "w": 49,
+   "h": 49
+  },
+  {
+   "key": "ability_virtualreality",
+   "w": 49,
+   "h": 49
+  },
+  {
+   "key": "ability_whackamole",
+   "w": 49,
+   "h": 49
+  },
+  {
+   "key": "ability_whackamole_scratched",
+   "w": 49,
+   "h": 49
+  }
+ ],
+ "costs": [
+  {
+   "key": "cost_10bone",
+   "w": 64,
+   "h": 64
+  },
+  {
+   "key": "cost_1blood",
+   "w": 64,
+   "h": 64
+  },
+  {
+   "key": "cost_1bone",
+   "w": 64,
+   "h": 64
+  },
+  {
+   "key": "cost_2blood",
+   "w": 64,
+   "h": 64
+  },
+  {
+   "key": "cost_2bone",
+   "w": 64,
+   "h": 64
+  },
+  {
+   "key": "cost_3blood",
+   "w": 64,
+   "h": 64
+  },
+  {
+   "key": "cost_3bone",
+   "w": 64,
+   "h": 64
+  },
+  {
+   "key": "cost_4blood",
+   "w": 64,
+   "h": 64
+  },
+  {
+   "key": "cost_4bone",
+   "w": 64,
+   "h": 64
+  },
+  {
+   "key": "cost_5bone",
+   "w": 64,
+   "h": 64
+  },
+  {
+   "key": "cost_6bone",
+   "w": 64,
+   "h": 64
+  },
+  {
+   "key": "cost_7bone",
+   "w": 64,
+   "h": 64
+  },
+  {
+   "key": "cost_8bone",
+   "w": 64,
+   "h": 64
+  },
+  {
+   "key": "cost_9bone",
+   "w": 64,
+   "h": 64
+  },
+  {
+   "key": "cost_bluegem",
+   "w": 64,
+   "h": 64
+  },
+  {
+   "key": "cost_greengem",
+   "w": 64,
+   "h": 64
+  },
+  {
+   "key": "cost_orangegem",
+   "w": 64,
+   "h": 64
+  }
+ ],
+ "tribes": [
+  {
+   "key": "tribeicon_bird",
+   "w": 109,
+   "h": 149
+  },
+  {
+   "key": "tribeicon_canine",
+   "w": 109,
+   "h": 149
+  },
+  {
+   "key": "tribeicon_hooved",
+   "w": 109,
+   "h": 149
+  },
+  {
+   "key": "tribeicon_insect",
+   "w": 109,
+   "h": 149
+  },
+  {
+   "key": "tribeicon_reptile",
+   "w": 109,
+   "h": 149
+  }
+ ],
+ "stats": [
+  {
+   "key": "ants_stat_icon",
+   "w": 49,
+   "h": 49
+  },
+  {
+   "key": "bell_stat_icon",
+   "w": 49,
+   "h": 49
+  },
+  {
+   "key": "bones_stat_icon",
+   "w": 49,
+   "h": 49
+  },
+  {
+   "key": "cardsinhand_stat_icon",
+   "w": 49,
+   "h": 49
+  },
+  {
+   "key": "sacrifices_stat_icon",
+   "w": 49,
+   "h": 49
+  }
+ ],
+ "deathcards": [
+  {
+   "key": "deathcard_eyes_1",
+   "w": 33,
+   "h": 16
+  },
+  {
+   "key": "deathcard_eyes_1_emission",
+   "w": 33,
+   "h": 16
+  },
+  {
+   "key": "deathcard_eyes_2",
+   "w": 33,
+   "h": 16
+  },
+  {
+   "key": "deathcard_eyes_2_emission",
+   "w": 33,
+   "h": 16
+  },
+  {
+   "key": "deathcard_eyes_3",
+   "w": 33,
+   "h": 16
+  },
+  {
+   "key": "deathcard_eyes_3_emission",
+   "w": 33,
+   "h": 16
+  },
+  {
+   "key": "deathcard_eyes_4",
+   "w": 34,
+   "h": 16
+  },
+  {
+   "key": "deathcard_eyes_4_emission",
+   "w": 34,
+   "h": 16
+  },
+  {
+   "key": "deathcard_eyes_5",
+   "w": 33,
+   "h": 16
+  },
+  {
+   "key": "deathcard_eyes_5_emission",
+   "w": 33,
+   "h": 16
+  },
+  {
+   "key": "deathcard_eyes_6",
+   "w": 33,
+   "h": 16
+  },
+  {
+   "key": "deathcard_eyes_6_emission",
+   "w": 33,
+   "h": 16
+  },
+  {
+   "key": "deathcard_head_chief",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "deathcard_head_enchantress",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "deathcard_head_gravedigger",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "deathcard_head_prospector",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "deathcard_head_robot",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "deathcard_head_settlerman",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "deathcard_head_settlerwoman",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "deathcard_head_wildling",
+   "w": 114,
+   "h": 94
+  },
+  {
+   "key": "deathcard_mouth_1",
+   "w": 33,
+   "h": 11
+  },
+  {
+   "key": "deathcard_mouth_2",
+   "w": 33,
+   "h": 11
+  },
+  {
+   "key": "deathcard_mouth_3",
+   "w": 33,
+   "h": 12
+  },
+  {
+   "key": "deathcard_mouth_4",
+   "w": 33,
+   "h": 11
+  },
+  {
+   "key": "deathcard_mouth_5",
+   "w": 33,
+   "h": 11
+  },
+  {
+   "key": "deathcard_mouth_6",
+   "w": 33,
+   "h": 11
+  }
+ ],
+ "backs": [
+  {
+   "key": "card_back_bee",
+   "w": 125,
+   "h": 190
+  },
+  {
+   "key": "card_back_blank",
+   "w": 125,
+   "h": 190
+  }
+ ],
+ "items": [
+  {
+   "key": "rulebookitemicon_birdlegfan",
+   "w": 100,
+   "h": 168
+  },
+  {
+   "key": "rulebookitemicon_bleachpot",
+   "w": 124,
+   "h": 239
+  },
+  {
+   "key": "rulebookitemicon_fishhook",
+   "w": 100,
+   "h": 150
+  },
+  {
+   "key": "rulebookitemicon_frozenopossumbottle",
+   "w": 100,
+   "h": 150
+  },
+  {
+   "key": "rulebookitemicon_goatbottle",
+   "w": 100,
+   "h": 150
+  },
+  {
+   "key": "rulebookitemicon_goobottle",
+   "w": 100,
+   "h": 150
+  },
+  {
+   "key": "rulebookitemicon_hourglass",
+   "w": 100,
+   "h": 154
+  },
+  {
+   "key": "rulebookitemicon_magnifyingglass",
+   "w": 100,
+   "h": 154
+  },
+  {
+   "key": "rulebookitemicon_piggybank",
+   "w": 100,
+   "h": 150
+  },
+  {
+   "key": "rulebookitemicon_pliers",
+   "w": 100,
+   "h": 154
+  },
+  {
+   "key": "rulebookitemicon_pocketwatch",
+   "w": 100,
+   "h": 154
+  },
+  {
+   "key": "rulebookitemicon_scissors",
+   "w": 100,
+   "h": 154
+  },
+  {
+   "key": "rulebookitemicon_specialdagger",
+   "w": 100,
+   "h": 155
+  },
+  {
+   "key": "rulebookitemicon_squirrelbottle",
+   "w": 100,
+   "h": 150
+  },
+  {
+   "key": "rulebookitemicon_terrainbottle",
+   "w": 100,
+   "h": 150
+  },
+  {
+   "key": "rulebookitemicon_trapperknife",
+   "w": 100,
+   "h": 154
+  }
+ ]
+}
